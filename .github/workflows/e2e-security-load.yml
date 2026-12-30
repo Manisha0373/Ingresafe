@@ -120,21 +120,7 @@ jobs:
 
   android-appium-e2e:
     name: Android E2E (400 Appium Cases)
-    runs-on: ubuntu-latest
-
-    services:
-      mysql:
-        image: mysql:8.4
-        env:
-          MYSQL_ROOT_PASSWORD: RootPass@123
-          MYSQL_DATABASE: ingresafe_db
-        ports:
-          - 3306:3306
-        options: >-
-          --health-cmd="mysqladmin ping -h 127.0.0.1 -pRootPass@123"
-          --health-interval=10s
-          --health-timeout=5s
-          --health-retries=5
+    runs-on: macos-latest
 
     steps:
       - name: Checkout repository
@@ -151,14 +137,16 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Start Django backend
+      - name: Start MySQL 8.4 & Django backend
         working-directory: AndroidBackend/backend
         run: |
-          sudo apt-get update && sudo apt-get install -y build-essential python3-dev default-libmysqlclient-dev pkg-config netcat-openbsd
+          brew install mysql@8.4 pkg-config
+          brew services start mysql@8.4
+          export PATH="/opt/homebrew/opt/mysql@8.4/bin:$PATH"
+          for i in $(seq 1 20); do mysqladmin ping -h 127.0.0.1 && break || sleep 2; done
+          mysql -u root -e "ALTER USER 'root'@'localhost' IDENTIFIED BY 'RootPass@123'; CREATE DATABASE IF NOT EXISTS ingresafe_db;"
           python -m pip install --upgrade pip
           pip install django djangorestframework djangorestframework-simplejwt mysqlclient joblib scikit-learn numpy pillow
-          sed -i "s/'HOST': 'localhost'/'HOST': '127.0.0.1'/" backend/settings.py
-          for i in $(seq 1 30); do nc -z 127.0.0.1 3306 && break || sleep 2; done
           python manage.py migrate
           nohup python manage.py runserver 0.0.0.0:8000 --noreload > django.log 2>&1 &
           for i in $(seq 1 15); do
@@ -194,11 +182,10 @@ jobs:
       - name: Run 400 Appium Android E2E Tests on Virtual Emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 29
-          target: default
-          arch: x86_64
-          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -memory 2048
-          emulator-boot-timeout: 900
+          api-level: 34
+          target: google_apis
+          arch: arm64-v8a
+          emulator-options: -no-snapshot-save -no-window -noaudio -no-boot-anim
           disable-animations: true
           script: |
             nohup appium --port 4723 > appium.log 2>&1 &
