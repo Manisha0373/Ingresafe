@@ -73,6 +73,10 @@ describe('IngreSafe Web Application — 400 Selenium E2E Test Cases', function (
   async function goto(route) {
     await driver.get(`${WEB_BASE_URL}${route}`);
     await driver.wait(until.elementLocated(By.css('#root')), 10000);
+    await driver.wait(async () => {
+      const headings = await driver.findElements(By.css('h1'));
+      return headings.length > 0;
+    }, 10000);
   }
 
   async function clearAndType(el, value) {
