@@ -1,0 +1,1879 @@
+ingredient,hidden_names,category,risk_level,risk_score_week_1_12,risk_score_week_13_27,risk_score_week_28_40,alternative_recommendation
+Sugar,"Sucrose,Cane sugar,Beet sugar,Dextrose,Glucose,Fructose,Maltodextrin,HFCS",Sweetener,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Glucose Syrup,"Corn syrup,Liquid glucose,Maltodextrin",Sweetener,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Dextrose,"Glucose,D-Glucose",Sweetener,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Invert Sugar Syrup,"Inverted sugar,Trimoline",Sweetener,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Honey,"Raw honey,Natural honey",Sweetener,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Modified Tapioca Starch,"Modified starch,E1404–E1452",Thickener,Safe,1,1,1,Safe to consume
+Modified Potato Starch,"Modified starch,E1404–E1452",Thickener,Safe,1,1,1,Safe to consume
+Corn Starch,Maize starch,Thickener,Safe,1,1,1,Safe to consume
+Rice Starch,Rice flour,Thickener,Safe,1,1,1,Safe to consume
+Citric Acid,E330,Acidity Regulator,Safe,1,1,1,Safe to consume
+Malic Acid,E296,Acidity Regulator,Safe,1,1,1,Safe to consume
+Lactic Acid,E270,Acidity Regulator,Safe,1,1,1,Safe to consume
+Sodium Citrate,E331,Acidity Regulator,Safe,1,1,1,Safe to consume
+Potassium Citrate,E332,Acidity Regulator,Safe,1,1,1,Safe to consume
+Pectin,"E440,Fruit pectin",Gelling Agent,Safe,1,1,1,Safe to consume
+Gelatin,Animal gelatin,Gelling Agent,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Carnauba Wax,E903,Glazing Agent,Safe,1,1,1,Safe to consume
+Palm Oil,"Palmolein,Vegetable oil (palm)",Edible Oil,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Palm Kernel Oil,Palm oil fraction,Edible Oil,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Coconut Oil,Copra oil,Edible Oil,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Sunflower Oil,Sunflower seed oil,Edible Oil,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Soybean Oil,Soy oil,Edible Oil,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Paprika Extract,E160c,Colour,Safe,1,1,1,Safe to consume
+Annatto,E160b,Colour,Safe,1,1,1,Safe to consume
+Caramel Colour,"E150a,E150c",Colour,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Natural Flavouring,"Natural flavour,Flavouring substances",Flavouring,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Artificial Flavouring,Nature-identical flavour,Flavouring,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Rice Protein,Rice isolate,Plant Protein,Safe,1,1,1,Safe to consume
+Soy Protein,Soy isolate,Plant Protein,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Milk Protein,"Casein,Whey",Dairy Protein,Moderate,3,2,1,Consume occasionally; prefer homemade alternatives
+Potato Protein,Potato isolate,Plant Protein,Safe,1,1,1,Safe to consume
+Maltodextrin,"Modified starch,Glucose polymer",Sweetener,Moderate,3,2,1,Consume occasionally
+Fructose,Fruit sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Lactose,Milk sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Isomalt,Sugar alcohol,Sweetener,Moderate,3,2,1,Consume occasionally
+Sorbitol,E420,Sweetener,Moderate,3,2,1,Consume occasionally
+Ascorbic Acid,"Vitamin C,E300",Antioxidant,Safe,1,1,1,Safe to consume
+Sodium Benzoate,E211,Preservative,Moderate,3,2,1,Consume occasionally
+Potassium Sorbate,E202,Preservative,Moderate,3,2,1,Consume occasionally
+Calcium Carbonate,E170,Mineral,Safe,1,1,1,Safe to consume
+Sodium Bicarbonate,"Baking soda,E500",Raising Agent,Safe,1,1,1,Safe to consume
+Lecithin,"Soy lecithin,E322",Emulsifier,Safe,1,1,1,Safe to consume
+Mono And Diglycerides,E471,Emulsifier,Moderate,3,2,1,Consume occasionally
+Xanthan Gum,E415,Stabilizer,Safe,1,1,1,Safe to consume
+Guar Gum,E412,Stabilizer,Safe,1,1,1,Safe to consume
+Carrageenan,E407,Stabilizer,Moderate,3,2,1,Consume occasionally
+Beetroot Red,E162,Colour,Safe,1,1,1,Safe to consume
+Curcumin,E100,Colour,Safe,1,1,1,Safe to consume
+Chlorophyll,E140,Colour,Safe,1,1,1,Safe to consume
+Titanium Dioxide,E171,Colour,Dangerous,4,3,3,Avoid; choose fresh foods
+Hydrogenated Vegetable Fat,"Trans fat,Vanaspati",Fat,Dangerous,4,3,3,Avoid; choose fresh foods
+Shortening,Vegetable shortening,Fat,Moderate,3,2,1,Consume occasionally
+Monosodium Glutamate,"MSG,E621",Flavour Enhancer,Moderate,3,2,1,Consume occasionally
+Yeast Extract,Autolyzed yeast,Flavour Enhancer,Moderate,3,2,1,Consume occasionally
+Egg Albumen,Egg white powder,Protein,Safe,1,1,1,Safe to consume
+Whey Powder,Milk whey,Protein,Moderate,3,2,1,Consume occasionally
+Calcium Propionate,E282,Preservative,Moderate,3,2,1,Consume occasionally
+Sodium Propionate,E281,Preservative,Moderate,3,2,1,Consume occasionally
+Sulphur Dioxide,E220,Preservative,Dangerous,4,3,3,Avoid during pregnancy
+Sodium Metabisulfite,E223,Preservative,Dangerous,4,3,3,Avoid during pregnancy
+Aspartame,E951,Sweetener,Dangerous,4,3,3,Avoid during pregnancy
+Sucralose,E955,Sweetener,Moderate,3,2,1,Consume occasionally
+Stevia,"Steviol glycosides,E960",Sweetener,Moderate,3,2,1,Consume occasionally
+Polysorbate,E433,Emulsifier,Moderate,3,2,1,Consume occasionally
+Polyglycerol Esters,E475,Emulsifier,Moderate,3,2,1,Consume occasionally
+Sodium Stearoyl Lactylate,E481,Emulsifier,Moderate,3,2,1,Consume occasionally
+Allura Red,E129,Colour,Dangerous,4,3,3,Avoid during pregnancy
+Tartrazine,E102,Colour,Dangerous,4,3,3,Avoid during pregnancy
+Sunset Yellow,E110,Colour,Dangerous,4,3,3,Avoid during pregnancy
+Brilliant Blue,E133,Colour,Moderate,3,2,1,Consume occasionally
+Silicon Dioxide,E551,Anti-caking Agent,Safe,1,1,1,Safe to consume
+Calcium Silicate,E552,Anti-caking Agent,Safe,1,1,1,Safe to consume
+Tricalcium Phosphate,E341,Anti-caking Agent,Safe,1,1,1,Safe to consume
+Ammonium Bicarbonate,E503,Raising Agent,Moderate,3,2,1,Consume occasionally
+Sodium Acid Pyrophosphate,E450,Raising Agent,Moderate,3,2,1,Consume occasionally
+Vanillin,Artificial vanilla flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+Ethyl Maltol,Flavour enhancer,Flavouring,Moderate,3,2,1,Consume occasionally
+Butylated Hydroxyanisole,"BHA,E320",Antioxidant,Dangerous,4,3,3,Avoid during pregnancy
+Butylated Hydroxytoluene,"BHT,E321",Antioxidant,Dangerous,4,3,3,Avoid during pregnancy
+Tert-Butylhydroquinone,"TBHQ,E319",Antioxidant,Moderate,3,2,1,Consume occasionally
+Calcium Disodium Edta,E385,Preservative,Moderate,3,2,1,Consume occasionally
+Sodium Nitrite,E250,Preservative,Dangerous,4,3,3,Avoid during pregnancy
+Sodium Nitrate,E251,Preservative,Moderate,3,2,1,Consume occasionally
+Carboxymethyl Cellulose,"CMC,E466",Stabilizer,Moderate,3,2,1,Consume occasionally
+Microcrystalline Cellulose,E460,Stabilizer,Safe,1,1,1,Safe to consume
+Hydroxypropyl Methylcellulose,"HPMC,E464",Stabilizer,Moderate,3,2,1,Consume occasionally
+Sodium Alginate,E401,Stabilizer,Safe,1,1,1,Safe to consume
+Calcium Alginate,E404,Stabilizer,Safe,1,1,1,Safe to consume
+Carmoisine,E122,Colour,Dangerous,4,3,3,Avoid during pregnancy
+Ponceau 4R,E124,Colour,Dangerous,4,3,3,Avoid during pregnancy
+Indigo Carmine,E132,Colour,Moderate,3,2,1,Consume occasionally
+Fast Green,E143,Colour,Dangerous,4,3,3,Avoid during pregnancy
+Acesulfame Potassium,"Ace-K,E950",Sweetener,Moderate,3,2,1,Consume occasionally
+Neotame,E961,Sweetener,Dangerous,4,3,3,Avoid during pregnancy
+Erythritol,E968,Sweetener,Moderate,3,2,1,Consume occasionally
+Monocalcium Phosphate,E341(i),Raising Agent,Moderate,3,2,1,Consume occasionally
+Dicalcium Phosphate,E341(ii),Raising Agent,Moderate,3,2,1,Consume occasionally
+Smoke Flavouring,Liquid smoke,Flavouring,Dangerous,4,3,3,Avoid during pregnancy
+Menthol,Mint extract,Flavouring,Moderate,3,2,1,Consume occasionally
+Interesterified Vegetable Fat,Modified vegetable fat,Fat,Dangerous,4,3,3,Avoid during pregnancy
+Fractionated Palm Oil,Palm olein,Fat,Moderate,3,2,1,Consume occasionally
+Antifoaming,"Dimethylpolysiloxane,E900",Processing Aid,Moderate,3,2,1,Consume occasionally
+Propylene Glycol,E1520,Humectant,Moderate,3,2,1,Consume occasionally
+Propyl Gallate,E310,Antioxidant,Dangerous,4,3,3,Avoid during pregnancy
+Octyl Gallate,E311,Antioxidant,Dangerous,4,3,3,Avoid during pregnancy
+Dodecyl Gallate,E312,Antioxidant,Dangerous,4,3,3,Avoid during pregnancy
+Sodium Ascorbate,E301,Antioxidant,Safe,1,1,1,Safe to consume
+Potassium Metabisulfite,E224,Preservative,Dangerous,4,3,3,Avoid during pregnancy
+Sucrose Esters Of Fatty Acids,E473,Emulsifier,Moderate,3,2,1,Consume occasionally
+Lactylated Monoglycerides,E472b,Emulsifier,Moderate,3,2,1,Consume occasionally
+Polyglycerol Polyricinoleate,"PGPR,E476",Emulsifier,Moderate,3,2,1,Consume occasionally
+Agar Agar,E406,Stabilizer,Safe,1,1,1,Safe to consume
+Locust Bean Gum,E410,Stabilizer,Safe,1,1,1,Safe to consume
+Tara Gum,E417,Stabilizer,Safe,1,1,1,Safe to consume
+Beta-Carotene,E160a,Colour,Safe,1,1,1,Safe to consume
+Lutein,E161b,Colour,Safe,1,1,1,Safe to consume
+Quinoline Yellow,E104,Colour,Dangerous,4,3,3,Avoid during pregnancy
+Patent Blue V,E131,Colour,Moderate,3,2,1,Consume occasionally
+Mannitol,E421,Sweetener,Moderate,3,2,1,Consume occasionally
+Glycerol,E422,Humectant,Moderate,3,2,1,Consume occasionally
+Tartaric Acid,E334,Acidity Regulator,Safe,1,1,1,Safe to consume
+Fumaric Acid,E297,Acidity Regulator,Moderate,3,2,1,Consume occasionally
+Enzyme,Food enzymes,Processing Aid,Safe,1,1,1,Safe to consume
+Antioxidant,Mixed antioxidants,Processing Aid,Moderate,3,2,1,Consume occasionally
+Magnesium Carbonate,E504,Anti-caking Agent,Safe,1,1,1,Safe to consume
+Potassium Chloride,E508,Salt Substitute,Moderate,3,2,1,Consume occasionally
+Calcium Lactate,E327,Preservative,Safe,1,1,1,Safe to consume
+Sodium Lactate,E325,Preservative,Moderate,3,2,1,Consume occasionally
+Potassium Lactate,E326,Preservative,Moderate,3,2,1,Consume occasionally
+Calcium Chloride,E509,Firming Agent,Moderate,3,2,1,Consume occasionally
+Calcium Sulfate,E516,Firming Agent,Safe,1,1,1,Safe to consume
+Ammonium Phosphatides,E442,Emulsifier,Moderate,3,2,1,Consume occasionally
+Propylene Glycol Esters,E477,Emulsifier,Moderate,3,2,1,Consume occasionally
+Sorbitan Monostearate,E491,Emulsifier,Moderate,3,2,1,Consume occasionally
+Sorbitan Tristearate,E492,Emulsifier,Moderate,3,2,1,Consume occasionally
+Sorbitan Monolaurate,E493,Emulsifier,Moderate,3,2,1,Consume occasionally
+Brown Ht,E155,Colour,Dangerous,4,3,3,Avoid during pregnancy
+Lithol Rubine Bk,E180,Colour,Dangerous,4,3,3,Avoid during pregnancy
+Lactitol,E966,Sweetener,Moderate,3,2,1,Consume occasionally
+Isomaltulose,Palatinose,Sweetener,Moderate,3,2,1,Consume occasionally
+Triacetin,E1518,Humectant,Moderate,3,2,1,Consume occasionally
+Shellac,E904,Glazing Agent,Moderate,3,2,1,Consume occasionally
+Anticaking,Flow agent,Processing Aid,Safe,1,1,1,Safe to consume
+Water,"Aqua,Drinking water",Base Ingredient,Safe,1,1,1,Safe to consume
+Salt,"Sodium chloride,Rock salt,Sea salt",Seasoning,Moderate,3,2,1,Consume occasionally
+Wheat Flour,"Maida,Refined wheat flour",Grain,Safe,1,1,1,Safe to consume
+Whole Wheat Flour,Atta,Grain,Safe,1,1,1,Safe to consume
+Rice Flour,Rice powder,Grain,Safe,1,1,1,Safe to consume
+Corn Flour,Maize flour,Grain,Safe,1,1,1,Safe to consume
+Vegetable Oil,Blend of edible oils,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Palmolein,Palm oil refined,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Sunflower Oil,Sunflower oil refined,Edible Oil,Moderate,3,2,1,Consume occasionally
+Vegetable Protein,Plant protein,Protein,Safe,1,1,1,Safe to consume
+Pea Protein,Pea isolate,Protein,Safe,1,1,1,Safe to consume
+Wheat Protein,Gluten,Protein,Moderate,3,2,1,Consume occasionally
+Flavourings,Natural and nature-identical flavours,Flavouring,Moderate,3,2,1,Consume occasionally
+Natural Flavouring Substances,Natural flavours,Flavouring,Safe,1,1,1,Safe to consume
+Vegetable Concentrates,Vegetable extracts,Vegetable,Safe,1,1,1,Safe to consume
+Fruit Concentrates,Fruit extracts,Fruit,Safe,1,1,1,Safe to consume
+Beeswax,E901,Glazing Agent,Safe,1,1,1,Safe to consume
+Candelilla Wax,E902,Glazing Agent,Safe,1,1,1,Safe to consume
+Anti-Foaming,"E900,Dimethylpolysiloxane",Processing Aid,Moderate,3,2,1,Consume occasionally
+Bulking,Food bulking agent,Processing Aid,Safe,1,1,1,Safe to consume
+Carrier,Food carrier,Processing Aid,Safe,1,1,1,Safe to consume
+Stabilising,Food stabiliser,Stabilizer,Moderate,3,2,1,Consume occasionally
+Maple Syrup,Natural maple syrup,Syrup,Moderate,3,2,1,Consume occasionally
+Rice Syrup,Brown rice syrup,Syrup,Moderate,3,2,1,Consume occasionally
+Golden Syrup,Invert sugar syrup,Syrup,Moderate,3,2,1,Consume occasionally
+Molasses,Black treacle,Syrup,Moderate,3,2,1,Consume occasionally
+Acetic Acid,"Vinegar,E260",Acidity Regulator,Safe,1,1,1,Safe to consume
+Phosphoric Acid,E338,Acidity Regulator,Moderate,3,2,1,Consume occasionally
+Gluconic Acid,E574,Acidity Regulator,Safe,1,1,1,Safe to consume
+Lactic Acid Bacteria Culture,Starter culture,Culture,Safe,1,1,1,Safe to consume
+Gram Flour,"Besan,Chickpea flour",Flour,Safe,1,1,1,Safe to consume
+Sorghum Flour,Jowar flour,Flour,Safe,1,1,1,Safe to consume
+Millet Flour,Multi-millet flour,Flour,Safe,1,1,1,Safe to consume
+Potato Flour,Dehydrated potato,Flour,Safe,1,1,1,Safe to consume
+Garam Masala,Mixed spice powder,Spice Mix,Moderate,3,2,1,Consume occasionally
+Chaat Masala,Seasoning mix,Spice Mix,Moderate,3,2,1,Consume occasionally
+Curry Powder,Mixed curry spices,Spice Mix,Moderate,3,2,1,Consume occasionally
+Pepper Masala,Black pepper mix,Spice Mix,Moderate,3,2,1,Consume occasionally
+Milk Fat,Butterfat,Dairy Fat,Moderate,3,2,1,Consume occasionally
+Cream,Fresh cream,Dairy,Moderate,3,2,1,Consume occasionally
+Whipping Cream,Heavy cream,Dairy,Moderate,3,2,1,Consume occasionally
+Milk Solids,Milk powder solids,Dairy,Moderate,3,2,1,Consume occasionally
+Black Pepper,Peppercorn,Spice,Safe,1,1,1,Safe to consume
+White Pepper,White peppercorn,Spice,Safe,1,1,1,Safe to consume
+Red Pepper,Capsicum powder,Spice,Moderate,3,2,1,Consume occasionally
+Baking Powder,Raising agent blend,Baking Ingredient,Moderate,3,2,1,Consume occasionally
+Baking Soda,Sodium bicarbonate,Baking Ingredient,Safe,1,1,1,Safe to consume
+Active Dry Yeast,Baker's yeast,Yeast,Safe,1,1,1,Safe to consume
+Instant Yeast,Dry yeast,Yeast,Safe,1,1,1,Safe to consume
+Onion Powder,Dehydrated onion,Vegetable,Safe,1,1,1,Safe to consume
+Onion Paste,Fresh onion paste,Vegetable,Safe,1,1,1,Safe to consume
+Carrot Powder,Dehydrated carrot,Vegetable,Safe,1,1,1,Safe to consume
+Carrot Juice Concentrate,Carrot extract,Vegetable,Safe,1,1,1,Safe to consume
+Cumin Seeds,Jeera,Seed,Safe,1,1,1,Safe to consume
+Coriander Seeds,Dhania,Seed,Safe,1,1,1,Safe to consume
+Mustard Seeds,Rai,Seed,Moderate,3,2,1,Consume occasionally
+Fenugreek Seeds,Methi seeds,Seed,Moderate,3,2,1,Consume occasionally
+Rose Extract,Rose essence,Flower Extract,Safe,1,1,1,Safe to consume
+Saffron,Kesar,Flower,Moderate,3,2,1,Consume occasionally
+Hibiscus Extract,Hibiscus flower,Flower Extract,Moderate,3,2,1,Consume occasionally
+Vanilla Extract,Natural vanilla flavour,Natural Flavour,Safe,1,1,1,Safe to consume
+Cocoa Powder,Cocoa solids,Natural Flavour,Moderate,3,2,1,Consume occasionally
+Coffee Extract,Coffee flavour,Flavouring,Dangerous,4,3,3,Avoid during pregnancy
+Ethyl Alcohol,Ethanol,Alcohol,Dangerous,4,3,3,Avoid during pregnancy
+Wine Vinegar,Fermented wine vinegar,Alcohol-derived,Moderate,3,2,1,Consume occasionally
+Rum Essence,Alcohol flavouring,Alcohol-derived,Dangerous,4,3,3,Avoid during pregnancy
+Agave Syrup,Agave nectar,Syrup,Moderate,3,2,1,Consume occasionally
+Date Syrup,Dates extract,Syrup,Moderate,3,2,1,Consume occasionally
+Corn Syrup Solids,Dried glucose syrup,Syrup,Moderate,3,2,1,Consume occasionally
+Citric Acid Monohydrate,E330 monohydrate,Acidity Regulator,Safe,1,1,1,Safe to consume
+Lemon Juice Concentrate,Concentrated lemon juice,Acidity Regulator,Safe,1,1,1,Safe to consume
+Oat Flour,Ground oats,Flour,Safe,1,1,1,Safe to consume
+Barley Flour,Ground barley,Flour,Safe,1,1,1,Safe to consume
+Rye Flour,Ground rye,Flour,Safe,1,1,1,Safe to consume
+Tapioca Flour,Cassava flour,Flour,Safe,1,1,1,Safe to consume
+Sambar Powder,South Indian spice mix,Spice Mix,Moderate,3,2,1,Consume occasionally
+Rasam Powder,Spice blend,Spice Mix,Moderate,3,2,1,Consume occasionally
+Tandoori Masala,Tandoori spice blend,Spice Mix,Moderate,3,2,1,Consume occasionally
+Skimmed Milk Powder,SMP,Dairy,Moderate,3,2,1,Consume occasionally
+Full Cream Milk Powder,FCMP,Dairy,Moderate,3,2,1,Consume occasionally
+Buttermilk Powder,Dried buttermilk,Dairy,Safe,1,1,1,Safe to consume
+Non-Dairy Creamer,Vegetable fat creamer,Fat,Moderate,3,2,1,Consume occasionally
+Coffee Whitener,Creamer,Fat,Moderate,3,2,1,Consume occasionally
+Tomato Powder,Dehydrated tomato,Vegetable,Safe,1,1,1,Safe to consume
+Spinach Powder,Dehydrated spinach,Vegetable,Safe,1,1,1,Safe to consume
+Garlic Powder,Dehydrated garlic,Vegetable,Safe,1,1,1,Safe to consume
+Sesame Seed Powder,Til powder,Seed,Moderate,3,2,1,Consume occasionally
+Pumpkin Seed,Pepita,Seed,Safe,1,1,1,Safe to consume
+Sunflower Seed,Sunflower kernel,Seed,Safe,1,1,1,Safe to consume
+Jasmine Extract,Jasmine essence,Flower Extract,Safe,1,1,1,Safe to consume
+Lavender Extract,Lavender essence,Flower Extract,Moderate,3,2,1,Consume occasionally
+Strawberry Flavour,Natural strawberry flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+Mango Flavour,Natural mango flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+Butterscotch Flavour,Artificial flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+Bread Improver,Bakery improver,Baking Ingredient,Moderate,3,2,1,Consume occasionally
+Sourdough Culture,Fermentation culture,Culture,Safe,1,1,1,Safe to consume
+Vanilla Essence,Alcohol-based vanilla flavour,Alcohol-derived,Moderate,3,2,1,Consume occasionally
+Brandy Essence,Alcohol flavour,Alcohol-derived,Dangerous,4,3,3,Avoid during pregnancy
+Invert Cane Syrup,Inverted cane sugar,Syrup,Moderate,3,2,1,Consume occasionally
+Palm Sugar Syrup,Palm jaggery syrup,Syrup,Moderate,3,2,1,Consume occasionally
+Glucose-Fructose Syrup,HFCS,Syrup,Moderate,3,2,1,Consume occasionally
+Apple Cider Vinegar,Fermented apple vinegar,Acidity Regulator,Safe,1,1,1,Safe to consume
+Starter Culture,Fermentation culture,Culture,Safe,1,1,1,Safe to consume
+Yogurt Culture,Lactic cultures,Culture,Safe,1,1,1,Safe to consume
+Buckwheat Flour,Kuttu flour,Flour,Safe,1,1,1,Safe to consume
+Almond Flour,Ground almonds,Flour,Moderate,3,2,1,Consume occasionally
+Coconut Flour,Defatted coconut flour,Flour,Moderate,3,2,1,Consume occasionally
+Soy Flour,Defatted soy flour,Flour,Moderate,3,2,1,Consume occasionally
+Chicken Masala,Spice blend,Spice Mix,Moderate,3,2,1,Consume occasionally
+Meat Masala,Mixed spice powder,Spice Mix,Moderate,3,2,1,Consume occasionally
+Pickle Masala,Spice seasoning,Spice Mix,Moderate,3,2,1,Consume occasionally
+Clarified Butter,Ghee,Dairy Fat,Moderate,3,2,1,Consume occasionally
+Butter Oil,Anhydrous milk fat,Dairy Fat,Moderate,3,2,1,Consume occasionally
+Beetroot Powder,Dehydrated beetroot,Vegetable,Safe,1,1,1,Safe to consume
+Pumpkin Powder,Dehydrated pumpkin,Vegetable,Safe,1,1,1,Safe to consume
+Mushroom Powder,Dehydrated mushroom,Vegetable,Safe,1,1,1,Safe to consume
+Flaxseed,Linseed,Seed,Moderate,3,2,1,Consume occasionally
+Chia Seed,Salvia hispanica seed,Seed,Moderate,3,2,1,Consume occasionally
+Nigella Seed,Kalonji,Seed,Moderate,3,2,1,Consume occasionally
+Chamomile Extract,Chamomile flower,Flower Extract,Moderate,3,2,1,Consume occasionally
+Elderflower Extract,Elderflower essence,Flower Extract,Moderate,3,2,1,Consume occasionally
+Orange Oil,Citrus oil,Natural Flavour,Moderate,3,2,1,Consume occasionally
+Lemon Oil,Citrus oil,Natural Flavour,Moderate,3,2,1,Consume occasionally
+Mint Oil,Peppermint oil,Natural Flavour,Moderate,3,2,1,Consume occasionally
+Fondant,Sugar paste,Confectionery Base,Moderate,3,2,1,Consume occasionally
+Glaze,Confectionery glaze,Confectionery Base,Moderate,3,2,1,Consume occasionally
+Beer Extract,Malt beverage extract,Alcohol-derived,Dangerous,4,3,3,Avoid during pregnancy
+Treacle,Sugar syrup,Syrup,Moderate,3,2,1,Consume occasionally
+Cassava Syrup,Tapioca syrup,Syrup,Moderate,3,2,1,Consume occasionally
+Sorghum Syrup,Jowar syrup,Syrup,Moderate,3,2,1,Consume occasionally
+Malic Acid Dl,E296,Acidity Regulator,Safe,1,1,1,Safe to consume
+Calcium Citrate,E333,Mineral,Safe,1,1,1,Safe to consume
+Sodium Phosphate,E339,Acidity Regulator,Moderate,3,2,1,Consume occasionally
+Rice Bran Flour,Rice bran,Flour,Moderate,3,2,1,Consume occasionally
+Maize Meal,Corn meal,Flour,Safe,1,1,1,Safe to consume
+Pearl Millet Flour,Bajra flour,Flour,Safe,1,1,1,Safe to consume
+Teff Flour,Teff grain flour,Flour,Safe,1,1,1,Safe to consume
+Fish Masala,Spice mix,Spice Mix,Moderate,3,2,1,Consume occasionally
+Biryani Masala,Spice blend,Spice Mix,Moderate,3,2,1,Consume occasionally
+Pav Bhaji Masala,Vegetable spice mix,Spice Mix,Moderate,3,2,1,Consume occasionally
+Condensed Milk,Sweetened condensed milk,Dairy,Moderate,3,2,1,Consume occasionally
+Evaporated Milk,Unsweetened condensed milk,Dairy,Moderate,3,2,1,Consume occasionally
+Cheese Powder,Dehydrated cheese,Dairy,Moderate,3,2,1,Consume occasionally
+Capsicum Powder,Bell pepper powder,Vegetable,Safe,1,1,1,Safe to consume
+Cabbage Powder,Dehydrated cabbage,Vegetable,Safe,1,1,1,Safe to consume
+Celery Powder,Dehydrated celery,Vegetable,Moderate,3,2,1,Consume occasionally
+Hemp Seed,Hemp kernel,Seed,Moderate,3,2,1,Consume occasionally
+Poppy Seed Paste,Khus khus paste,Seed,Moderate,3,2,1,Consume occasionally
+Watermelon Seed,Melon seed,Seed,Safe,1,1,1,Safe to consume
+Lotus Stem Powder,Kamal kakdi powder,Herb,Safe,1,1,1,Safe to consume
+Clove Bud,Clove spice,Spice,Safe,1,1,1,Safe to consume
+Bay Leaf Powder,Tej patta powder,Spice,Safe,1,1,1,Safe to consume
+Pineapple Flavour,Natural pineapple flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+Banana Flavour,Natural banana flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+Chocolate Flavour,Cocoa flavouring,Flavouring,Moderate,3,2,1,Consume occasionally
+Cake,Bakery premix,Baking Ingredient,Moderate,3,2,1,Consume occasionally
+Icing Sugar,Powdered sugar,Baking Ingredient,Moderate,3,2,1,Consume occasionally
+Chocolate Chips,Compound chocolate bits,Confectionery,Moderate,3,2,1,Consume occasionally
+Malt Extract,Barley malt extract,Alcohol-derived,Moderate,3,2,1,Consume occasionally
+Cooking Wine,Rice wine,Alcohol-derived,Dangerous,4,3,3,Avoid during pregnancy
+Avocado Oil,Avocado extract oil,Edible Oil,Safe,1,1,1,Safe to consume
+Flaxseed Oil,Linseed oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Soy Protein Concentrate,SPC,Protein,Moderate,3,2,1,Consume occasionally
+Milk Caseinate,Casein salt,Protein,Moderate,3,2,1,Consume occasionally
+Herb Extract,Mixed herb extract,Herb Extract,Safe,1,1,1,Safe to consume
+Corn Meal,Maize meal,Grain,Safe,1,1,1,Safe to consume
+Rice Meal,Rice grits,Grain,Safe,1,1,1,Safe to consume
+Gram Meal,Besan meal,Grain,Safe,1,1,1,Safe to consume
+Seasoning,Flavouring mix,Seasoning,Moderate,3,2,1,Consume occasionally
+Spices And Condiments,Mixed spices,Spice Mix,Moderate,3,2,1,Consume occasionally
+Cheese,Processed cheese,Dairy,Moderate,3,2,1,Consume occasionally
+Salt Substitute,Potassium chloride,Salt Substitute,Moderate,3,2,1,Consume occasionally
+Flavour Enhancer E,Disodium guanylate,Flavour Enhancer,Moderate,3,2,1,Consume occasionally
+Emulsifier E,Mono and diglycerides,Emulsifier,Moderate,3,2,1,Consume occasionally
+Stabiliser E331,Sodium citrate,Stabilizer,Safe,1,1,1,Safe to consume
+Firming E170,Calcium carbonate,Firming Agent,Safe,1,1,1,Safe to consume
+Iodised Salt,Iodized salt,Seasoning,Moderate,3,2,1,Consume occasionally
+Natural And Nature Identical Flavouring Substances,Flavourings,Flavouring,Moderate,3,2,1,Consume occasionally
+Potato,Potatoes,Vegetable,Safe,1,1,1,Safe to consume
+Edible Vegetable Oil,Palmolein oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Black Salt,Kala namak,Salt,Moderate,3,2,1,Consume occasionally
+Acidity Regulator E,Tartaric acid,Acidity Regulator,Safe,1,1,1,Safe to consume
+Anticaking E,Silicon dioxide,Anti-caking Agent,Safe,1,1,1,Safe to consume
+Colour E160C,Paprika extract,Colour,Safe,1,1,1,Safe to consume
+Contains Onion And Garlic,"Onion powder,Garlic powder",Allergen Info,Moderate,3,2,1,Consume occasionally
+Potato Starch,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Sweet Potato Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Tapioca Pearls,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Cassava Chips,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Yam Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Drumstick Leaf Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Moringa Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Beetroot Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Carrot Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Pumpkin Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Onion Flakes,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Garlic Granules,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Ginger Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Green Chilli Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Red Chilli Flakes,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Curry Leaf Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Mint Leaf Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Coriander Leaf Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Spinach Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Fenugreek Leaf Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Tomato Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Okra Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Bottle Gourd Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Ridge Gourd Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Ash Gourd Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Cabbage Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Cauliflower Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Broccoli Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Mushroom Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Corn Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Pea Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Soy Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Lentil Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Chickpea Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Black Bean Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Kidney Bean Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Green Gram Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Horse Gram Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Cowpea Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Pigeon Pea Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Sprouted Grain Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Mixed Vegetable Powder,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Vegetable,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Vegetable Fibre,Dehydrated vegetable derivative,Vegetable,Safe,1,1,1,Safe to consume
+Rice Bran Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Mustard Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Groundnut Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Sesame Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Cottonseed Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Blended Vegetable Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Interesterified Fat,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Bakery Fat,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Frying Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Seasoned Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Infused Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Cheese Sauce,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Creamy Sauce,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Emulsified Fat,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Fat Powder,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Spray Dried Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Encapsulated Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Palm Stearin,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Fractionated Coconut Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Medium Chain Triglycerides,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Milk Fat Powder,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Butter Powder,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Ghee Powder,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Cheese Fat,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Dairy Fat,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Non-Dairy Fat,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Vegetable Fat Powder,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Oleoresin Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Spice Oil Extract,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Flavour Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Cooking Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Refined Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Stabilised Oil,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Oil Seasoning,Processed edible fat or oil,Edible Oil / Fat,Moderate,3,2,1,Consume occasionally
+Liquid Glucose,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Powdered Glucose,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Dextrose Monohydrate,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Invert Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Caramelised Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Burnt Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Caramel Syrup,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Caramel Powder,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Isoglucose,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Fructose Syrup,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Glucose Solids,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Sugar Powder,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Cane Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Raw Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Brown Sugar Powder,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Caster Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Palm Jaggery,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Jaggery Powder,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Jaggery Syrup,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Date Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Coconut Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Fruit Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Milk Sugar,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Lactose Powder,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Modified Corn Starch,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Waxy Maize Starch,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Pre-Gelatinised Starch,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Starch,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Resistant Starch,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Soluble Fibre,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Inulin,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Oligofructose,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Polydextrose,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Dietary Fibre,Sugar or carbohydrate source,Carbohydrate,Moderate,3,2,1,Consume occasionally
+Masala Seasoning,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Cheese Seasoning,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Barbecue Seasoning,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Peri Peri Seasoning,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Sour Cream Seasoning,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Tomato Seasoning,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Chilli Lime Seasoning,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Herb Seasoning,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Spice Extract,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Oleoresin Capsicum,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Oleoresin Paprika,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Oleoresin Black Pepper,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Oleoresin Ginger,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Oleoresin Garlic,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Seasoning Premix,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Flavour Premix,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Taste Enhancer,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Umami Seasoning,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Savoury Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Sweet Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Smoky Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Grill Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Roasted Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Butter Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Cheese Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Cream Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Onion Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Garlic Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Tomato Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Masala Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Spice Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Herb Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Natural Extract,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Botanical Extract,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Flavour Compound,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Flavour Carrier,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Encapsulated Flavour,Flavouring preparation,Flavouring,Moderate,3,2,1,Consume occasionally
+Batter,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Coating,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Crumb,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Snack,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Extruded Snack,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Pellet,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Ready-To-Fry,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Pre-Cooked,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Instant,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Premix Powder,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Functional,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Stabiliser,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Emulsifier,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Binder,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Texturiser,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Crunch Enhancer,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Crisp,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Aerating,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Foaming,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Flow,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Release,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Surface Treatment,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Polishing,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Seasoning Carrier,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Spray Drying Carrier,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Encapsulation,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Nutrient Premix,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Vitamin Premix,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Mineral Premix,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Functional Fibre,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Plant-Based,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Protein,Food processing preparation,Processing Aid,Moderate,3,2,1,Consume occasionally
+Carbohydrates,Total carbohydrates,Nutrition Component,Moderate,3,2,1,Consume occasionally
+Total Sugars,Sugars,Nutrition Component,Moderate,3,2,1,Consume occasionally
+Added Sugars,Added sugar,Nutrition Component,Moderate,3,2,1,Consume occasionally
+Insoluble Fibre,Insoluble fiber,Nutrition Component,Safe,1,1,1,Safe to consume
+Total Fat,Fat,Nutrition Component,Moderate,3,2,1,Consume occasionally
+Saturated Fatty Acids,Saturated fat,Nutrition Component,Moderate,3,2,1,Consume occasionally
+Monounsaturated Fatty Acids,MUFA,Nutrition Component,Safe,1,1,1,Safe to consume
+Polyunsaturated Fatty Acids,PUFA,Nutrition Component,Safe,1,1,1,Safe to consume
+Trans Fatty Acids,Trans fat,Nutrition Component,Dangerous,4,3,3,Avoid during pregnancy
+Cholesterol,Cholesterol,Nutrition Component,Moderate,3,2,1,Consume occasionally
+Sodium,Salt sodium,Nutrition Component,Moderate,3,2,1,Consume occasionally
+Energy,Calories,Nutrition Component,Moderate,3,2,1,Consume occasionally
+Vitamin A,Vitamin A fortification,Vitamin,Safe,1,1,1,Safe to consume
+Vitamin B,Vitamin B1 fortification,Vitamin,Safe,1,1,1,Safe to consume
+Vitamin C,Vitamin C fortification,Vitamin,Safe,1,1,1,Safe to consume
+Vitamin D,Vitamin D fortification,Vitamin,Safe,1,1,1,Safe to consume
+Vitamin E,Vitamin E fortification,Vitamin,Safe,1,1,1,Safe to consume
+Vitamin K,Vitamin K fortification,Vitamin,Safe,1,1,1,Safe to consume
+Folate,Folate fortification,Vitamin,Safe,1,1,1,Safe to consume
+Niacin,Niacin fortification,Vitamin,Safe,1,1,1,Safe to consume
+Pantothenic Acid,Pantothenic Acid fortification,Vitamin,Safe,1,1,1,Safe to consume
+Biotin,Biotin fortification,Vitamin,Safe,1,1,1,Safe to consume
+Riboflavin,Riboflavin fortification,Vitamin,Safe,1,1,1,Safe to consume
+Thiamine,Thiamine fortification,Vitamin,Safe,1,1,1,Safe to consume
+Calcium,Calcium mineral,Mineral,Safe,1,1,1,Safe to consume
+Iron,Iron mineral,Mineral,Safe,1,1,1,Safe to consume
+Magnesium,Magnesium mineral,Mineral,Safe,1,1,1,Safe to consume
+Zinc,Zinc mineral,Mineral,Safe,1,1,1,Safe to consume
+Potassium,Potassium mineral,Mineral,Safe,1,1,1,Safe to consume
+Phosphorus,Phosphorus mineral,Mineral,Safe,1,1,1,Safe to consume
+Copper,Copper mineral,Mineral,Safe,1,1,1,Safe to consume
+Manganese,Manganese mineral,Mineral,Safe,1,1,1,Safe to consume
+Iodine,Iodine mineral,Mineral,Safe,1,1,1,Safe to consume
+Selenium,Selenium mineral,Mineral,Safe,1,1,1,Safe to consume
+Refined Wheat Flour,Refined Wheat Flour (Maida),Cereal Base,Moderate,3,2,1,Consume occasionally
+Ragi Flour,Ragi Flour,Cereal Base,Moderate,3,2,1,Consume occasionally
+Wheat Bran,Wheat Bran,Cereal Base,Moderate,3,2,1,Consume occasionally
+Wheat Fibre,Wheat Fibre,Cereal Base,Moderate,3,2,1,Consume occasionally
+Oat Fibre,Oat Fibre,Cereal Base,Moderate,3,2,1,Consume occasionally
+Cereal Fibre,Cereal Fibre,Cereal Base,Moderate,3,2,1,Consume occasionally
+Grain,Grain Mix,Cereal Base,Moderate,3,2,1,Consume occasionally
+Multi-Grain,Multi-grain Base,Cereal Base,Moderate,3,2,1,Consume occasionally
+Biscuit,Biscuit Base,Cereal Base,Moderate,3,2,1,Consume occasionally
+Cookie,Cookie Base,Cereal Base,Moderate,3,2,1,Consume occasionally
+Digestive Biscuit,Digestive Biscuit Base,Cereal Base,Moderate,3,2,1,Consume occasionally
+Ammonium Carbonates,Ammonium Carbonates,Raising Agent,Moderate,3,2,1,Consume occasionally
+Sodium Carbonates,Sodium Carbonates,Raising Agent,Moderate,3,2,1,Consume occasionally
+Potassium Carbonate,Potassium Carbonate,Raising Agent,Moderate,3,2,1,Consume occasionally
+Disodium Diphosphate,Disodium Diphosphate,Raising Agent,Moderate,3,2,1,Consume occasionally
+Calcium Phosphates,Calcium Phosphates,Raising Agent,Moderate,3,2,1,Consume occasionally
+Potassium Bicarbonate,Potassium Bicarbonate,Raising Agent,Moderate,3,2,1,Consume occasionally
+Datem,DATEM,Emulsifier,Moderate,3,2,1,Consume occasionally
+Calcium Stearoyl Lactylate,Calcium Stearoyl Lactylate,Emulsifier,Moderate,3,2,1,Consume occasionally
+Acetylated Monoglycerides,Acetylated Monoglycerides,Emulsifier,Moderate,3,2,1,Consume occasionally
+Lactic Acid Esters Of Monoglycerides,Lactic Acid Esters of Monoglycerides,Emulsifier,Moderate,3,2,1,Consume occasionally
+Sucrose Fatty Acid Esters,Sucrose Fatty Acid Esters,Emulsifier,Moderate,3,2,1,Consume occasionally
+Artificial Flavour,Composite artificial flavour,Flavour System,Moderate,3,2,1,Consume occasionally
+Bakery Processing,Processing aid,Processing Aid,Moderate,3,2,1,Consume occasionally
+Edible Fat,Composite fat blend,Fat System,Moderate,3,2,1,Consume occasionally
+Fat,Composite fat blend,Fat System,Moderate,3,2,1,Consume occasionally
+Natural Flavour,Natural flavour blend,Flavour System,Safe,1,1,1,Safe to consume
+Bakery,Bakery composite base,Bakery Base,Moderate,3,2,1,Consume occasionally
+Vitamin & Mineral,Vitamin & mineral mix,Fortification,Safe,1,1,1,Safe to consume
+Advanced Seasoning,Composite seasoning system,Seasoning System,Moderate,3,2,1,Consume occasionally
+Snack Flavour,Snack flavour blend,Flavour Matrix,Moderate,3,2,1,Consume occasionally
+Dairy Flavour,Milk-derived flavour base,Dairy Flavour,Moderate,3,2,1,Consume occasionally
+Cereal Composite,Mixed cereal base,Cereal Base,Moderate,3,2,1,Consume occasionally
+Functional Nutrition,Functional nutrient mix,Functional Nutrition,Safe,1,1,1,Safe to consume
+Texture,Texture modifier,Texture Agent,Moderate,3,2,1,Consume occasionally
+Texture & Mouthfeel,Texture modifier,Texture Agent,Moderate,3,2,1,Consume occasionally
+Atta,"Whole wheat flour,Gehu atta",Cereal,Moderate,3,2,1,Consume occasionally
+Maida,Refined wheat flour,Cereal,Moderate,3,2,1,Consume occasionally
+Sooji / Rava,Semolina,Cereal,Moderate,3,2,1,Consume occasionally
+Poha,Flattened rice,Cereal,Safe,1,1,1,Safe to consume
+Aval,Beaten rice,Cereal,Safe,1,1,1,Safe to consume
+Idli Rice,Parboiled rice,Cereal,Safe,1,1,1,Safe to consume
+Dosa Rice,Rice blend,Cereal,Safe,1,1,1,Safe to consume
+Besan,Chickpea flour,Pulse,Safe,1,1,1,Safe to consume
+Chana Dal Powder,Bengal gram powder,Pulse,Safe,1,1,1,Safe to consume
+Toor Dal Flour,Pigeon pea flour,Pulse,Safe,1,1,1,Safe to consume
+Urad Dal Flour,Black gram flour,Pulse,Safe,1,1,1,Safe to consume
+Moong Dal Flour,Green gram flour,Pulse,Safe,1,1,1,Safe to consume
+Rice Bran,Rice outer layer,Cereal,Moderate,3,2,1,Consume occasionally
+Rice Husk Extract,Rice fiber,Fiber,Safe,1,1,1,Safe to consume
+Palmolein Oil,Palmolein Oil,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Til Oil,Til Oil,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Gingelly Oil,Gingelly Oil,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Copra Oil,Copra Oil,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Vanaspati,Vanaspati,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Dalda,Dalda,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Desi Ghee,Desi Ghee,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Cow Ghee,Cow Ghee,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Buffalo Ghee,Buffalo Ghee,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Hydrogenated Fat,Hydrogenated Fat,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Bakery Shortening,Bakery Shortening,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Confectionery Fat,Confectionery Fat,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Vegetable Fat,Vegetable Fat Blend,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Edible Oil,Edible Oil Blend,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Double Refined Oil,Double Refined Oil,Edible Oil/Fat,Moderate,3,2,1,Consume occasionally
+Jeera,Jeera,Spice,Safe,1,1,1,Safe to consume
+Jeera Powder,Jeera Powder,Spice,Safe,1,1,1,Safe to consume
+Dhania,Dhania,Spice,Safe,1,1,1,Safe to consume
+Dhania Powder,Dhania Powder,Spice,Safe,1,1,1,Safe to consume
+Mirchi Powder,Mirchi Powder,Spice,Safe,1,1,1,Safe to consume
+Kashmiri Chilli,Kashmiri Chilli,Spice,Safe,1,1,1,Safe to consume
+Byadgi Chilli,Byadgi Chilli,Spice,Safe,1,1,1,Safe to consume
+Pepper Powder,Pepper Powder,Spice,Safe,1,1,1,Safe to consume
+Milagu,Milagu,Spice,Safe,1,1,1,Safe to consume
+Saunf,Saunf,Spice,Safe,1,1,1,Safe to consume
+Ajwain,Ajwain,Spice,Safe,1,1,1,Safe to consume
+Omam,Omam,Spice,Safe,1,1,1,Safe to consume
+Kalajeera,Kalajeera,Spice,Safe,1,1,1,Safe to consume
+Kalonji,Kalonji,Spice,Safe,1,1,1,Safe to consume
+Methi Dana,Methi Dana,Spice,Safe,1,1,1,Safe to consume
+Methi Powder,Methi Powder,Spice,Safe,1,1,1,Safe to consume
+Hing,Hing,Spice,Safe,1,1,1,Safe to consume
+Asafoetida Compound,Asafoetida Compound,Spice,Safe,1,1,1,Safe to consume
+Clove Powder,Clove Powder,Spice,Safe,1,1,1,Safe to consume
+Lavang,Lavang,Spice,Safe,1,1,1,Safe to consume
+Elaichi,Elaichi,Spice,Safe,1,1,1,Safe to consume
+Green Cardamom,Green Cardamom,Spice,Safe,1,1,1,Safe to consume
+Black Cardamom,Black Cardamom,Spice,Safe,1,1,1,Safe to consume
+Cinnamon,Cinnamon,Spice,Safe,1,1,1,Safe to consume
+Dalchini,Dalchini,Spice,Safe,1,1,1,Safe to consume
+Nutmeg,Nutmeg,Spice,Safe,1,1,1,Safe to consume
+Jaiphal,Jaiphal,Spice,Safe,1,1,1,Safe to consume
+Mace,Mace,Spice,Safe,1,1,1,Safe to consume
+Javitri,Javitri,Spice,Safe,1,1,1,Safe to consume
+Star Anise,Star Anise,Spice,Safe,1,1,1,Safe to consume
+Chakra Phool,Chakra Phool,Spice,Safe,1,1,1,Safe to consume
+Bay Leaf,Bay Leaf,Spice,Safe,1,1,1,Safe to consume
+Tej Patta,Tej Patta,Spice,Safe,1,1,1,Safe to consume
+Dry Ginger,Dry Ginger,Spice,Safe,1,1,1,Safe to consume
+Sukku,Sukku,Spice,Safe,1,1,1,Safe to consume
+Turmeric,Turmeric,Spice,Safe,1,1,1,Safe to consume
+Haldi,Haldi,Spice,Safe,1,1,1,Safe to consume
+Kasturi Methi,Kasturi Methi,Spice,Safe,1,1,1,Safe to consume
+Curry Leaf,Curry Leaf,Spice,Safe,1,1,1,Safe to consume
+Kariveppilai,Kariveppilai,Spice,Safe,1,1,1,Safe to consume
+Mint,Mint,Spice,Safe,1,1,1,Safe to consume
+Pudina,Pudina,Spice,Safe,1,1,1,Safe to consume
+Coriander Leaf,Coriander Leaf,Spice,Safe,1,1,1,Safe to consume
+Permitted Colour,Permitted Food Colour,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Permitted Synthetic Colour,Permitted Synthetic Colour,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Permitted Natural Colour,Permitted Natural Colour,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Added Flavours,Added Flavours,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Nature Identical Flavour,Nature Identical Flavour,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Artificial Flavouring Substance,Artificial Flavouring Substance,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Flavouring,Flavouring Preparation,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Taste Maker,Taste Maker,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Masala,Masala Mix,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Sprinkler Masala,Sprinkler Masala,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Ready,Ready Mix,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Premix,Premix,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Edible Common Salt,Edible Common Salt,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Vacuum Dried,Vacuum Dried Ingredient,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Spray Dried,Spray Dried Ingredient,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Dehydrated,Dehydrated Ingredient,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Grade,Food Grade Ingredient,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Emulsifying,Emulsifying System,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Raising,Raising Agent System,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Acidity Regulator,Acidity Regulator System,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Anti Caking,Anti Caking System,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Preservative,Preservative System,Generic Label Term,Moderate,3,2,1,Consume occasionally
+Tulsi,Tulsi,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Brahmi,Brahmi,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Ashwagandha,Ashwagandha,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Shatavari,Shatavari,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Amla,Amla,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Triphala,Triphala,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Giloy,Giloy,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Neem,Neem,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Moringa,Moringa,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Curry Leaf Extract,Curry Leaf Extract,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Fenugreek Leaf,Fenugreek Leaf,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Drumstick Leaf,Drumstick Leaf,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Aloe Vera,Aloe Vera,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Licorice,Licorice,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Mulethi,Mulethi,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Ginger Extract,Ginger Extract,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Garlic Extract,Garlic Extract,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Peppermint Extract,Peppermint Extract,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Fennel Extract,Fennel Extract,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Coriander Extract,Coriander Extract,Herbal Ingredient,Moderate,3,2,1,Consume occasionally
+Heat Treated,Heat Treated Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Roasted,Roasted Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Baked,Baked Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Fried,Fried Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Sun Dried,Sun Dried Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Cold Pressed,Cold Pressed Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Naturally,Naturally Processed,Processing Descriptor,Safe,1,1,1,Safe to consume
+Traditionally,Traditionally Processed,Processing Descriptor,Safe,1,1,1,Safe to consume
+Machine,Machine Processed,Processing Descriptor,Safe,1,1,1,Safe to consume
+Low Fat,Low Fat Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Reduced Sugar,Reduced Sugar Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Fortified,Fortified Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Enriched,Enriched Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+High Fibre,High Fibre Ingredient,Processing Descriptor,Safe,1,1,1,Safe to consume
+Protein Enriched,Protein Enriched,Processing Descriptor,Safe,1,1,1,Safe to consume
+Broken Wheat,Dalia,Cereal,Safe,1,1,1,Safe to consume
+Parboiled Rice,Boiled rice,Cereal,Safe,1,1,1,Safe to consume
+Basmati Rice,Aromatic rice,Cereal,Safe,1,1,1,Safe to consume
+Red Rice,Unpolished rice,Cereal,Safe,1,1,1,Safe to consume
+Foxtail Millet,Thinai,Millet,Safe,1,1,1,Safe to consume
+Little Millet,Samai,Millet,Safe,1,1,1,Safe to consume
+Kodo Millet,Varagu,Millet,Safe,1,1,1,Safe to consume
+Corn Oil,Maize oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Liquid Jaggery,Cane syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Curd Powder,Dried yogurt,Dairy,Moderate,3,2,1,Consume occasionally
+Paneer,Cottage cheese,Dairy,Moderate,3,2,1,Consume occasionally
+Milk Powder,Dried milk,Dairy,Moderate,3,2,1,Consume occasionally
+White Sesame Seeds,Til seeds,Seed,Safe,1,1,1,Safe to consume
+Black Sesame Seeds,Karuppu ellu,Seed,Safe,1,1,1,Safe to consume
+Poppy Seeds,Khus khus,Seed,Moderate,3,2,1,Consume occasionally
+Black Peppercorns,Pepper,Spice,Safe,1,1,1,Safe to consume
+Cumin Powder,Jeera powder,Spice,Safe,1,1,1,Safe to consume
+Coriander Powder,Dhania powder,Spice,Safe,1,1,1,Safe to consume
+Red Chilli Powder,Lal mirch,Spice,Moderate,3,2,1,Consume occasionally
+Dehydrated Onion,Dried onion,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Garlic,Dried garlic,Vegetable,Safe,1,1,1,Safe to consume
+Tomato Paste,Concentrated tomato,Vegetable,Safe,1,1,1,Safe to consume
+Bread Crumbs,Dried bread,Bakery,Moderate,3,2,1,Consume occasionally
+Wheat Gluten,Gluten,Protein,Moderate,3,2,1,Consume occasionally
+Disodium Inosinate,INS 631,Flavour Enhancer,Moderate,3,2,1,Consume occasionally
+Disodium Guanylate,INS 627,Flavour Enhancer,Moderate,3,2,1,Consume occasionally
+Instant Coffee,Coffee powder,Beverage,Moderate,3,2,1,Consume occasionally
+Tea Powder,Black tea,Beverage,Moderate,3,2,1,Consume occasionally
+Pearl Millet,Bajra,Millet,Safe,1,1,1,Safe to consume
+Finger Millet,Ragi,Millet,Safe,1,1,1,Safe to consume
+Barnyard Millet,Kuthiraivali,Millet,Safe,1,1,1,Safe to consume
+Proso Millet,Pani varagu,Millet,Safe,1,1,1,Safe to consume
+Brown Rice,Unpolished rice,Cereal,Safe,1,1,1,Safe to consume
+Jeerakasala Rice,Aromatic rice,Cereal,Safe,1,1,1,Safe to consume
+Matta Rice,Kerala red rice,Cereal,Safe,1,1,1,Safe to consume
+Green Gram,Moong bean,Pulse,Safe,1,1,1,Safe to consume
+Black Gram,Urad dal,Pulse,Safe,1,1,1,Safe to consume
+Bengal Gram,Chana dal,Pulse,Safe,1,1,1,Safe to consume
+Red Lentil,Masoor dal,Pulse,Safe,1,1,1,Safe to consume
+Horse Gram,Kollu,Pulse,Safe,1,1,1,Safe to consume
+Field Bean,Mochai,Pulse,Safe,1,1,1,Safe to consume
+Soybean,Soya bean,Pulse,Moderate,3,2,1,Consume occasionally
+Almonds,Badam,Nut,Safe,1,1,1,Safe to consume
+Cashew Nuts,Kaju,Nut,Moderate,3,2,1,Consume occasionally
+Walnuts,Akhrot,Nut,Safe,1,1,1,Safe to consume
+Peanuts,Groundnut,Nut,Moderate,3,2,1,Consume occasionally
+Pistachios,Pista,Nut,Safe,1,1,1,Safe to consume
+Hazelnuts,Nut,Nut,Safe,1,1,1,Safe to consume
+Flax Seeds,Linseed,Seed,Moderate,3,2,1,Consume occasionally
+Chia Seeds,Seed,Seed,Moderate,3,2,1,Consume occasionally
+Pumpkin Seeds,Seed,Seed,Safe,1,1,1,Safe to consume
+Sunflower Seeds,Seed,Seed,Safe,1,1,1,Safe to consume
+Raisin,Dried grape,Fruit,Moderate,3,2,1,Consume occasionally
+Dates,Dry dates,Fruit,Moderate,3,2,1,Consume occasionally
+Fig,Anjeer,Fruit,Moderate,3,2,1,Consume occasionally
+Apricot,Dried apricot,Fruit,Moderate,3,2,1,Consume occasionally
+Cranberry,Dried cranberry,Fruit,Moderate,3,2,1,Consume occasionally
+Apple Powder,Dehydrated apple,Fruit,Safe,1,1,1,Safe to consume
+Banana Powder,Dehydrated banana,Fruit,Safe,1,1,1,Safe to consume
+Potato Flakes,Dehydrated potato,Vegetable,Safe,1,1,1,Safe to consume
+Butter,Dairy butter,Dairy Fat,Moderate,3,2,1,Consume occasionally
+Ghee,Clarified butter,Dairy Fat,Moderate,3,2,1,Consume occasionally
+Skimmed Milk,Low fat milk,Dairy,Safe,1,1,1,Safe to consume
+Full Cream Milk,Whole milk,Dairy,Moderate,3,2,1,Consume occasionally
+Buttermilk,Chaas,Dairy,Safe,1,1,1,Safe to consume
+Cheddar Cheese,Cheese,Dairy,Moderate,3,2,1,Consume occasionally
+Mozzarella Cheese,Cheese,Dairy,Moderate,3,2,1,Consume occasionally
+Stevia Extract,Natural sweetener,Sweetener,Moderate,3,2,1,Consume occasionally
+Active Yeast,Baker's yeast,Bakery,Safe,1,1,1,Safe to consume
+Wheat Starch,Starch,Bakery,Safe,1,1,1,Safe to consume
+Fenugreek Leaves,Methi leaves,Herb,Moderate,3,2,1,Consume occasionally
+Curry Leaves,Kariveppilai,Herb,Safe,1,1,1,Safe to consume
+Lemongrass,Herb,Herb,Safe,1,1,1,Safe to consume
+Rosemary,Herb,Herb,Safe,1,1,1,Safe to consume
+Thyme,Herb,Herb,Safe,1,1,1,Safe to consume
+Green Tea,Tea leaves,Beverage,Moderate,3,2,1,Consume occasionally
+Black Tea,Tea leaves,Beverage,Moderate,3,2,1,Consume occasionally
+Instant Tea,Tea powder,Beverage,Moderate,3,2,1,Consume occasionally
+Fruit Juice Concentrate,Concentrated juice,Beverage,Moderate,3,2,1,Consume occasionally
+Table Salt,Common salt,Salt,Moderate,3,2,1,Consume occasionally
+Rock Salt,Sendha namak,Salt,Moderate,3,2,1,Consume occasionally
+Refined Soybean Oil,Soy oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Palmolein Oil,Palmolein,Edible Oil,Moderate,3,2,1,Consume occasionally
+Brown Sugar,Unrefined sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Powdered Sugar,Icing sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Glucose Powder,Dextrose,Sweetener,Moderate,3,2,1,Consume occasionally
+Fresh Cream,Milk cream,Dairy,Moderate,3,2,1,Consume occasionally
+Green Peas,Peas,Vegetable,Safe,1,1,1,Safe to consume
+Sweet Corn,Corn kernels,Vegetable,Safe,1,1,1,Safe to consume
+Mixed Vegetables,Vegetable mix,Vegetable,Safe,1,1,1,Safe to consume
+Mango Pulp,Mango puree,Fruit,Moderate,3,2,1,Consume occasionally
+Pineapple Pulp,Pineapple puree,Fruit,Moderate,3,2,1,Consume occasionally
+Orange Juice Concentrate,Orange concentrate,Fruit,Moderate,3,2,1,Consume occasionally
+Cornflakes,Toasted corn cereal,Cereal,Moderate,3,2,1,Consume occasionally
+Oats,Rolled oats,Cereal,Safe,1,1,1,Safe to consume
+Rusk,Twice baked bread,Bakery,Moderate,3,2,1,Consume occasionally
+Instant Malt Drink,Malt beverage,Beverage,Moderate,3,2,1,Consume occasionally
+Carbonated Water,Soda water,Beverage,Safe,1,1,1,Safe to consume
+Fruit Drink Concentrate,Fruit based drink,Beverage,Moderate,3,2,1,Consume occasionally
+Sodium Chloride,Salt,Additive,Moderate,3,2,1,Consume occasionally
+Calcium Phosphate,INS 341,Additive,Safe,1,1,1,Safe to consume
+Tapioca Starch,Sabudana starch,Starch,Safe,1,1,1,Safe to consume
+Arrowroot Powder,Arrowroot starch,Starch,Safe,1,1,1,Safe to consume
+Idli Batter,Fermented rice batter,Prepared Food,Moderate,3,2,1,Consume occasionally
+Dosa Batter,Fermented batter,Prepared Food,Moderate,3,2,1,Consume occasionally
+Chapati Flour,Wheat flour mix,Flour,Moderate,3,2,1,Consume occasionally
+Sev,Gram flour snack,Snack,Moderate,3,2,1,Consume occasionally
+Bhujia,Spiced gram flour snack,Snack,Moderate,3,2,1,Consume occasionally
+Mixture,Namkeen mix,Snack,Moderate,3,2,1,Consume occasionally
+Murukku,Rice flour snack,Snack,Moderate,3,2,1,Consume occasionally
+Papad,Lentil wafer,Snack,Moderate,3,2,1,Consume occasionally
+Tomato Ketchup,Tomato sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Chilli Sauce,Hot sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Soy Sauce,Fermented soy sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Vinegar,Acetic acid solution,Condiment,Moderate,3,2,1,Consume occasionally
+Frozen Peas,Frozen green peas,Vegetable,Safe,1,1,1,Safe to consume
+Frozen Corn,Frozen sweet corn,Vegetable,Safe,1,1,1,Safe to consume
+Chicken Powder,Dehydrated chicken,Protein,Moderate,3,2,1,Consume occasionally
+Egg Powder,Dried egg,Protein,Moderate,3,2,1,Consume occasionally
+Chocolate Liquor,Cocoa mass,Confectionery,Moderate,3,2,1,Consume occasionally
+Cocoa Butter,Cocoa fat,Confectionery,Moderate,3,2,1,Consume occasionally
+Milk Chocolate,Chocolate,Confectionery,Moderate,3,2,1,Consume occasionally
+Caffeine,Stimulant,Additive,Moderate,3,2,1,Consume occasionally
+Mango Pickle,Pickled mango,Condiment,Moderate,3,2,1,Consume occasionally
+Lime Pickle,Pickled lime,Condiment,Moderate,3,2,1,Consume occasionally
+Mixed Vegetable Pickle,Pickle,Condiment,Moderate,3,2,1,Consume occasionally
+Ginger Paste,Ground ginger,Condiment,Safe,1,1,1,Safe to consume
+Garlic Paste,Ground garlic,Condiment,Safe,1,1,1,Safe to consume
+Coconut Milk,Extracted coconut milk,Prepared Food,Moderate,3,2,1,Consume occasionally
+Coconut Cream,Thick coconut milk,Prepared Food,Moderate,3,2,1,Consume occasionally
+Tomato Puree,Processed tomato,Prepared Food,Safe,1,1,1,Safe to consume
+Ginger Garlic Paste,Ginger & garlic,Prepared Food,Safe,1,1,1,Safe to consume
+Bread,Baked bread,Bakery,Moderate,3,2,1,Consume occasionally
+Bun,Sweet bread,Bakery,Moderate,3,2,1,Consume occasionally
+Cookies,Biscuits,Bakery,Moderate,3,2,1,Consume occasionally
+Breakfast Cereal,Ready cereal,Cereal,Moderate,3,2,1,Consume occasionally
+Soft Drink,Carbonated beverage,Beverage,Moderate,3,2,1,Consume occasionally
+Energy Drink,Caffeinated beverage,Beverage,Moderate,3,2,1,Consume occasionally
+Fruit Juice,Packaged juice,Beverage,Moderate,3,2,1,Consume occasionally
+Milk Shake,Flavoured milk,Beverage,Moderate,3,2,1,Consume occasionally
+Lassi,Yogurt drink,Beverage,Moderate,3,2,1,Consume occasionally
+Vegetable Margarine,Fat spread,Fat,Moderate,3,2,1,Consume occasionally
+Mayonnaise,Egg based spread,Condiment,Moderate,3,2,1,Consume occasionally
+Salad Dressing,Oil based dressing,Condiment,Moderate,3,2,1,Consume occasionally
+Milk Toffee,Milk candy,Confectionery,Moderate,3,2,1,Consume occasionally
+Chocolate Syrup,Chocolate flavoured syrup,Confectionery,Moderate,3,2,1,Consume occasionally
+Caramel Sauce,Caramel syrup,Confectionery,Moderate,3,2,1,Consume occasionally
+Carrot,Fresh carrot,Vegetable,Safe,1,1,1,Safe to consume
+Onion,Fresh onion,Vegetable,Safe,1,1,1,Safe to consume
+Tomato,Fresh tomato,Vegetable,Safe,1,1,1,Safe to consume
+Green Chilli,Fresh chilli,Vegetable,Safe,1,1,1,Safe to consume
+Banana,Fresh banana,Fruit,Safe,1,1,1,Safe to consume
+Apple,Fresh apple,Fruit,Safe,1,1,1,Safe to consume
+Orange,Fresh orange,Fruit,Safe,1,1,1,Safe to consume
+Grapes,Fresh grapes,Fruit,Safe,1,1,1,Safe to consume
+Pomegranate,Fresh pomegranate,Fruit,Safe,1,1,1,Safe to consume
+Cooking Butter,Butter,Dairy Fat,Moderate,3,2,1,Consume occasionally
+Cooking Ghee,Clarified butter,Dairy Fat,Moderate,3,2,1,Consume occasionally
+Boiled Egg,Cooked egg,Protein,Moderate,3,2,1,Consume occasionally
+Cooked Chicken,Cooked poultry,Protein,Moderate,3,2,1,Consume occasionally
+Cooked Fish,Cooked fish,Protein,Moderate,3,2,1,Consume occasionally
+Curd,Yogurt,Dairy,Safe,1,1,1,Safe to consume
+Fermented Batter,Fermented rice batter,Prepared Food,Moderate,3,2,1,Consume occasionally
+Rose Essence,Rose flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+Kewra Essence,Pandan flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+Chickpeas,Kabuli chana,Pulse,Safe,1,1,1,Safe to consume
+Black Chickpeas,Kala chana,Pulse,Safe,1,1,1,Safe to consume
+Green Peas Flour,Pea flour,Pulse,Safe,1,1,1,Safe to consume
+Lentil Flour,Dal flour,Pulse,Safe,1,1,1,Safe to consume
+Dehydrated Carrot,Dried carrot,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Tomato,Dried tomato,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Spinach,Dried spinach,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Capsicum,Dried capsicum,Vegetable,Safe,1,1,1,Safe to consume
+Guava Pulp,Guava puree,Fruit,Moderate,3,2,1,Consume occasionally
+Papaya Pulp,Papaya puree,Fruit,Moderate,3,2,1,Consume occasionally
+Strawberry Pulp,Strawberry puree,Fruit,Moderate,3,2,1,Consume occasionally
+Mixed Fruit Pulp,Fruit blend,Fruit,Moderate,3,2,1,Consume occasionally
+Fennel Seeds,Saunf,Spice,Safe,1,1,1,Safe to consume
+Paneer Cubes,Processed paneer,Prepared Food,Moderate,3,2,1,Consume occasionally
+Tofu,Soy curd,Prepared Food,Moderate,3,2,1,Consume occasionally
+Cooked Rice,Steamed rice,Prepared Food,Safe,1,1,1,Safe to consume
+Puff Pastry,Bakery pastry,Bakery,Moderate,3,2,1,Consume occasionally
+Wafer Biscuits,Wafer biscuits,Bakery,Moderate,3,2,1,Consume occasionally
+Instant Noodles,Noodle product,Prepared Food,Moderate,3,2,1,Consume occasionally
+Herbal Tea,Herb infused tea,Beverage,Moderate,3,2,1,Consume occasionally
+Lemon Drink,Lemon beverage,Beverage,Moderate,3,2,1,Consume occasionally
+Electrolyte Drink,Salt sugar drink,Beverage,Moderate,3,2,1,Consume occasionally
+Sodium Metabisulphite,INS 223,Preservative,Moderate,3,2,1,Consume occasionally
+Refined Mustard Oil,Mustard oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Rice Bran Oil,Rice bran oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Liquid Glucose Syrup,Glucose syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Pasta,Wheat pasta,Prepared Food,Moderate,3,2,1,Consume occasionally
+Macaroni,Pasta product,Prepared Food,Moderate,3,2,1,Consume occasionally
+Vermicelli,Thin pasta,Prepared Food,Moderate,3,2,1,Consume occasionally
+Corn Chips,Corn snack,Snack,Moderate,3,2,1,Consume occasionally
+Green Chilli Sauce,Chilli sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Tomato Chutney,Tomato condiment,Condiment,Moderate,3,2,1,Consume occasionally
+Mint Chutney,Mint condiment,Condiment,Safe,1,1,1,Safe to consume
+Processed Cheese,Cheese,Dairy,Moderate,3,2,1,Consume occasionally
+Cheese Spread,Spreadable cheese,Dairy,Moderate,3,2,1,Consume occasionally
+Dehydrated Onion Flakes,Dried onion,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Garlic Flakes,Dried garlic,Vegetable,Safe,1,1,1,Safe to consume
+Flavoured Milk,Milk beverage,Beverage,Moderate,3,2,1,Consume occasionally
+Instant Soup,Soup mix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Jowar Flour,Sorghum flour,Flour,Safe,1,1,1,Safe to consume
+Bajra Flour,Pearl millet flour,Flour,Safe,1,1,1,Safe to consume
+Upma Mix,Semolina mix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Poha Mix,Flattened rice mix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Pongal Mix,Rice & dal mix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Banana Chips,Fried banana slices,Snack,Moderate,3,2,1,Consume occasionally
+Potato Chips,Fried potato slices,Snack,Moderate,3,2,1,Consume occasionally
+Peanut Chikki,Groundnut brittle,Confectionery,Moderate,3,2,1,Consume occasionally
+Tamarind Paste,Tamarind extract,Condiment,Moderate,3,2,1,Consume occasionally
+Coconut Chutney,Coconut based chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Coriander Chutney,Coriander based chutney,Condiment,Safe,1,1,1,Safe to consume
+Flavoured Yogurt,Sweetened yogurt,Dairy,Moderate,3,2,1,Consume occasionally
+Milk Cream Powder,Dried cream,Dairy,Moderate,3,2,1,Consume occasionally
+Sodium Acetate,INS 262,Additive,Safe,1,1,1,Safe to consume
+Calcium Sulphate,INS 516,Additive,Safe,1,1,1,Safe to consume
+Instant Oats,Quick oats,Cereal,Safe,1,1,1,Safe to consume
+Muesli,Breakfast cereal mix,Cereal,Moderate,3,2,1,Consume occasionally
+Corn Semolina,Maize sooji,Cereal,Safe,1,1,1,Safe to consume
+Roasted Peanuts,Roasted groundnuts,Snack,Moderate,3,2,1,Consume occasionally
+Salted Cashews,Cashew snack,Snack,Moderate,3,2,1,Consume occasionally
+Roasted Chana,Roasted bengal gram,Snack,Safe,1,1,1,Safe to consume
+Peanut Butter,Ground peanut spread,Spread,Moderate,3,2,1,Consume occasionally
+Chocolate Spread,Cocoa spread,Spread,Moderate,3,2,1,Consume occasionally
+Jam,Fruit preserve,Condiment,Moderate,3,2,1,Consume occasionally
+Frozen Paratha,Frozen flatbread,Prepared Food,Moderate,3,2,1,Consume occasionally
+Ready Curry,Packaged curry,Prepared Food,Moderate,3,2,1,Consume occasionally
+Ready Rice,Ready to eat rice,Prepared Food,Moderate,3,2,1,Consume occasionally
+Flavoured Water,Infused water,Beverage,Safe,1,1,1,Safe to consume
+Cold Coffee,Coffee beverage,Beverage,Moderate,3,2,1,Consume occasionally
+Iced Tea,Chilled tea,Beverage,Moderate,3,2,1,Consume occasionally
+Oat Bran,Outer layer of oats,Cereal,Safe,1,1,1,Safe to consume
+Split Green Gram,Moong dal,Pulse,Safe,1,1,1,Safe to consume
+Split Black Gram,Urad dal,Pulse,Safe,1,1,1,Safe to consume
+Sesame Oil Cake,Til oil cake,Seed,Moderate,3,2,1,Consume occasionally
+Groundnut Oil Cake,Peanut oil cake,Seed,Moderate,3,2,1,Consume occasionally
+Dehydrated Mushroom,Dried mushroom,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Cabbage,Dried cabbage,Vegetable,Safe,1,1,1,Safe to consume
+Pineapple Juice Concentrate,Pineapple concentrate,Fruit,Moderate,3,2,1,Consume occasionally
+Apple Juice Concentrate,Apple concentrate,Fruit,Moderate,3,2,1,Consume occasionally
+Crackers,Baked crackers,Bakery,Moderate,3,2,1,Consume occasionally
+Breadsticks,Baked bread snack,Bakery,Moderate,3,2,1,Consume occasionally
+Noodles,Wheat noodles,Prepared Food,Moderate,3,2,1,Consume occasionally
+Mustard Sauce,Mustard condiment,Condiment,Moderate,3,2,1,Consume occasionally
+Barbecue Sauce,BBQ sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Instant Cocoa Drink,Cocoa beverage,Beverage,Moderate,3,2,1,Consume occasionally
+Malt Beverage Powder,Malted drink mix,Beverage,Moderate,3,2,1,Consume occasionally
+Sodium Hexametaphosphate,INS 452,Additive,Moderate,3,2,1,Consume occasionally
+Rolled Oats,Flattened oats,Cereal,Safe,1,1,1,Safe to consume
+Broken Rice,Rice fragments,Cereal,Safe,1,1,1,Safe to consume
+Rice Vermicelli,Rice sevai,Cereal,Safe,1,1,1,Safe to consume
+Chickpea Flour,Besan,Pulse,Safe,1,1,1,Safe to consume
+Black Eyed Peas,Cowpea,Pulse,Safe,1,1,1,Safe to consume
+White Peas,Safed matar,Pulse,Safe,1,1,1,Safe to consume
+Watermelon Seeds,Seeds,Seed,Safe,1,1,1,Safe to consume
+Muskmelon Seeds,Seeds,Seed,Safe,1,1,1,Safe to consume
+Dehydrated Beetroot,Dried beetroot,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Okra,Dried okra,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Pumpkin,Dried pumpkin,Vegetable,Safe,1,1,1,Safe to consume
+Mixed Berry Pulp,Berry puree,Fruit,Moderate,3,2,1,Consume occasionally
+Cultured Butter,Fermented butter,Dairy Fat,Moderate,3,2,1,Consume occasionally
+Sour Cream,Fermented cream,Dairy,Moderate,3,2,1,Consume occasionally
+Nachos,Corn tortilla chips,Snack,Moderate,3,2,1,Consume occasionally
+Tortilla Chips,Corn chips,Snack,Moderate,3,2,1,Consume occasionally
+Bread Roll,Baked bread,Bakery,Moderate,3,2,1,Consume occasionally
+Garlic Chilli Sauce,Garlic chilli condiment,Condiment,Moderate,3,2,1,Consume occasionally
+Sweet Chilli Sauce,Sweet chilli condiment,Condiment,Moderate,3,2,1,Consume occasionally
+Instant Lemon Drink,Lemon drink mix,Beverage,Moderate,3,2,1,Consume occasionally
+Calcium Stearate,INS 470,Additive,Moderate,3,2,1,Consume occasionally
+Puffed Rice,Murmura,Cereal,Safe,1,1,1,Safe to consume
+Flattened Rice,Poha,Cereal,Safe,1,1,1,Safe to consume
+Rice Flakes,Aval,Cereal,Safe,1,1,1,Safe to consume
+Split Pigeon Pea,Toor dal,Pulse,Safe,1,1,1,Safe to consume
+Split Red Lentil,Masoor dal,Pulse,Safe,1,1,1,Safe to consume
+Fox Nuts,Makhana,Nut,Safe,1,1,1,Safe to consume
+Coconut Flakes,Dried coconut,Nut,Moderate,3,2,1,Consume occasionally
+Dehydrated Sweet Potato,Dried sweet potato,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Ridge Gourd,Dried ridge gourd,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Bottle Gourd,Dried bottle gourd,Vegetable,Safe,1,1,1,Safe to consume
+Jackfruit Pulp,Jackfruit puree,Fruit,Moderate,3,2,1,Consume occasionally
+Custard Apple Pulp,Sitaphal puree,Fruit,Moderate,3,2,1,Consume occasionally
+Khakhra,Roasted wheat snack,Snack,Moderate,3,2,1,Consume occasionally
+Mathri,Fried wheat snack,Snack,Moderate,3,2,1,Consume occasionally
+Thepla,Spiced flatbread,Snack,Moderate,3,2,1,Consume occasionally
+Tamarind Concentrate,Concentrated tamarind,Condiment,Moderate,3,2,1,Consume occasionally
+Ginger Chutney,Ginger based chutney,Condiment,Safe,1,1,1,Safe to consume
+Coconut Water,Packaged coconut water,Beverage,Safe,1,1,1,Safe to consume
+Sugarcane Juice,Cane juice,Beverage,Moderate,3,2,1,Consume occasionally
+Palm Sugar,Palmyra sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Caramel,Caramel flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+Vanilla,Vanilla flavour,Flavouring,Moderate,3,2,1,Consume occasionally
+UHT Treated Milk,Ultra heat treated milk,Dairy,Moderate,3,2,1,Consume occasionally
+Toffee Flavour,Toffee essence,Flavouring,Moderate,3,2,1,Consume occasionally
+Nature Identical Flavouring Substances,Synthetic nature-identical flavours,Flavouring,Moderate,3,2,1,Consume occasionally
+Semolina,Rava / Sooji,Cereal,Safe,1,1,1,Safe to consume
+Multigrain Flour,Mixed grain flour,Flour,Safe,1,1,1,Safe to consume
+Cornmeal,Coarse maize flour,Cereal,Safe,1,1,1,Safe to consume
+Condensed Whey,Concentrated whey,Dairy,Moderate,3,2,1,Consume occasionally
+Milk Permeate,Lactose rich milk fraction,Dairy,Moderate,3,2,1,Consume occasionally
+Cane Sugar Syrup,Sugarcane syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Invert Cane Sugar,Inverted sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Refined Corn Oil,Maize oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Rice Crackers,Puffed rice snack,Snack,Moderate,3,2,1,Consume occasionally
+Extruded Snack Pellets,Fried snack base,Snack,Moderate,3,2,1,Consume occasionally
+Instant Dessert Mix,Ready dessert powder,Prepared Food,Moderate,3,2,1,Consume occasionally
+White Sauce Base,Cream sauce base,Prepared Food,Moderate,3,2,1,Consume occasionally
+Cheese Sauce Base,Cheese flavoured sauce,Prepared Food,Moderate,3,2,1,Consume occasionally
+Gravy Base,Prepared curry base,Prepared Food,Moderate,3,2,1,Consume occasionally
+Sodium Caseinate,Milk protein salt,Additive,Moderate,3,2,1,Consume occasionally
+Ammonium Phosphate,Raising agent,Additive,Moderate,3,2,1,Consume occasionally
+Hazelnut Flavour,Hazelnut essence,Flavouring,Moderate,3,2,1,Consume occasionally
+Sorghum Semolina,Jowar rava,Cereal,Safe,1,1,1,Safe to consume
+Whole Green Gram,Whole moong,Pulse,Safe,1,1,1,Safe to consume
+Whole Black Gram,Whole urad,Pulse,Safe,1,1,1,Safe to consume
+Roasted Bengal Gram,Pottukadalai,Pulse,Safe,1,1,1,Safe to consume
+Lupin Beans,White lupin,Pulse,Moderate,3,2,1,Consume occasionally
+Brazil Nuts,Nut,Nut,Moderate,3,2,1,Consume occasionally
+Pine Nuts,Chilgoza,Nut,Moderate,3,2,1,Consume occasionally
+Hemp Seeds,Seed,Seed,Moderate,3,2,1,Consume occasionally
+Dehydrated Green Peas,Dried peas,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Cauliflower,Dried cauliflower,Vegetable,Safe,1,1,1,Safe to consume
+Dehydrated Broccoli,Dried broccoli,Vegetable,Safe,1,1,1,Safe to consume
+Dried Papaya,Papaya pieces,Fruit,Moderate,3,2,1,Consume occasionally
+Dried Mango,Mango pieces,Fruit,Moderate,3,2,1,Consume occasionally
+Dried Pineapple,Pineapple pieces,Fruit,Moderate,3,2,1,Consume occasionally
+Fruit Fibre,Fruit fibre,Fruit,Safe,1,1,1,Safe to consume
+Paneer Powder,Dried paneer,Dairy,Moderate,3,2,1,Consume occasionally
+Soy Milk Powder,Dried soy milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Almond Milk,Plant milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Virgin Coconut Oil,Cold pressed coconut oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Soya Chunks,Textured soy granules,Protein,Moderate,3,2,1,Consume occasionally
+Veg Burger Patty,Vegetable patty,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Idli Mix,Idli premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Dosa Mix,Dosa premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Tamarind Sauce,Tamarind based sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Mustard Paste,Ground mustard,Condiment,Moderate,3,2,1,Consume occasionally
+Rice Maltodextrin,Rice derived maltodextrin,Additive,Moderate,3,2,1,Consume occasionally
+Vegetable Glycerine,Glycerol,Additive,Safe,1,1,1,Safe to consume
+Sodium Aluminium Phosphate,Raising agent,Additive,Moderate,3,2,1,Consume occasionally
+Barnyard Millet Flour,Kuthiraivali flour,Millet,Safe,1,1,1,Safe to consume
+Little Millet Flour,Samai flour,Millet,Safe,1,1,1,Safe to consume
+Foxtail Millet Flour,Thinai flour,Millet,Safe,1,1,1,Safe to consume
+Green Gram Flour,Moong flour,Pulse,Safe,1,1,1,Safe to consume
+Black Gram Flour,Urad flour,Pulse,Safe,1,1,1,Safe to consume
+Pigeon Pea Flour,Toor flour,Pulse,Safe,1,1,1,Safe to consume
+Cashew Paste,Ground cashew,Nut,Moderate,3,2,1,Consume occasionally
+Almond Paste,Ground almond,Nut,Moderate,3,2,1,Consume occasionally
+Peanut Paste,Ground peanut,Nut,Moderate,3,2,1,Consume occasionally
+Mango Powder,Amchur,Fruit,Moderate,3,2,1,Consume occasionally
+Curd Starter Culture,Yogurt culture,Dairy,Safe,1,1,1,Safe to consume
+Milk Culture,Dairy culture,Dairy,Safe,1,1,1,Safe to consume
+Coconut Milk Powder,Dried coconut milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Instant Vada Mix,Vada premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Sambar Mix,Sambar premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Rasam Mix,Rasam premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Fried Lentil Snack,Dal snack,Snack,Moderate,3,2,1,Consume occasionally
+Rice Papad,Rice papad,Snack,Moderate,3,2,1,Consume occasionally
+Curry Paste,Spice paste,Condiment,Moderate,3,2,1,Consume occasionally
+Chilli Paste,Ground chilli,Condiment,Moderate,3,2,1,Consume occasionally
+Khoya,Milk solids,Dairy,Moderate,3,2,1,Consume occasionally
+Rabri Base,Concentrated milk base,Dairy,Moderate,3,2,1,Consume occasionally
+Condensed Milk Base,Sweetened milk base,Dairy,Moderate,3,2,1,Consume occasionally
+Fermented Rice Batter,Idli dosa batter,Prepared Food,Safe,1,1,1,Safe to consume
+Fermented Wheat Batter,Fermented wheat base,Prepared Food,Safe,1,1,1,Safe to consume
+Besan Flour,Chickpea flour,Pulse,Safe,1,1,1,Safe to consume
+Guava Powder,Dehydrated guava,Fruit,Moderate,3,2,1,Consume occasionally
+Pomegranate Powder,Dehydrated pomegranate,Fruit,Moderate,3,2,1,Consume occasionally
+Oat Milk,Oat based milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Rice Milk,Rice based milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Sunflower Lecithin,Plant lecithin,Emulsifier,Safe,1,1,1,Safe to consume
+Shea Butter,Vegetable fat,Edible Fat,Moderate,3,2,1,Consume occasionally
+Instant Poha Mix,Poha premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Upma Mix,Upma premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Pongal Mix,Pongal premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Mint Paste,Ground mint,Condiment,Safe,1,1,1,Safe to consume
+Coriander Paste,Ground coriander,Condiment,Safe,1,1,1,Safe to consume
+Tamarind Pulp,Processed tamarind,Condiment,Moderate,3,2,1,Consume occasionally
+Date Paste,Mashed dates,Sweetener,Moderate,3,2,1,Consume occasionally
+Fig Paste,Mashed figs,Sweetener,Moderate,3,2,1,Consume occasionally
+Lactic Acid Culture,Fermentation culture,Additive,Safe,1,1,1,Safe to consume
+Brown Rice Flour,Whole brown rice flour,Cereal,Safe,1,1,1,Safe to consume
+Idiyappam Flour,Rice noodle flour,Cereal,Safe,1,1,1,Safe to consume
+Yellow Split Pea,Pea dal,Pulse,Safe,1,1,1,Safe to consume
+Green Split Pea,Green pea dal,Pulse,Safe,1,1,1,Safe to consume
+Tiger Nuts,Chufa nuts,Nut,Moderate,3,2,1,Consume occasionally
+Lotus Seeds,Makhana seeds,Seed,Safe,1,1,1,Safe to consume
+Drumstick Powder,Moringa powder,Vegetable,Safe,1,1,1,Safe to consume
+Amla Powder,Indian gooseberry powder,Fruit,Safe,1,1,1,Safe to consume
+Jamun Powder,Black plum powder,Fruit,Safe,1,1,1,Safe to consume
+Coconut Cream Powder,Dried coconut cream,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Cold Pressed Groundnut Oil,Wood pressed peanut oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Cold Pressed Sesame Oil,Wood pressed sesame oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Millet Noodles,Noodles made from millets,Prepared Food,Moderate,3,2,1,Consume occasionally
+Millet Pasta,Pasta made from millets,Prepared Food,Moderate,3,2,1,Consume occasionally
+Roasted Millet Snack,Millet based snack,Snack,Moderate,3,2,1,Consume occasionally
+Green Chilli Paste,Ground green chilli,Condiment,Moderate,3,2,1,Consume occasionally
+Coconut Jaggery,Coconut palm jaggery,Sweetener,Moderate,3,2,1,Consume occasionally
+Date Syrup Concentrate,Concentrated date syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Sodium Calcium Alginate,Thickener,Additive,Safe,1,1,1,Safe to consume
+Pearl Barley,Jau,Cereal,Safe,1,1,1,Safe to consume
+Sprouted Wheat,Sprouted grain,Cereal,Safe,1,1,1,Safe to consume
+Sprouted Green Gram,Sprouted moong,Pulse,Safe,1,1,1,Safe to consume
+Sprouted Black Gram,Sprouted urad,Pulse,Safe,1,1,1,Safe to consume
+Pumpkin Seed Powder,Ground pumpkin seeds,Seed,Safe,1,1,1,Safe to consume
+Sunflower Seed Powder,Ground sunflower seeds,Seed,Safe,1,1,1,Safe to consume
+Banana Chips Flour,Ground banana chips,Fruit,Moderate,3,2,1,Consume occasionally
+Papaya Powder,Dehydrated papaya,Fruit,Moderate,3,2,1,Consume occasionally
+Fresh Paneer,Cottage cheese,Dairy,Moderate,3,2,1,Consume occasionally
+Fermented Milk Drink,Cultured milk beverage,Dairy,Moderate,3,2,1,Consume occasionally
+Cold Pressed Coconut Oil,Wood pressed coconut oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Palm Oil,Palm oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Millet Rusk,Millet bread rusk,Bakery,Moderate,3,2,1,Consume occasionally
+Rice Sev,Rice flour snack,Snack,Moderate,3,2,1,Consume occasionally
+Dal Sev,Lentil flour snack,Snack,Moderate,3,2,1,Consume occasionally
+Onion Chutney,Onion based chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Tomato Relish,Tomato condiment,Condiment,Moderate,3,2,1,Consume occasionally
+Rice Syrup Solids,Dried rice syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Potassium Iodate,Iodine source,Additive,Safe,1,1,1,Safe to consume
+Payasam Mix,Sweet pudding mix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Kesari Mix,Semolina sweet mix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Halwa Mix,Sweet mix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Thattaai,Rice flour snack,Snack,Moderate,3,2,1,Consume occasionally
+Ribbon Pakoda,Gram flour snack,Snack,Moderate,3,2,1,Consume occasionally
+Seedai,Rice flour ball snack,Snack,Moderate,3,2,1,Consume occasionally
+Tender Coconut Pulp,Young coconut flesh,Fruit,Safe,1,1,1,Safe to consume
+Watermelon Juice Concentrate,Watermelon concentrate,Fruit,Moderate,3,2,1,Consume occasionally
+Plant Based Cream,Non-dairy cream,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Cold Pressed Mustard Oil,Wood pressed mustard oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Cottonseed Oil,Cottonseed oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Pepper Sauce,Black pepper sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Schezwan Sauce,Spicy sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Brown Rice Syrup,Rice based syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Ragi Malt,Finger millet malt,Cereal,Safe,1,1,1,Safe to consume
+Barley Malt,Barley extract malt,Cereal,Moderate,3,2,1,Consume occasionally
+Wheat Malt,Malted wheat,Cereal,Moderate,3,2,1,Consume occasionally
+Murukku Flour,Rice flour mix,Snack,Moderate,3,2,1,Consume occasionally
+Adai Mix,Mixed lentil batter mix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Snake Gourd Powder,Dehydrated snake gourd,Vegetable,Safe,1,1,1,Safe to consume
+Sapota Pulp,Chikoo pulp,Fruit,Moderate,3,2,1,Consume occasionally
+Mosambi Juice Concentrate,Sweet lime concentrate,Fruit,Moderate,3,2,1,Consume occasionally
+Curd Whey,Liquid whey,Dairy,Moderate,3,2,1,Consume occasionally
+Coconut Yogurt,Plant based yogurt,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Refined Canola Oil,Rapeseed oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Safflower Oil,Safflower oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Green Pepper Sauce,Pepper based sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Lemon Pickle,Pickled lemon,Condiment,Moderate,3,2,1,Consume occasionally
+Palm Sugar Powder,Powdered palm sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Rice Malt Syrup,Malted rice syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Red Sorghum,Jowar grain,Cereal,Safe,1,1,1,Safe to consume
+White Sorghum,Sorghum grain,Cereal,Safe,1,1,1,Safe to consume
+Parboiled Rice Flour,Boiled rice flour,Cereal,Safe,1,1,1,Safe to consume
+Sprouted Chickpeas,Sprouted chana,Pulse,Safe,1,1,1,Safe to consume
+Sprouted Horse Gram,Sprouted kollu,Pulse,Safe,1,1,1,Safe to consume
+Sesame Seed Paste,Ground sesame,Seed,Moderate,3,2,1,Consume occasionally
+Flaxseed Powder,Ground flaxseed,Seed,Moderate,3,2,1,Consume occasionally
+Cucumber Powder,Dehydrated cucumber,Vegetable,Safe,1,1,1,Safe to consume
+Tomato Pulp Concentrate,Concentrated tomato pulp,Vegetable,Safe,1,1,1,Safe to consume
+Orange Peel Powder,Dried orange peel,Fruit,Moderate,3,2,1,Consume occasionally
+Lime Juice Concentrate,Lime concentrate,Fruit,Moderate,3,2,1,Consume occasionally
+Butter Milk Powder,Dried buttermilk,Dairy,Moderate,3,2,1,Consume occasionally
+Cashew Milk,Plant milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Refined Grapeseed Oil,Grape seed oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Peanut Oil,Groundnut oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Teriyaki Sauce,Soy based sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Oyster Sauce,Seafood based sauce,Condiment,Moderate,3,2,1,Consume occasionally
+Ascorbyl Palmitate,Antioxidant,Additive,Safe,1,1,1,Safe to consume
+Lecithin Powder,Soy lecithin,Emulsifier,Safe,1,1,1,Safe to consume
+Black Rice,Forbidden rice,Cereal,Safe,1,1,1,Safe to consume
+Hand Pounded Rice,Traditional rice,Cereal,Safe,1,1,1,Safe to consume
+Rice Bran Solids,Rice bran fraction,Cereal,Safe,1,1,1,Safe to consume
+Sprouted Lentils,Sprouted dal,Pulse,Safe,1,1,1,Safe to consume
+Whole Pigeon Pea,Whole toor,Pulse,Safe,1,1,1,Safe to consume
+Chironji Seeds,Charoli,Seed,Moderate,3,2,1,Consume occasionally
+Niger Seeds,Ramtil,Seed,Moderate,3,2,1,Consume occasionally
+Brinjal Powder,Dehydrated eggplant,Vegetable,Safe,1,1,1,Safe to consume
+Radish Powder,Dehydrated radish,Vegetable,Safe,1,1,1,Safe to consume
+Peach Pulp,Peach puree,Fruit,Moderate,3,2,1,Consume occasionally
+Plum Pulp,Plum puree,Fruit,Moderate,3,2,1,Consume occasionally
+Buffalo Milk,Buffalo dairy milk,Dairy,Moderate,3,2,1,Consume occasionally
+Goat Milk,Goat dairy milk,Dairy,Moderate,3,2,1,Consume occasionally
+Refined Walnut Oil,Walnut oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Almond Oil,Almond oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Pudina Chutney,Mint chutney,Condiment,Safe,1,1,1,Safe to consume
+Tamarind Water,Diluted tamarind extract,Condiment,Safe,1,1,1,Safe to consume
+Kullakar Rice,Traditional red rice variety,Cereal,Safe,1,1,1,Safe to consume
+Mapillai Samba Rice,Traditional rice variety,Cereal,Safe,1,1,1,Safe to consume
+Whole Green Peas,Dried green peas,Pulse,Safe,1,1,1,Safe to consume
+Horse Gram Flour,Kollu flour,Pulse,Safe,1,1,1,Safe to consume
+Watermelon Seed Powder,Ground watermelon seeds,Seed,Safe,1,1,1,Safe to consume
+Muskmelon Seed Powder,Ground muskmelon seeds,Seed,Safe,1,1,1,Safe to consume
+Cluster Bean Powder,Dehydrated guar,Vegetable,Safe,1,1,1,Safe to consume
+Turnip Powder,Dehydrated turnip,Vegetable,Safe,1,1,1,Safe to consume
+Fig Pulp,Fig puree,Fruit,Moderate,3,2,1,Consume occasionally
+Apricot Pulp,Apricot puree,Fruit,Moderate,3,2,1,Consume occasionally
+A2 Milk,Desi cow milk,Dairy,Moderate,3,2,1,Consume occasionally
+Camel Milk,Camel dairy milk,Dairy,Moderate,3,2,1,Consume occasionally
+Cold Pressed Rice Bran Oil,Wood pressed rice bran oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Garlic Chutney,Garlic based chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Ginger Pickle,Pickled ginger,Condiment,Moderate,3,2,1,Consume occasionally
+Palm Candy,Panakarkandu,Sweetener,Moderate,3,2,1,Consume occasionally
+Seeraga Samba Rice,Aromatic rice variety,Cereal,Safe,1,1,1,Safe to consume
+Thooyamalli Rice,Traditional white rice,Cereal,Safe,1,1,1,Safe to consume
+Kichili Samba Rice,Traditional rice variety,Cereal,Safe,1,1,1,Safe to consume
+Poongar Rice,Traditional red rice,Cereal,Safe,1,1,1,Safe to consume
+Brown Top Millet,Korale,Millet,Safe,1,1,1,Safe to consume
+Finger Millet Flour,Ragi flour,Millet,Safe,1,1,1,Safe to consume
+Cowpea Beans,Karamani,Pulse,Safe,1,1,1,Safe to consume
+Moth Beans,Matki,Pulse,Safe,1,1,1,Safe to consume
+Lima Beans,Butter beans,Pulse,Safe,1,1,1,Safe to consume
+Chia Seed Powder,Ground chia,Seed,Moderate,3,2,1,Consume occasionally
+Pineapple Seed Oil,Seed oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Apricot Kernel Oil,Kernel oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Ash Gourd Cubes,Processed ash gourd,Vegetable,Safe,1,1,1,Safe to consume
+Pumpkin Cubes,Processed pumpkin,Vegetable,Safe,1,1,1,Safe to consume
+Snake Gourd Cubes,Processed snake gourd,Vegetable,Safe,1,1,1,Safe to consume
+Jamun Pulp,Black plum puree,Fruit,Moderate,3,2,1,Consume occasionally
+Yak Milk,Yak dairy milk,Dairy,Moderate,3,2,1,Consume occasionally
+Buffalo Milk Powder,Dried buffalo milk,Dairy,Moderate,3,2,1,Consume occasionally
+Cashew Cream,Cashew based cream,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Multigrain Vermicelli,Mixed grain sevai,Prepared Food,Moderate,3,2,1,Consume occasionally
+Ragi Vermicelli,Finger millet sevai,Prepared Food,Moderate,3,2,1,Consume occasionally
+Wheat Vermicelli,Wheat sevai,Prepared Food,Moderate,3,2,1,Consume occasionally
+Sambar Paste,Sambar spice paste,Condiment,Moderate,3,2,1,Consume occasionally
+Rasam Paste,Rasam spice paste,Condiment,Moderate,3,2,1,Consume occasionally
+Coconut Palm Syrup,Palm syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Organic Cane Jaggery,Unrefined jaggery,Sweetener,Moderate,3,2,1,Consume occasionally
+Navara Rice,Medicinal rice variety,Cereal,Safe,1,1,1,Safe to consume
+Kattuyanam Rice,Traditional red rice,Cereal,Safe,1,1,1,Safe to consume
+Samba Wheat,Traditional wheat variety,Cereal,Safe,1,1,1,Safe to consume
+Kodo Millet Flour,Varagu flour,Millet,Safe,1,1,1,Safe to consume
+Proso Millet Flour,Panivaragu flour,Millet,Safe,1,1,1,Safe to consume
+Adzuki Beans,Red beans,Pulse,Safe,1,1,1,Safe to consume
+Broad Beans,Fava beans,Pulse,Safe,1,1,1,Safe to consume
+Melon Seed Kernel,Shelled melon seeds,Seed,Safe,1,1,1,Safe to consume
+Pistachio Paste,Ground pistachio,Nut,Moderate,3,2,1,Consume occasionally
+Bitter Gourd Powder,Dehydrated bitter gourd,Vegetable,Safe,1,1,1,Safe to consume
+Drumstick Pods Powder,Moringa pod powder,Vegetable,Safe,1,1,1,Safe to consume
+Pumpkin Leaf Powder,Dehydrated pumpkin leaves,Vegetable,Safe,1,1,1,Safe to consume
+Pear Pulp,Pear puree,Fruit,Moderate,3,2,1,Consume occasionally
+Blueberry Pulp,Blueberry puree,Fruit,Moderate,3,2,1,Consume occasionally
+Sheep Milk,Sheep dairy milk,Dairy,Moderate,3,2,1,Consume occasionally
+Paneer Whey,Liquid paneer whey,Dairy,Moderate,3,2,1,Consume occasionally
+Oat Cream,Oat based cream,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Refined Sesame Oil,Sesame oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Groundnut Oil,Peanut oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Multigrain Pasta,Mixed grain pasta,Prepared Food,Moderate,3,2,1,Consume occasionally
+Ragi Noodles,Finger millet noodles,Prepared Food,Moderate,3,2,1,Consume occasionally
+Coconut Chutney Base,Coconut based chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Tomato Ketchup Base,Tomato sauce base,Condiment,Moderate,3,2,1,Consume occasionally
+Palm Sugar Crystals,Crystallised palm sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Magnesium Stearate,Flow agent,Additive,Safe,1,1,1,Safe to consume
+Kambu Rice,Pearl millet rice,Cereal,Safe,1,1,1,Safe to consume
+Thinai Rice,Foxtail millet rice,Cereal,Safe,1,1,1,Safe to consume
+Whole Wheat Rava,Broken wheat rava,Cereal,Safe,1,1,1,Safe to consume
+Pearl Millet Rava,Kambu rava,Millet,Safe,1,1,1,Safe to consume
+Little Millet Rava,Samai rava,Millet,Safe,1,1,1,Safe to consume
+Foxtail Millet Rava,Thinai rava,Millet,Safe,1,1,1,Safe to consume
+Split Cowpeas,Split karamani,Pulse,Safe,1,1,1,Safe to consume
+Split Horse Gram,Split kollu,Pulse,Safe,1,1,1,Safe to consume
+Roasted Peanut Powder,Ground roasted peanuts,Nut,Moderate,3,2,1,Consume occasionally
+Sesame Seed Flour,Ground sesame seeds,Seed,Moderate,3,2,1,Consume occasionally
+Bottle Gourd Cubes,Processed bottle gourd,Vegetable,Safe,1,1,1,Safe to consume
+Ridge Gourd Cubes,Processed ridge gourd,Vegetable,Safe,1,1,1,Safe to consume
+Beans Powder,Dehydrated beans,Vegetable,Safe,1,1,1,Safe to consume
+Apple Pulp,Apple puree,Fruit,Moderate,3,2,1,Consume occasionally
+Grapes Pulp,Grape puree,Fruit,Moderate,3,2,1,Consume occasionally
+Amla Whey Drink,Amla flavoured whey,Dairy,Moderate,3,2,1,Consume occasionally
+Soy Cream,Soy based cream,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Refined Linseed Oil,Flaxseed oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Coconut Oil,Coconut oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Instant Millet Khichdi Mix,Millet khichdi premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Vegetable Soup Mix,Veg soup premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Coconut Milk Concentrate,Concentrated coconut milk,Condiment,Moderate,3,2,1,Consume occasionally
+Organic Palm Sugar,Unrefined palm sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Disodium Phosphate,Food stabiliser,Additive,Moderate,3,2,1,Consume occasionally
+Mappillai Samba Flour,Traditional rice flour,Cereal,Safe,1,1,1,Safe to consume
+Kullakar Rice Flour,Traditional red rice flour,Cereal,Safe,1,1,1,Safe to consume
+Navara Rice Flour,Medicinal rice flour,Cereal,Safe,1,1,1,Safe to consume
+Horse Gram Rava,Kollu rava,Pulse,Safe,1,1,1,Safe to consume
+Black Chickpea Flour,Kala chana flour,Pulse,Safe,1,1,1,Safe to consume
+Green Pea Flour,Pea flour,Pulse,Safe,1,1,1,Safe to consume
+Sunflower Seed Paste,Ground sunflower seeds,Seed,Safe,1,1,1,Safe to consume
+Pumpkin Seed Paste,Ground pumpkin seeds,Seed,Safe,1,1,1,Safe to consume
+Drumstick Flower Powder,Moringa flower powder,Vegetable,Safe,1,1,1,Safe to consume
+Banana Stem Powder,Dehydrated banana stem,Vegetable,Safe,1,1,1,Safe to consume
+Banana Flower Powder,Dehydrated banana flower,Vegetable,Safe,1,1,1,Safe to consume
+Jackfruit Seed Flour,Ground jackfruit seeds,Fruit,Moderate,3,2,1,Consume occasionally
+Guava Seed Powder,Ground guava seeds,Fruit,Moderate,3,2,1,Consume occasionally
+Paneer Crumbles,Fresh paneer pieces,Dairy,Moderate,3,2,1,Consume occasionally
+Millet Milk,Millet based milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Cold Pressed Castor Oil,Edible castor oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Instant Millet Adai Mix,Millet adai premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Vegetable Kurma Mix,Veg kurma premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Onion Tomato Paste,Onion tomato blend,Condiment,Moderate,3,2,1,Consume occasionally
+Coconut Tamarind Paste,Coconut tamarind blend,Condiment,Moderate,3,2,1,Consume occasionally
+Palm Sugar Syrup Powder,Dried palm syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Calcium Gluconate,Mineral additive,Additive,Safe,1,1,1,Safe to consume
+Kodo Millet Rava,Varagu rava,Millet,Safe,1,1,1,Safe to consume
+Barnyard Millet Rava,Kuthiraivali rava,Millet,Safe,1,1,1,Safe to consume
+Proso Millet Rava,Panivaragu rava,Millet,Safe,1,1,1,Safe to consume
+Split Red Lentils,Masoor dal split,Pulse,Safe,1,1,1,Safe to consume
+Chia Seed Oil,Oil from chia seeds,Edible Oil,Moderate,3,2,1,Consume occasionally
+Curry Leaf Paste,Ground curry leaves,Vegetable,Safe,1,1,1,Safe to consume
+Beetroot Cubes,Processed beetroot,Vegetable,Safe,1,1,1,Safe to consume
+Carrot Cubes,Processed carrot,Vegetable,Safe,1,1,1,Safe to consume
+Mango Seed Flour,Ground mango kernel,Fruit,Moderate,3,2,1,Consume occasionally
+Banana Blossom Powder,Dehydrated banana flower,Fruit,Moderate,3,2,1,Consume occasionally
+Lassi Base,Fermented milk base,Dairy,Moderate,3,2,1,Consume occasionally
+Almond Yogurt,Plant based yogurt,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Refined Maize Oil,Corn oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Instant Millet Porridge Mix,Millet porridge premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Tomato Soup Mix,Tomato soup premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Green Mango Chutney,Raw mango chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Date Tamarind Chutney,Sweet tamarind chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Palm Sugar Liquid,Liquid palm sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Kothamalli Samba Rice,Traditional rice variety,Cereal,Safe,1,1,1,Safe to consume
+Illuppai Poo Samba Rice,Traditional rice variety,Cereal,Safe,1,1,1,Safe to consume
+Red Rice Rava,Broken red rice,Cereal,Safe,1,1,1,Safe to consume
+Finger Millet Rava,Ragi rava,Millet,Safe,1,1,1,Safe to consume
+Little Millet Flakes,Samai flakes,Millet,Safe,1,1,1,Safe to consume
+Split Yellow Moong,Moong dal yellow,Pulse,Safe,1,1,1,Safe to consume
+Roasted Horse Gram,Roasted kollu,Pulse,Safe,1,1,1,Safe to consume
+Taro Root Powder,Dehydrated taro,Vegetable,Safe,1,1,1,Safe to consume
+Colocasia Chips Base,Taro slices,Vegetable,Moderate,3,2,1,Consume occasionally
+Watermelon Pulp,Watermelon puree,Fruit,Moderate,3,2,1,Consume occasionally
+Cultured Butter Milk,Fermented buttermilk,Dairy,Moderate,3,2,1,Consume occasionally
+Peanut Milk,Groundnut based milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Cold Pressed Neem Oil,Edible neem oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Instant Millet Pongal Mix,Millet pongal premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Vegetable Kootu Mix,Veg kootu premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Tomato Onion Chutney,Onion tomato chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Garlic Tamarind Chutney,Garlic tamarind blend,Condiment,Moderate,3,2,1,Consume occasionally
+Organic Palm Candy,Natural palm sugar candy,Sweetener,Moderate,3,2,1,Consume occasionally
+Kalanamak Rice,Aromatic rice variety,Cereal,Safe,1,1,1,Safe to consume
+Jeeraga Rice,Cumin scented rice,Cereal,Safe,1,1,1,Safe to consume
+Rosematta Rice,Kerala red rice,Cereal,Safe,1,1,1,Safe to consume
+Fonio Millet,Ancient millet,Millet,Safe,1,1,1,Safe to consume
+Teff Grain,Teff cereal,Millet,Safe,1,1,1,Safe to consume
+Pink Lentils,Red lentils whole,Pulse,Safe,1,1,1,Safe to consume
+Hemp Seed Powder,Ground hemp seeds,Seed,Moderate,3,2,1,Consume occasionally
+Pecan Nuts,Pecan kernels,Nut,Moderate,3,2,1,Consume occasionally
+Bottle Gourd Juice Concentrate,Lauki concentrate,Vegetable,Safe,1,1,1,Safe to consume
+Spinach Puree,Spinach paste,Vegetable,Safe,1,1,1,Safe to consume
+Kiwi Pulp,Kiwi puree,Fruit,Moderate,3,2,1,Consume occasionally
+Litchi Pulp,Lychee puree,Fruit,Moderate,3,2,1,Consume occasionally
+Pomegranate Juice Concentrate,Pomegranate concentrate,Fruit,Moderate,3,2,1,Consume occasionally
+Ayran Base,Salted yogurt drink base,Dairy,Moderate,3,2,1,Consume occasionally
+Hazelnut Milk,Plant based milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Cold Pressed Almond Oil,Wood pressed almond oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Refined Avocado Oil,Avocado oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Instant Millet Kanji Mix,Millet porridge mix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Tomato Rasam Mix,Rasam premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Coconut Mint Chutney,Mint coconut chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Green Pepper Chutney,Pepper chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Date Palm Syrup,Date palm sweetener,Sweetener,Moderate,3,2,1,Consume occasionally
+Calcium Lactate Gluconate,Calcium salt,Additive,Safe,1,1,1,Safe to consume
+Tapioca Maltodextrin,Tapioca derived maltodextrin,Additive,Moderate,3,2,1,Consume occasionally
+Gobindobhog Rice,Aromatic rice variety,Cereal,Safe,1,1,1,Safe to consume
+Basmati Rice Flour,Ground basmati rice,Cereal,Safe,1,1,1,Safe to consume
+Hand Pound Millet Rice,Traditional millet rice,Cereal,Safe,1,1,1,Safe to consume
+Ragi Semolina,Finger millet rava,Millet,Safe,1,1,1,Safe to consume
+Kambu Flour,Pearl millet flour,Millet,Safe,1,1,1,Safe to consume
+Thinai Flour,Foxtail millet flour,Millet,Safe,1,1,1,Safe to consume
+Split Black Chickpeas,Kala chana dal,Pulse,Safe,1,1,1,Safe to consume
+White Cowpeas,White karamani,Pulse,Safe,1,1,1,Safe to consume
+Red Kidney Beans,Rajma,Pulse,Safe,1,1,1,Safe to consume
+Watermelon Seed Kernel,Shelled watermelon seeds,Seed,Safe,1,1,1,Safe to consume
+Pistachio Kernel,Pistachio nuts,Nut,Moderate,3,2,1,Consume occasionally
+Macadamia Nuts,Macadamia kernels,Nut,Moderate,3,2,1,Consume occasionally
+Pumpkin Puree,Pumpkin paste,Vegetable,Safe,1,1,1,Safe to consume
+Green Pea Fibre,Pea dietary fibre,Vegetable,Safe,1,1,1,Safe to consume
+Chikoo Pulp,Sapota puree,Fruit,Moderate,3,2,1,Consume occasionally
+Raspberry Pulp,Raspberry puree,Fruit,Moderate,3,2,1,Consume occasionally
+Blackcurrant Pulp,Blackcurrant puree,Fruit,Moderate,3,2,1,Consume occasionally
+Cultured Cream,Fermented cream,Dairy,Moderate,3,2,1,Consume occasionally
+Walnut Milk,Plant based milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Cold Pressed Walnut Oil,Wood pressed walnut oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Instant Millet Soup Mix,Millet soup premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Instant Vegetable Stew Mix,Veg stew premix,Prepared Food,Moderate,3,2,1,Consume occasionally
+Coconut Onion Chutney,Coconut onion blend,Condiment,Moderate,3,2,1,Consume occasionally
+Tomato Garlic Chutney,Garlic tomato chutney,Condiment,Moderate,3,2,1,Consume occasionally
+Coconut Blossom Syrup,Coconut nectar,Sweetener,Moderate,3,2,1,Consume occasionally
+Calcium Carbonate Powder,Mineral additive,Additive,Safe,1,1,1,Safe to consume
+Sodium Potassium Tartrate,Stabiliser,Additive,Safe,1,1,1,Safe to consume
+Clove Buds,Laung,Spice,Safe,1,1,1,Safe to consume
+Cinnamon Bark,Dalchini,Spice,Safe,1,1,1,Safe to consume
+Rose Petals,Gulab ke phool,Flower,Safe,1,1,1,Safe to consume
+Saffron Stigma,Kesar,Spice,Moderate,3,2,1,Consume occasionally
+Pandann Leaf,Pandan leaf,Herb,Moderate,3,2,1,Consume occasionally
+Ajwain Seeds,Carom seeds,Spice,Moderate,3,2,1,Consume occasionally
+Caraway Seeds,Shahi jeera,Spice,Moderate,3,2,1,Consume occasionally
+Cardamom Extract,Elaichi extract,Flavouring,Moderate,3,2,1,Consume occasionally
+Vanilla Bean,Vanilla pod,Flavouring,Moderate,3,2,1,Consume occasionally
+Rose Water,Gulab jal,Flavouring,Safe,1,1,1,Safe to consume
+Kewra Water,Pandanus extract,Flavouring,Moderate,3,2,1,Consume occasionally
+Orange Blossom Water,Orange flower water,Flavouring,Moderate,3,2,1,Consume occasionally
+Lime Zest,Lime peel,Fruit,Safe,1,1,1,Safe to consume
+Orange Zest,Orange peel,Fruit,Safe,1,1,1,Safe to consume
+Tulsi Leaves,Holy basil,Herb,Safe,1,1,1,Safe to consume
+Bay Leaves,Tej patta,Herb,Safe,1,1,1,Safe to consume
+Asafoetida Resin,Hing resin,Spice,Moderate,3,2,1,Consume occasionally
+Gum Arabic,Acacia gum,Additive,Safe,1,1,1,Safe to consume
+Dry Ginger Powder,Sukku,Spice,Moderate,3,2,1,Consume occasionally
+Fresh Ginger,Inji,Spice,Safe,1,1,1,Safe to consume
+Turmeric Root,Manjal,Spice,Safe,1,1,1,Safe to consume
+Long Pepper,Thippili,Spice,Moderate,3,2,1,Consume occasionally
+Mint Leaves,Pudina,Herb,Safe,1,1,1,Safe to consume
+Coriander Leaves,Kothamalli,Herb,Safe,1,1,1,Safe to consume
+Dill Leaves,Soya keerai,Herb,Safe,1,1,1,Safe to consume
+Betel Leaves,Vetrilai,Herb,Moderate,3,2,1,Consume occasionally
+Nigella Seeds,Kalonji,Spice,Moderate,3,2,1,Consume occasionally
+Marigold Petals,Marigold flower,Flower,Safe,1,1,1,Safe to consume
+Jasmine Flowers,Malli poo,Flower,Safe,1,1,1,Safe to consume
+Chamomile Flowers,Chamomile,Flower,Moderate,3,2,1,Consume occasionally
+Cocoa Nibs,Crushed cocoa beans,Flavouring,Moderate,3,2,1,Consume occasionally
+Coffee Beans,Roasted coffee,Flavouring,Moderate,3,2,1,Consume occasionally
+Tea Leaves,Black tea leaves,Flavouring,Moderate,3,2,1,Consume occasionally
+Green Tea Leaves,Green tea,Flavouring,Moderate,3,2,1,Consume occasionally
+Lemon Peel,Lemon zest,Fruit,Safe,1,1,1,Safe to consume
+Pomelo Peel,Pomelo rind,Fruit,Moderate,3,2,1,Consume occasionally
+Bergamot Peel,Bergamot rind,Fruit,Moderate,3,2,1,Consume occasionally
+Roasted Cashew Nuts,Roasted cashews,Nut,Moderate,3,2,1,Consume occasionally
+Roasted Almonds,Roasted badam,Nut,Moderate,3,2,1,Consume occasionally
+Palm Jaggery Powder,Karupatti powder,Sweetener,Moderate,3,2,1,Consume occasionally
+Cane Sugar Crystals,Crystallised sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Raw Honey,Natural honey,Sweetener,Moderate,3,2,1,Consume occasionally
+Fermented Rice Water,Pazhaya soru kanji,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Batter Base,Idli dosa batter,Fermented,Moderate,3,2,1,Consume occasionally
+Guar Gum Powder,Cluster bean gum,Additive,Safe,1,1,1,Safe to consume
+Cassia Bark,Chinese cinnamon,Spice,Moderate,3,2,1,Consume occasionally
+Sandalwood Leaf,Sandal leaf,Herb,Moderate,3,2,1,Consume occasionally
+Dry Mango Powder,Amchur,Spice,Safe,1,1,1,Safe to consume
+Sumac,Sumac spice,Spice,Moderate,3,2,1,Consume occasionally
+Galangal Root,Thai ginger,Spice,Moderate,3,2,1,Consume occasionally
+Allspice Berries,Pimento,Spice,Moderate,3,2,1,Consume occasionally
+Celery Seeds,Celery seed,Spice,Moderate,3,2,1,Consume occasionally
+Thyme Leaves,Thyme herb,Herb,Moderate,3,2,1,Consume occasionally
+Oregano Leaves,Oregano herb,Herb,Moderate,3,2,1,Consume occasionally
+Rosemary Leaves,Rosemary herb,Herb,Moderate,3,2,1,Consume occasionally
+Parsley Leaves,Parsley herb,Herb,Safe,1,1,1,Safe to consume
+Basil Leaves,Sweet basil,Herb,Safe,1,1,1,Safe to consume
+Raw Banana Powder,Green banana flour,Vegetable,Safe,1,1,1,Safe to consume
+Ivy Gourd Powder,Kovakkai powder,Vegetable,Safe,1,1,1,Safe to consume
+Drumstick Leaf Paste,Moringa leaf paste,Vegetable,Safe,1,1,1,Safe to consume
+Beetroot Juice Concentrate,Beet concentrate,Vegetable,Safe,1,1,1,Safe to consume
+Bael Fruit Pulp,Vilvam fruit,Fruit,Moderate,3,2,1,Consume occasionally
+Fig Powder,Dried fig powder,Fruit,Moderate,3,2,1,Consume occasionally
+Dates Paste,Date fruit paste,Fruit,Moderate,3,2,1,Consume occasionally
+Roasted Pistachios,Roasted pista,Nut,Moderate,3,2,1,Consume occasionally
+Hazelnut Paste,Ground hazelnuts,Nut,Moderate,3,2,1,Consume occasionally
+Fermented Millet Batter,Millet dosa batter,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Barley Water,Barley kanji,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Coconut Water,Naturally fermented coconut water,Fermented,Moderate,3,2,1,Consume occasionally
+Sugarcane Juice Concentrate,Concentrated sugarcane juice,Sweetener,Moderate,3,2,1,Consume occasionally
+Coconut Sugar Crystals,Crystallised coconut sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Cold Pressed Sesame Oil Cake,Sesame oil residue,Edible Oil,Moderate,3,2,1,Consume occasionally
+Kefir Grains,Fermentation culture,Fermented,Moderate,3,2,1,Consume occasionally
+Cashew Yogurt,Cashew based yogurt,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Anise Seeds,Aniseed,Spice,Moderate,3,2,1,Consume occasionally
+Cubeb Pepper,Tailed pepper,Spice,Moderate,3,2,1,Consume occasionally
+Kokum Rind,Garcinia rind,Spice,Safe,1,1,1,Safe to consume
+Stone Flower,Kalpasi,Spice,Moderate,3,2,1,Consume occasionally
+Szechuan Pepper,Timur pepper,Spice,Moderate,3,2,1,Consume occasionally
+Mint Powder,Dried mint,Herb,Safe,1,1,1,Safe to consume
+Lemongrass Powder,Dried lemongrass,Herb,Safe,1,1,1,Safe to consume
+Kaffir Lime Leaves,Makrut lime leaves,Herb,Moderate,3,2,1,Consume occasionally
+Marjoram Leaves,Marjoram herb,Herb,Moderate,3,2,1,Consume occasionally
+Chow Chow Powder,Chayote powder,Vegetable,Safe,1,1,1,Safe to consume
+Pineapple Powder,Dried pineapple,Fruit,Moderate,3,2,1,Consume occasionally
+Mango Pulp Concentrate,Concentrated mango pulp,Fruit,Moderate,3,2,1,Consume occasionally
+Chestnuts,Water chestnuts,Nut,Moderate,3,2,1,Consume occasionally
+Fermented Rice Flour,Sour rice flour,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Millet Water,Millet kanji,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Tamarind Water,Sour tamarind water,Fermented,Moderate,3,2,1,Consume occasionally
+Rice Bran Wax,Rice oil wax,Edible Oil,Moderate,3,2,1,Consume occasionally
+Rice Milk Powder,Dried rice milk,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Vetiver Root,Khus root,Herb,Moderate,3,2,1,Consume occasionally
+Nagkesar Flower,Mesua ferrea,Spice,Moderate,3,2,1,Consume occasionally
+Indian Bay Berry,Myrica nagi,Fruit,Moderate,3,2,1,Consume occasionally
+Barnyard Millet Flakes,Kuthiraivali flakes,Millet,Safe,1,1,1,Safe to consume
+Proso Millet Flakes,Panivaragu flakes,Millet,Safe,1,1,1,Safe to consume
+Yam Tuber Powder,Suran powder,Vegetable,Safe,1,1,1,Safe to consume
+Elephant Foot Yam Flour,Suran flour,Vegetable,Safe,1,1,1,Safe to consume
+Raw Jackfruit Powder,Kathal powder,Vegetable,Safe,1,1,1,Safe to consume
+Wood Apple Pulp,Vilampazham pulp,Fruit,Moderate,3,2,1,Consume occasionally
+Karonda Fruit,Carissa carandas,Fruit,Moderate,3,2,1,Consume occasionally
+Fermented Ragi Batter,Ragi dosa batter,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Palm Sap,Neera (fermented),Fermented,Moderate,3,2,1,Consume occasionally
+Palm Treacle,Palm honey,Sweetener,Moderate,3,2,1,Consume occasionally
+Tamarind Seed Powder,Tamarind kernel powder,Additive,Safe,1,1,1,Safe to consume
+Bamboo Rice,Moongil arisi,Cereal,Safe,1,1,1,Safe to consume
+Palmyra Sprout Flour,Panai kizhangu flour,Cereal,Safe,1,1,1,Safe to consume
+Sweet Flag Root,Vasambu,Herb,Moderate,3,2,1,Consume occasionally
+Indian Borage Leaves,Karpooravalli,Herb,Safe,1,1,1,Safe to consume
+Agathi Leaves Powder,Sesbania powder,Vegetable,Safe,1,1,1,Safe to consume
+Tindora Powder,Ivy gourd powder,Vegetable,Safe,1,1,1,Safe to consume
+Jamun Seed Powder,Black plum seed,Fruit,Moderate,3,2,1,Consume occasionally
+Star Fruit Pulp,Carambola pulp,Fruit,Moderate,3,2,1,Consume occasionally
+Water Chestnut Flour,Singhara flour,Seed,Safe,1,1,1,Safe to consume
+Sal Seeds,Sal tree seeds,Seed,Moderate,3,2,1,Consume occasionally
+Fermented Palm Toddy,Kallu (fermented),Fermented,Moderate,3,2,1,Consume occasionally
+Date Palm Jaggery,Kharik gur,Sweetener,Moderate,3,2,1,Consume occasionally
+Isabgol Husk,Psyllium husk,Additive,Safe,1,1,1,Safe to consume
+Kudampuli,Malabar tamarind,Fruit,Moderate,3,2,1,Consume occasionally
+Wild Turmeric,Kasturi manjal,Spice,Moderate,3,2,1,Consume occasionally
+Indian Gooseberry Leaves,Amla leaves,Herb,Safe,1,1,1,Safe to consume
+Coconut Flower Nectar,Coconut neera syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Red Banana Powder,Red banana flour,Fruit,Safe,1,1,1,Safe to consume
+Horse Gram Sprouts,Sprouted kollu,Pulse,Safe,1,1,1,Safe to consume
+Jackfruit Bulb Powder,Jackfruit flesh powder,Fruit,Moderate,3,2,1,Consume occasionally
+Neem Flower,Veppam poo,Flower,Moderate,3,2,1,Consume occasionally
+Palm Sprout Flour,Panai kizhangu flour,Cereal,Safe,1,1,1,Safe to consume
+Indian Hog Plum,Ambarella fruit,Fruit,Moderate,3,2,1,Consume occasionally
+Mahua Flower,Madhuca flower,Flower,Moderate,3,2,1,Consume occasionally
+Banyan Fig Fruit,Aal fruit,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Fig Leaves,Aththi ilai,Herb,Safe,1,1,1,Safe to consume
+Drumstick Seed Powder,Moringa seed powder,Seed,Safe,1,1,1,Safe to consume
+Water Lily Stem,Thamarai thandu,Vegetable,Safe,1,1,1,Safe to consume
+Lotus Flower Petals,Lotus petals,Flower,Safe,1,1,1,Safe to consume
+Cluster Fig Fruit,Aththi pazham,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Almond Fruit,Nattu badam pazham,Fruit,Moderate,3,2,1,Consume occasionally
+Palm Fruit Pulp,Nungu pulp,Fruit,Safe,1,1,1,Safe to consume
+Sesbania Flowers,Agathi poo,Flower,Safe,1,1,1,Safe to consume
+Sal Leaf Plate Powder,Sal leaf residue,Plant,Safe,1,1,1,Safe to consume
+Mahua Seed Oil,Mahua oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Tendu Fruit,Indian persimmon,Fruit,Moderate,3,2,1,Consume occasionally
+Kend Fruit,Diospyros melonoxylon fruit,Fruit,Moderate,3,2,1,Consume occasionally
+Kusum Seed Oil,Schleichera oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Seaweed Powder,Edible seaweed,Plant,Moderate,3,2,1,Consume occasionally
+Banana Pith Extract,Banana stem extract,Vegetable,Safe,1,1,1,Safe to consume
+Coconut Inflorescence Sap,Fresh neera,Sweetener,Moderate,3,2,1,Consume occasionally
+Malabar Spinach Leaves,Basella leaves,Vegetable,Safe,1,1,1,Safe to consume
+Colocasia Leaves,Arbi leaves,Vegetable,Safe,1,1,1,Safe to consume
+Sweet Potato Leaves,Sweet potato greens,Vegetable,Safe,1,1,1,Safe to consume
+Job's Tears Grain,Adlay millet,Cereal,Safe,1,1,1,Safe to consume
+Foxtail Millet Flakes,Thinai flakes,Millet,Safe,1,1,1,Safe to consume
+Pearl Millet Flakes,Kambu flakes,Millet,Safe,1,1,1,Safe to consume
+Breadfruit Pulp,Breadfruit puree,Fruit,Moderate,3,2,1,Consume occasionally
+Governor Plum,Karonda berry,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Olive Fruit,Jalpai,Fruit,Moderate,3,2,1,Consume occasionally
+Purple Yam Powder,Purple yam flour,Vegetable,Safe,1,1,1,Safe to consume
+Arrowroot Tuber Powder,Arrowroot flour,Vegetable,Safe,1,1,1,Safe to consume
+Indian Cardamom Husk,Elaichi husk,Spice,Moderate,3,2,1,Consume occasionally
+Curry Leaf Stem Powder,Curry leaf stem,Herb,Safe,1,1,1,Safe to consume
+Betel Nut Powder,Areca nut powder,Nut,Moderate,3,2,1,Consume occasionally
+Fermented Bamboo Shoot,Soibum,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Fish Paste,Ngari style paste,Fermented,Moderate,3,2,1,Consume occasionally
+Mahua Flower Syrup,Mahua sweet syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Rice Husk Ash,Food grade ash,Additive,Moderate,3,2,1,Consume occasionally
+Plant Charcoal,Vegetable carbon,Additive,Moderate,3,2,1,Consume occasionally
+Indian Rose Apple,Water apple,Fruit,Safe,1,1,1,Safe to consume
+Jungle Jalebi Fruit,Kodukkapuli,Fruit,Moderate,3,2,1,Consume occasionally
+Wood Sorrel Leaves,Pulichakeerai,Vegetable,Safe,1,1,1,Safe to consume
+Drumstick Bark Powder,Moringa bark,Vegetable,Safe,1,1,1,Safe to consume
+Palmyra Palm Fruit Pulp,Panai nungu pulp,Fruit,Safe,1,1,1,Safe to consume
+Indian Gooseberry Candy Base,Amla candy base,Fruit,Moderate,3,2,1,Consume occasionally
+Black Nightshade Berries,Manathakkali berries,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Pennywort Leaves,Vallarai,Herb,Safe,1,1,1,Safe to consume
+Bael Leaves Powder,Vilvam leaves powder,Herb,Moderate,3,2,1,Consume occasionally
+Lotus Root Powder,Thamarai kizhangu powder,Vegetable,Safe,1,1,1,Safe to consume
+Sugar Palm Fruit,Toddy palm fruit,Fruit,Safe,1,1,1,Safe to consume
+Indian Water Spinach,Vallai keerai,Vegetable,Safe,1,1,1,Safe to consume
+Indian Cranberry,Karonda berry,Fruit,Moderate,3,2,1,Consume occasionally
+Velvet Tamarind,Kodampuli fruit,Fruit,Moderate,3,2,1,Consume occasionally
+Forest Jackfruit Seed Flour,Wild jackfruit seed flour,Fruit,Safe,1,1,1,Safe to consume
+Wild Banana Stem Powder,Forest banana stem,Vegetable,Safe,1,1,1,Safe to consume
+Indian Sorrel Seeds,Gongura seeds,Seed,Safe,1,1,1,Safe to consume
+Fenugreek Flower,Vendhaya poo,Flower,Moderate,3,2,1,Consume occasionally
+Wild Spinach Leaves,Forest spinach,Vegetable,Safe,1,1,1,Safe to consume
+Indian Plum,Ber fruit,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Hog Weed Greens,Forest greens,Vegetable,Safe,1,1,1,Safe to consume
+Wild Sesame Seeds,Forest sesame,Seed,Safe,1,1,1,Safe to consume
+Indian Basil Seeds,Sabja seeds,Seed,Safe,1,1,1,Safe to consume
+Forest Honey,Wild honey,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Gooseberry Bark,Amla bark,Plant,Moderate,3,2,1,Consume occasionally
+Wild Date Fruit,Khajur jungle,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Breadfruit,Jeev Kadgi,Fruit,Moderate,3,2,1,Consume occasionally
+Forest Drumstick Pods,Wild moringa pods,Vegetable,Safe,1,1,1,Safe to consume
+Indian Wild Spinach,Forest keerai,Vegetable,Safe,1,1,1,Safe to consume
+Sacred Fig Fruit,Peepal fruit,Fruit,Moderate,3,2,1,Consume occasionally
+Wild Bamboo Shoot Powder,Forest bamboo shoot,Vegetable,Safe,1,1,1,Safe to consume
+Indian Laurel Fruit,Bay fruit,Fruit,Moderate,3,2,1,Consume occasionally
+Wild Tamarind Seeds,Forest tamarind seeds,Seed,Safe,1,1,1,Safe to consume
+Indian Water Chestnut,Singhara fresh,Seed,Safe,1,1,1,Safe to consume
+Indian Cork Tree Flower,Akash neem flower,Flower,Moderate,3,2,1,Consume occasionally
+Forest Tamarind Pulp,Wild tamarind pulp,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Mountain Yam,Hill suran,Vegetable,Safe,1,1,1,Safe to consume
+Wild Gooseberry Fruit,Forest amla,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Soapnut,Reetha (food grade),Fruit,Moderate,3,2,1,Consume occasionally
+Wild Colocasia Stem,Forest seppankizhangu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Tree Tomato,Tamarillo,Fruit,Moderate,3,2,1,Consume occasionally
+Forest Palm Sugar,Wild palm jaggery,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Wild Okra,Forest vendakkai,Vegetable,Safe,1,1,1,Safe to consume
+Wild Rice Grass,Forest paddy grass,Cereal,Safe,1,1,1,Safe to consume
+Indian Cassia Leaf,Bay leaf (tej patta),Spice,Moderate,3,2,1,Consume occasionally
+Black Stone Flower,Dagad phool,Spice,Moderate,3,2,1,Consume occasionally
+Indian Celery Leaves,Ajmoda leaves,Herb,Safe,1,1,1,Safe to consume
+Indian Sweet Basil Seeds,Sabja tukmaria,Seed,Safe,1,1,1,Safe to consume
+Indian Coriander Root,Coriander root,Spice,Safe,1,1,1,Safe to consume
+Indian Raspberry,Himalayan raspberry,Fruit,Moderate,3,2,1,Consume occasionally
+Wild Jamun Pulp,Forest jamun,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Custard Apple Seed Flour,Sitaphal seed flour,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Hog Plum Seed,Ambade seed,Fruit,Moderate,3,2,1,Consume occasionally
+Wild Mango Kernel,Forest mango seed,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Mustard Greens,Sarson leaves,Vegetable,Safe,1,1,1,Safe to consume
+Indian Amaranth Stem,Thandu keerai stem,Vegetable,Safe,1,1,1,Safe to consume
+Indian Lotus Seed Flour,Lotus seed flour,Seed,Safe,1,1,1,Safe to consume
+Indian Cluster Beans Seeds,Kothavarangai seeds,Seed,Safe,1,1,1,Safe to consume
+Indian Fenugreek Sprouts,Vendhaya sprouts,Seed,Safe,1,1,1,Safe to consume
+Fermented Jackfruit Seed,Jackfruit seed ferment,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Millet Gruel,Kambu kanji,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Coconut Paste,Thengai ferment,Fermented,Moderate,3,2,1,Consume occasionally
+Indian Palm Candy,Panai kalkandu,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Cane Jaggery Syrup,Liquid jaggery,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Mustard Oil Cake,Mustard oil residue,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Coconut Oil Cake,Coconut oil residue,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Lime Shell Powder,Calcium lime powder,Additive,Moderate,3,2,1,Consume occasionally
+Indian Rice Malt,Rice malt extract,Additive,Moderate,3,2,1,Consume occasionally
+Indian Buffalo Milk Powder,Buffalo milk solids,Dairy,Moderate,3,2,1,Consume occasionally
+Indian Goat Milk Powder,Goat milk solids,Dairy,Moderate,3,2,1,Consume occasionally
+Indian Clove Leaf,Clove leaf,Spice,Moderate,3,2,1,Consume occasionally
+Indian Cinnamon Leaf,Dalchini leaf,Spice,Moderate,3,2,1,Consume occasionally
+Indian Nutmeg Shell,Nutmeg husk,Spice,Moderate,3,2,1,Consume occasionally
+Indian Wild Pear,Forest pear,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Sour Orange,Narthangai,Fruit,Safe,1,1,1,Safe to consume
+Indian Citron Fruit,Nimbu thurunji,Fruit,Safe,1,1,1,Safe to consume
+Indian Longan Fruit,Indian longan,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Taro Leaf Stem,Seppankizhangu thandu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Mustard Stem,Kadugu thandu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Pumpkin Leaves,Poosanikai ilai,Vegetable,Safe,1,1,1,Safe to consume
+Indian Bottle Gourd Seeds,Suraikai seeds,Seed,Safe,1,1,1,Safe to consume
+Indian Hemp Seeds,Hemp seeds (food grade),Seed,Moderate,3,2,1,Consume occasionally
+Indian Teff Grain,Teff millet,Cereal,Safe,1,1,1,Safe to consume
+Indian Lupin Beans,Lupini beans,Pulse,Moderate,3,2,1,Consume occasionally
+Fermented Rice Malt,Rice malt ferment,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Sorghum Gruel,Cholam kanji,Fermented,Moderate,3,2,1,Consume occasionally
+Indian Coconut Sugar Syrup,Liquid coconut sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Tamarind Fibre,Tamarind fibre,Additive,Safe,1,1,1,Safe to consume
+Kodo Millet Flakes,Varagu flakes,Millet,Safe,1,1,1,Safe to consume
+Little Millet Semolina,Samai rava,Millet,Safe,1,1,1,Safe to consume
+Foxtail Millet Vermicelli,Thinai sevai,Millet,Safe,1,1,1,Safe to consume
+Pearl Millet Bran,Kambu bran,Millet,Safe,1,1,1,Safe to consume
+Green Gram Sprouts Powder,Sprouted moong powder,Pulse,Safe,1,1,1,Safe to consume
+Red Lentil Flour,Masoor flour,Pulse,Safe,1,1,1,Safe to consume
+Pigeon Pea Sprouts,Thuvaram sprouts,Pulse,Safe,1,1,1,Safe to consume
+Perilla Seeds,Bhangeera seeds,Seed,Moderate,3,2,1,Consume occasionally
+Garden Cress Seeds,Halim seeds,Seed,Safe,1,1,1,Safe to consume
+Flaxseed Meal,Linseed meal,Seed,Safe,1,1,1,Safe to consume
+Indian Knotweed Stem,Mudakathan thandu,Vegetable,Safe,1,1,1,Safe to consume
+Balloon Vine Leaves,Mudakathan ilai,Vegetable,Safe,1,1,1,Safe to consume
+Indian Purslane Leaves,Paruppu keerai,Vegetable,Safe,1,1,1,Safe to consume
+Indian Malabar Melon,Kachri melon,Vegetable,Safe,1,1,1,Safe to consume
+Indian Snake Tomato,Kantakari fruit,Vegetable,Moderate,3,2,1,Consume occasionally
+Indian Wild Fig,Atti forest fig,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Indian Mulberry Fruit,Noni fruit,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Wild Guava,Forest guava,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Bael Seed,Vilvam seed,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Indian Gooseberry Seed,Amla seed,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Water Almond,Singhara nut,Nut,Safe,1,1,1,Safe to consume
+Indian Walnut Kernel,Akhrot kernel,Nut,Moderate,3,2,1,Consume occasionally
+Indian Sweet Neem Leaves,Murraya koenigii leaves,Herb,Safe,1,1,1,Safe to consume
+Indian Brahmi Leaves,Bacopa leaves,Herb,Moderate,3,2,1,Consume occasionally
+Indian Gotu Kola Leaves,Vallarai leaves,Herb,Safe,1,1,1,Safe to consume
+Indian Curry Berry,Curry plant berry,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Banana Blossom Powder,Vazhaipoo powder,Flower,Safe,1,1,1,Safe to consume
+Indian Pumpkin Blossom,Poosanikai poo,Flower,Safe,1,1,1,Safe to consume
+Indian Neem Blossom Powder,Veppam poo powder,Flower,Moderate,3,2,1,Consume occasionally
+Indian Wild Arrowroot,Koova kizhangu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Yam Bean,Sankalu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Wild Taro,Forest seppankizhangu,Vegetable,Safe,1,1,1,Safe to consume
+Fermented Millet Porridge,Samai kanji,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Rice Vinegar,Rice vinegar,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Palm Vinegar,Palm vinegar,Fermented,Moderate,3,2,1,Consume occasionally
+Indian Date Sugar,Khajur sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Palm Sugar Powder,Panai sugar powder,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Coconut Blossom Sugar,Coconut palm sugar,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Rice Bran Oil (cold pressed),Rice bran oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Sesame Oil (cold pressed),Gingelly oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Tamarind Kernel Fibre,Tamarind seed fibre,Additive,Safe,1,1,1,Safe to consume
+Indian Rice Starch,Rice starch,Additive,Safe,1,1,1,Safe to consume
+Indian Tapioca Fibre,Cassava fibre,Additive,Safe,1,1,1,Safe to consume
+Indian Cardamom Seed,Elaichi seed,Spice,Moderate,3,2,1,Consume occasionally
+Indian Pepper Husk,Black pepper husk,Spice,Moderate,3,2,1,Consume occasionally
+Indian Coriander Seed Coat,Dhaniya seed skin,Spice,Safe,1,1,1,Safe to consume
+Indian Fennel Seed Powder,Saunf powder,Spice,Safe,1,1,1,Safe to consume
+Indian Drumstick Leaves Powder,Murungai ilai powder,Vegetable,Safe,1,1,1,Safe to consume
+Indian Sweet Potato Leaves,Sakkara valli ilai,Vegetable,Safe,1,1,1,Safe to consume
+Indian Colocasia Leaves Powder,Seppankizhangu ilai powder,Vegetable,Moderate,3,2,1,Consume occasionally
+Indian Mustard Leaf Powder,Sarson leaf powder,Vegetable,Safe,1,1,1,Safe to consume
+Indian Fenugreek Leaf Powder,Kasuri methi powder,Vegetable,Safe,1,1,1,Safe to consume
+Indian Jasmine Flower Extract,Malligai poo extract,Flower,Moderate,3,2,1,Consume occasionally
+Indian Rose Petal Powder,Rose petal powder,Flower,Moderate,3,2,1,Consume occasionally
+Indian Screw Pine Flower,Thazhai poo,Flower,Safe,1,1,1,Safe to consume
+Indian Flame of the Forest Flower,Palash flower,Flower,Moderate,3,2,1,Consume occasionally
+Indian Jackfruit Seed Flour,Jackfruit seed flour,Fruit,Safe,1,1,1,Safe to consume
+Indian Mango Kernel Flour,Mango seed flour,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Banana Stem Powder,Vazhai thandu powder,Vegetable,Safe,1,1,1,Safe to consume
+Indian Banana Pith,Vazhai naru,Vegetable,Safe,1,1,1,Safe to consume
+Indian Fig Leaf,Aththi ilai,Leaf,Moderate,3,2,1,Consume occasionally
+Indian Cotton Seeds (food grade),Cotton seed,Seed,Moderate,3,2,1,Consume occasionally
+Indian Mahua Seed Kernel,Mahua kernel,Seed,Moderate,3,2,1,Consume occasionally
+Indian Tamarind Seed Flour,Tamarind seed flour,Seed,Safe,1,1,1,Safe to consume
+Indian Pumpkin Seed Powder,Pumpkin seed powder,Seed,Safe,1,1,1,Safe to consume
+Indian Watermelon Seed Powder,Watermelon seed powder,Seed,Safe,1,1,1,Safe to consume
+Indian Elephant Foot Yam Powder,Karunai kizhangu powder,Vegetable,Moderate,3,2,1,Consume occasionally
+Indian Arrowroot Flour,Koova flour,Vegetable,Safe,1,1,1,Safe to consume
+Indian Sweet Potato Flour,Sweet potato flour,Vegetable,Safe,1,1,1,Safe to consume
+Fermented Ragi Malt,Ragi malt ferment,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Barley Gruel,Barley kanji,Fermented,Moderate,3,2,1,Consume occasionally
+Fermented Coconut Water Vinegar,Coconut water vinegar,Fermented,Moderate,3,2,1,Consume occasionally
+Indian Sugarcane Fibre,Sugarcane fibre,Additive,Safe,1,1,1,Safe to consume
+Indian Palm Nectar,Panai thean,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Coconut Nectar,Coconut flower nectar,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Groundnut Oil Cake,Peanut oil residue,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Sesame Oil Cake,Sesame oil residue,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Rice Protein,Rice protein,Additive,Safe,1,1,1,Safe to consume
+Indian Pea Protein,Pea protein,Additive,Safe,1,1,1,Safe to consume
+Indian Chickpea Protein,Chickpea protein,Additive,Safe,1,1,1,Safe to consume
+Indian Tamarind Leaf,Puliyilai,Leaf,Safe,1,1,1,Safe to consume
+Indian Drumstick Flower Powder,Murungai poo powder,Flower,Safe,1,1,1,Safe to consume
+Indian Banana Flower Stem,Vazhaipoo thandu,Flower,Safe,1,1,1,Safe to consume
+Indian Pumpkin Seed Kernel,Poosanikai vithai,Seed,Safe,1,1,1,Safe to consume
+Indian Bitter Gourd Seed,Pavakkai vithai,Seed,Moderate,3,2,1,Consume occasionally
+Indian Ridge Gourd Seed,Peerkangai vithai,Seed,Safe,1,1,1,Safe to consume
+Indian Snake Gourd Seed,Pudalankai vithai,Seed,Safe,1,1,1,Safe to consume
+Indian Bottle Gourd Peel,Suraikai thol,Vegetable,Safe,1,1,1,Safe to consume
+Indian Ash Gourd Peel,Poosanikai thol,Vegetable,Safe,1,1,1,Safe to consume
+Indian Raw Mango Peel,Manga thol,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Coconut Kernel Flour,Thengai punnakku flour,Nut,Moderate,3,2,1,Consume occasionally
+Indian Cashew Apple Pulp,Cashew fruit pulp,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Jackfruit Rind,Jackfruit peel,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Sapota Seed,Chikoo seed,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Papaya Seed Powder,Papaya seed powder,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Gooseberry Peel,Amla thol,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Lemon Seed,Elumichai vithai,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Orange Seed,Orange vithai,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Sesame Seed Coat,Ellu thol,Seed,Safe,1,1,1,Safe to consume
+Indian Mustard Seed Coat,Kadugu thol,Seed,Safe,1,1,1,Safe to consume
+Indian Rice Husk Fibre,Rice husk fibre,Additive,Safe,1,1,1,Safe to consume
+Indian Wheat Bran Fibre,Wheat bran fibre,Additive,Safe,1,1,1,Safe to consume
+Indian Sorghum Malt,Cholam malt,Fermented,Moderate,3,2,1,Consume occasionally
+Indian Pearl Millet Malt,Kambu malt,Fermented,Moderate,3,2,1,Consume occasionally
+Indian Palm Fruit Seed,Panai vithai,Seed,Safe,1,1,1,Safe to consume
+Indian Palm Kernel Flour,Panai kottai flour,Seed,Safe,1,1,1,Safe to consume
+Indian Turmeric Leaf,Manjal ilai,Leaf,Safe,1,1,1,Safe to consume
+Indian Banana Leaf Powder,Vazhai ilai powder,Leaf,Safe,1,1,1,Safe to consume
+Indian Wild Spinach Stem,Forest keerai thandu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Ivy Gourd Peel,Kovakkai thol,Vegetable,Safe,1,1,1,Safe to consume
+Indian Mango Leaf Powder,Mango ilai powder,Leaf,Moderate,3,2,1,Consume occasionally
+Indian Neem Tender Leaves,Young neem leaves,Leaf,Moderate,3,2,1,Consume occasionally
+Indian Guava Leaf Powder,Guava ilai powder,Leaf,Moderate,3,2,1,Consume occasionally
+Indian Banana Stem Juice Powder,Vazhai thandu juice powder,Vegetable,Safe,1,1,1,Safe to consume
+Indian Drumstick Pod Skin,Murungai thol,Vegetable,Safe,1,1,1,Safe to consume
+Indian Ridge Gourd Skin,Peerkangai thol,Vegetable,Safe,1,1,1,Safe to consume
+Indian Snake Gourd Skin,Pudalankai thol,Vegetable,Safe,1,1,1,Safe to consume
+Indian Sweet Lime Peel,Sathukudi thol,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Pomegranate Peel,Mathulai thol,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Custard Apple Peel,Seethapazham thol,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Jackfruit Seed Skin,Jackfruit seed skin,Seed,Moderate,3,2,1,Consume occasionally
+Indian Tamarind Seed Coat,Tamarind seed coat,Seed,Safe,1,1,1,Safe to consume
+Indian Rice Leaf,Paddy leaf,Leaf,Safe,1,1,1,Safe to consume
+Indian Wheat Grass Powder,Wheat grass,Leaf,Safe,1,1,1,Safe to consume
+Indian Coconut Husk Fibre,Coconut fibre (food grade),Additive,Safe,1,1,1,Safe to consume
+Indian Sugarcane Bagasse Fibre,Sugarcane fibre,Additive,Safe,1,1,1,Safe to consume
+Indian Palm Sprout Powder,Panai kizhangu powder,Cereal,Safe,1,1,1,Safe to consume
+Indian Date Palm Pollen,Palm pollen,Flower,Moderate,3,2,1,Consume occasionally
+Indian Lotus Seed Coat,Lotus seed skin,Seed,Safe,1,1,1,Safe to consume
+Indian Sesame Leaf,Ellu ilai,Leaf,Safe,1,1,1,Safe to consume
+Indian Coriander Stem,Kothamalli thandu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Mint Stem,Pudina thandu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Fenugreek Stem,Vendhaya thandu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Curry Leaf Stem,Karuveppilai thandu,Vegetable,Safe,1,1,1,Safe to consume
+Indian Banana Flower Nectar,Vazhaipoo nectar,Flower,Safe,1,1,1,Safe to consume
+Indian Coconut Flower Pollen,Coconut pollen,Flower,Moderate,3,2,1,Consume occasionally
+Indian Palm Flower Pollen,Panai poo pollen,Flower,Moderate,3,2,1,Consume occasionally
+Indian Tomato Seed Oil,Tomato seed oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Pumpkin Seed Oil,Pumpkin seed oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Watermelon Seed Oil,Watermelon seed oil,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Rice Germ,Rice embryo,Cereal,Safe,1,1,1,Safe to consume
+Indian Wheat Germ,Wheat embryo,Cereal,Moderate,3,2,1,Consume occasionally
+Indian Coconut Milk Powder,Thengai paal powder,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Indian Almond Milk Powder,Badam milk powder,Dairy Alternative,Moderate,3,2,1,Consume occasionally
+Indian Tamarind Bark,Puliyamaram pattai,Plant,Moderate,3,2,1,Consume occasionally
+Indian Neem Bark Powder,Neem bark,Plant,Moderate,3,2,1,Consume occasionally
+Indian Cashew Nut Skin,Cashew testa,Nut,Moderate,3,2,1,Consume occasionally
+Indian Groundnut Skin,Peanut skin,Nut,Moderate,3,2,1,Consume occasionally
+Indian Rice Leaf Extract,Paddy leaf extract,Leaf,Safe,1,1,1,Safe to consume
+Indian Sugarcane Leaf Extract,Sugarcane leaf extract,Leaf,Safe,1,1,1,Safe to consume
+Indian Coconut Testa,Brown coconut skin,Nut,Moderate,3,2,1,Consume occasionally
+Indian Rice Aleurone Layer,Rice bran layer,Cereal,Safe,1,1,1,Safe to consume
+Indian Wheat Aleurone Layer,Wheat bran layer,Cereal,Moderate,3,2,1,Consume occasionally
+Indian Banana Peel Flour,Banana peel flour,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Orange Pith,Orange albedo,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Lemon Pith,Lemon albedo,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Pomegranate Aril Powder,Pomegranate aril powder,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Jackfruit Latex (food grade),Jackfruit sap,Plant,Moderate,3,2,1,Consume occasionally
+Indian Coconut Sugar Granules,Coconut sugar granules,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Palm Sugar Granules,Palm sugar granules,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Rice Endosperm,Rice core grain,Cereal,Safe,1,1,1,Safe to consume
+Indian Wheat Endosperm,Wheat core grain,Cereal,Safe,1,1,1,Safe to consume
+Indian Coconut Endosperm,Coconut kernel core,Nut,Moderate,3,2,1,Consume occasionally
+Indian Sugarcane Juice Fibre,Sugarcane juice fibre,Additive,Safe,1,1,1,Safe to consume
+Indian Banana Sap Powder,Banana sap,Plant,Safe,1,1,1,Safe to consume
+Indian Drumstick Leaf Stem,Moringa leaf stem,Vegetable,Safe,1,1,1,Safe to consume
+Indian Tamarind Flower,Tamarind blossom,Flower,Moderate,3,2,1,Consume occasionally
+Indian Mango Blossom,Mango flower,Flower,Moderate,3,2,1,Consume occasionally
+Indian Coconut Milk Skin,Coconut cream skin,Nut,Moderate,3,2,1,Consume occasionally
+Indian Rice Protein Concentrate,Rice protein concentrate,Additive,Safe,1,1,1,Safe to consume
+Indian Wheat Protein Concentrate,Wheat protein concentrate,Additive,Moderate,3,2,1,Consume occasionally
+Indian Bengal Gram Hull,Chana husk,Pulse,Safe,1,1,1,Safe to consume
+Indian Green Gram Hull,Moong husk,Pulse,Safe,1,1,1,Safe to consume
+Indian Black Gram Hull,Urad husk,Pulse,Safe,1,1,1,Safe to consume
+Indian Palm Kernel Oil Cake,Palm kernel residue,Edible Oil,Moderate,3,2,1,Consume occasionally
+Indian Groundnut Testa,Peanut red skin,Nut,Moderate,3,2,1,Consume occasionally
+Indian Sesame Testa,Sesame seed skin,Seed,Safe,1,1,1,Safe to consume
+Indian Coconut Water Solids,Dried coconut water solids,Beverage Base,Moderate,3,2,1,Consume occasionally
+Indian Rice Vinegar Mother,Vinegar culture,Fermented,Moderate,3,2,1,Consume occasionally
+Indian Barley Malt Extract,Barley malt,Fermented,Moderate,3,2,1,Consume occasionally
+Indian Ginger Peel,Inji thol,Spice,Moderate,3,2,1,Consume occasionally
+Indian Turmeric Stem,Manjal thandu,Spice,Safe,1,1,1,Safe to consume
+Indian Drumstick Seed Coat,Murungai vithai thol,Seed,Safe,1,1,1,Safe to consume
+Indian Fenugreek Seed Coat,Vendhaya thol,Seed,Safe,1,1,1,Safe to consume
+Indian Banana Pseudostem Fibre,Vazhai thandu fibre,Vegetable,Safe,1,1,1,Safe to consume
+Indian Coconut Cream Solids,Thick coconut cream solids,Nut,Moderate,3,2,1,Consume occasionally
+Indian Rice Malt Solids,Rice malt solids,Fermented,Moderate,3,2,1,Consume occasionally
+Indian Pearl Millet Germ,Kambu germ,Cereal,Safe,1,1,1,Safe to consume
+Indian Sorghum Germ,Cholam germ,Cereal,Safe,1,1,1,Safe to consume
+Indian Guava Seed Powder,Guava seed powder,Fruit,Moderate,3,2,1,Consume occasionally
+Indian Tomato Skin Powder,Tomato peel powder,Vegetable,Moderate,3,2,1,Consume occasionally
+Indian Coriander Leaf Fibre,Coriander leaf fibre,Vegetable,Safe,1,1,1,Safe to consume
+Indian Mint Leaf Fibre,Mint leaf fibre,Vegetable,Safe,1,1,1,Safe to consume
+Indian Curry Leaf Fibre,Curry leaf fibre,Vegetable,Safe,1,1,1,Safe to consume
+Indian Drumstick Pod Fibre,Moringa pod fibre,Vegetable,Safe,1,1,1,Safe to consume
+Indian Rice Malt Fibre,Rice malt fibre,Fermented,Safe,1,1,1,Safe to consume
+Indian Barley Husk Fibre,Barley husk fibre,Cereal,Safe,1,1,1,Safe to consume
+Indian Coconut Milk Solids,Coconut milk solids,Nut,Moderate,3,2,1,Consume occasionally
+Indian Banana Leaf Fibre,Banana leaf fibre,Leaf,Safe,1,1,1,Safe to consume
+Indian Coriander Flower,Coriander blossom,Flower,Safe,1,1,1,Safe to consume
+Indian Fenugreek Flower,Methi flower,Flower,Safe,1,1,1,Safe to consume
+Indian Mustard Flower,Mustard blossom,Flower,Safe,1,1,1,Safe to consume
+Indian Banana Flower Nectar Powder,Vazhaipoo nectar powder,Flower,Safe,1,1,1,Safe to consume
+Indian Coconut Flower Syrup,Coconut blossom syrup,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Rice Leaf Fibre,Rice leaf fibre,Leaf,Safe,1,1,1,Safe to consume
+Indian Wheat Leaf Fibre,Wheat leaf fibre,Leaf,Safe,1,1,1,Safe to consume
+Indian Sorghum Leaf Fibre,Cholam leaf fibre,Leaf,Safe,1,1,1,Safe to consume
+Indian Bitter Gourd Leaf,Pavakkai ilai,Leaf,Moderate,3,2,1,Consume occasionally
+Indian Ridge Gourd Leaf,Peerkangai ilai,Leaf,Safe,1,1,1,Safe to consume
+Indian Bottle Gourd Leaf,Suraikai ilai,Leaf,Safe,1,1,1,Safe to consume
+Indian Snake Gourd Leaf,Pudalankai ilai,Leaf,Safe,1,1,1,Safe to consume
+Indian Drumstick Leaf Fibre,Moringa leaf fibre,Vegetable,Safe,1,1,1,Safe to consume
+Indian Banana Stem Fibre,Vazhai thandu fibre,Vegetable,Safe,1,1,1,Safe to consume
+Indian Jackfruit Leaf,Palaa ilai,Leaf,Moderate,3,2,1,Consume occasionally
+Indian Tamarind Tender Leaf,Ila puliyilai,Leaf,Safe,1,1,1,Safe to consume
+Indian Curry Leaf Flower,Curry leaf blossom,Flower,Safe,1,1,1,Safe to consume
+Indian Coconut Flower Nectar Powder,Coconut blossom powder,Sweetener,Moderate,3,2,1,Consume occasionally
+Indian Rice Stem Fibre,Paddy stem fibre,Cereal,Safe,1,1,1,Safe to consume
+Indian Wheat Stem Fibre,Wheat stem fibre,Cereal,Safe,1,1,1,Safe to consume
+Indian Sorghum Stem Fibre,Cholam stem fibre,Cereal,Safe,1,1,1,Safe to consume
+Indian Pearl Millet Stem Fibre,Kambu stem fibre,Cereal,Safe,1,1,1,Safe to consume
+Indian Coriander Leaf Juice Powder,Coriander juice powder,Vegetable,Safe,1,1,1,Safe to consume
+Indian Mint Leaf Juice Powder,Mint juice powder,Vegetable,Safe,1,1,1,Safe to consume
+Indian Curry Leaf Juice Powder,Curry leaf juice powder,Vegetable,Safe,1,1,1,Safe to consume
+Indian Drumstick Leaf Juice Powder,Moringa juice powder,Vegetable,Safe,1,1,1,Safe to consume
+Indian Banana Flower Fibre,Vazhaipoo fibre,Flower,Safe,1,1,1,Safe to consume
+Indian Coconut Flower Fibre,Coconut blossom fibre,Flower,Moderate,3,2,1,Consume occasionally
+Indian Rice Sprout Powder,Sprouted rice powder,Cereal,Safe,1,1,1,Safe to consume
+Indian Wheat Sprout Powder,Sprouted wheat powder,Cereal,Moderate,3,2,1,Consume occasionally

@@ -1,0 +1,9392 @@
+{
+    "sugar": {
+        "hidden_names": [
+            "sucrose,cane sugar,beet sugar,dextrose,glucose,fructose,maltodextrin,hfcs"
+        ]
+    },
+    "glucose syrup": {
+        "hidden_names": [
+            "corn syrup,liquid glucose,maltodextrin"
+        ]
+    },
+    "dextrose": {
+        "hidden_names": [
+            "glucose,d-glucose"
+        ]
+    },
+    "invert sugar syrup": {
+        "hidden_names": [
+            "inverted sugar,trimoline"
+        ]
+    },
+    "honey": {
+        "hidden_names": [
+            "raw honey,natural honey"
+        ]
+    },
+    "modified tapioca starch": {
+        "hidden_names": [
+            "modified starch,e1404–e1452"
+        ]
+    },
+    "modified potato starch": {
+        "hidden_names": [
+            "modified starch,e1404–e1452"
+        ]
+    },
+    "corn starch": {
+        "hidden_names": [
+            "maize starch"
+        ]
+    },
+    "rice starch": {
+        "hidden_names": [
+            "rice flour"
+        ]
+    },
+    "citric acid": {
+        "hidden_names": [
+            "e330"
+        ]
+    },
+    "malic acid": {
+        "hidden_names": [
+            "e296"
+        ]
+    },
+    "lactic acid": {
+        "hidden_names": [
+            "e270"
+        ]
+    },
+    "sodium citrate": {
+        "hidden_names": [
+            "e331"
+        ]
+    },
+    "potassium citrate": {
+        "hidden_names": [
+            "e332"
+        ]
+    },
+    "pectin": {
+        "hidden_names": [
+            "e440,fruit pectin"
+        ]
+    },
+    "gelatin": {
+        "hidden_names": [
+            "animal gelatin"
+        ]
+    },
+    "carnauba wax": {
+        "hidden_names": [
+            "e903"
+        ]
+    },
+    "palm oil": {
+        "hidden_names": [
+            "palmolein,vegetable oil (palm)"
+        ]
+    },
+    "palm kernel oil": {
+        "hidden_names": [
+            "palm oil fraction"
+        ]
+    },
+    "coconut oil": {
+        "hidden_names": [
+            "copra oil"
+        ]
+    },
+    "sunflower oil": {
+        "hidden_names": [
+            "sunflower seed oil"
+        ]
+    },
+    "soybean oil": {
+        "hidden_names": [
+            "soy oil"
+        ]
+    },
+    "paprika extract": {
+        "hidden_names": [
+            "e160c"
+        ]
+    },
+    "annatto": {
+        "hidden_names": [
+            "e160b"
+        ]
+    },
+    "caramel colour": {
+        "hidden_names": [
+            "e150a,e150c"
+        ]
+    },
+    "natural flavouring": {
+        "hidden_names": [
+            "natural flavour,flavouring substances"
+        ]
+    },
+    "artificial flavouring": {
+        "hidden_names": [
+            "nature-identical flavour"
+        ]
+    },
+    "rice protein": {
+        "hidden_names": [
+            "rice isolate"
+        ]
+    },
+    "soy protein": {
+        "hidden_names": [
+            "soy isolate"
+        ]
+    },
+    "milk protein": {
+        "hidden_names": [
+            "casein,whey"
+        ]
+    },
+    "potato protein": {
+        "hidden_names": [
+            "potato isolate"
+        ]
+    },
+    "maltodextrin": {
+        "hidden_names": [
+            "modified starch,glucose polymer"
+        ]
+    },
+    "fructose": {
+        "hidden_names": [
+            "fruit sugar"
+        ]
+    },
+    "lactose": {
+        "hidden_names": [
+            "milk sugar"
+        ]
+    },
+    "isomalt": {
+        "hidden_names": [
+            "sugar alcohol"
+        ]
+    },
+    "sorbitol": {
+        "hidden_names": [
+            "e420"
+        ]
+    },
+    "ascorbic acid": {
+        "hidden_names": [
+            "vitamin c,e300"
+        ]
+    },
+    "sodium benzoate": {
+        "hidden_names": [
+            "e211"
+        ]
+    },
+    "potassium sorbate": {
+        "hidden_names": [
+            "e202"
+        ]
+    },
+    "calcium carbonate": {
+        "hidden_names": [
+            "e170"
+        ]
+    },
+    "sodium bicarbonate": {
+        "hidden_names": [
+            "baking soda,e500"
+        ]
+    },
+    "lecithin": {
+        "hidden_names": [
+            "soy lecithin,e322"
+        ]
+    },
+    "mono and diglycerides": {
+        "hidden_names": [
+            "e471"
+        ]
+    },
+    "xanthan gum": {
+        "hidden_names": [
+            "e415"
+        ]
+    },
+    "guar gum": {
+        "hidden_names": [
+            "e412"
+        ]
+    },
+    "carrageenan": {
+        "hidden_names": [
+            "e407"
+        ]
+    },
+    "beetroot red": {
+        "hidden_names": [
+            "e162"
+        ]
+    },
+    "curcumin": {
+        "hidden_names": [
+            "e100"
+        ]
+    },
+    "chlorophyll": {
+        "hidden_names": [
+            "e140"
+        ]
+    },
+    "titanium dioxide": {
+        "hidden_names": [
+            "e171"
+        ]
+    },
+    "hydrogenated vegetable fat": {
+        "hidden_names": [
+            "trans fat,vanaspati"
+        ]
+    },
+    "shortening": {
+        "hidden_names": [
+            "vegetable shortening"
+        ]
+    },
+    "monosodium glutamate": {
+        "hidden_names": [
+            "msg,e621"
+        ]
+    },
+    "yeast extract": {
+        "hidden_names": [
+            "autolyzed yeast"
+        ]
+    },
+    "egg albumen": {
+        "hidden_names": [
+            "egg white powder"
+        ]
+    },
+    "whey powder": {
+        "hidden_names": [
+            "milk whey"
+        ]
+    },
+    "calcium propionate": {
+        "hidden_names": [
+            "e282"
+        ]
+    },
+    "sodium propionate": {
+        "hidden_names": [
+            "e281"
+        ]
+    },
+    "sulphur dioxide": {
+        "hidden_names": [
+            "e220"
+        ]
+    },
+    "sodium metabisulfite": {
+        "hidden_names": [
+            "e223"
+        ]
+    },
+    "aspartame": {
+        "hidden_names": [
+            "e951"
+        ]
+    },
+    "sucralose": {
+        "hidden_names": [
+            "e955"
+        ]
+    },
+    "stevia": {
+        "hidden_names": [
+            "steviol glycosides,e960"
+        ]
+    },
+    "polysorbate": {
+        "hidden_names": [
+            "e433"
+        ]
+    },
+    "polyglycerol esters": {
+        "hidden_names": [
+            "e475"
+        ]
+    },
+    "sodium stearoyl lactylate": {
+        "hidden_names": [
+            "e481"
+        ]
+    },
+    "allura red": {
+        "hidden_names": [
+            "e129"
+        ]
+    },
+    "tartrazine": {
+        "hidden_names": [
+            "e102"
+        ]
+    },
+    "sunset yellow": {
+        "hidden_names": [
+            "e110"
+        ]
+    },
+    "brilliant blue": {
+        "hidden_names": [
+            "e133"
+        ]
+    },
+    "silicon dioxide": {
+        "hidden_names": [
+            "e551"
+        ]
+    },
+    "calcium silicate": {
+        "hidden_names": [
+            "e552"
+        ]
+    },
+    "tricalcium phosphate": {
+        "hidden_names": [
+            "e341"
+        ]
+    },
+    "ammonium bicarbonate": {
+        "hidden_names": [
+            "e503"
+        ]
+    },
+    "sodium acid pyrophosphate": {
+        "hidden_names": [
+            "e450"
+        ]
+    },
+    "vanillin": {
+        "hidden_names": [
+            "artificial vanilla flavour"
+        ]
+    },
+    "ethyl maltol": {
+        "hidden_names": [
+            "flavour enhancer"
+        ]
+    },
+    "butylated hydroxyanisole": {
+        "hidden_names": [
+            "bha,e320"
+        ]
+    },
+    "butylated hydroxytoluene": {
+        "hidden_names": [
+            "bht,e321"
+        ]
+    },
+    "tert-butylhydroquinone": {
+        "hidden_names": [
+            "tbhq,e319"
+        ]
+    },
+    "calcium disodium edta": {
+        "hidden_names": [
+            "e385"
+        ]
+    },
+    "sodium nitrite": {
+        "hidden_names": [
+            "e250"
+        ]
+    },
+    "sodium nitrate": {
+        "hidden_names": [
+            "e251"
+        ]
+    },
+    "carboxymethyl cellulose": {
+        "hidden_names": [
+            "cmc,e466"
+        ]
+    },
+    "microcrystalline cellulose": {
+        "hidden_names": [
+            "e460"
+        ]
+    },
+    "hydroxypropyl methylcellulose": {
+        "hidden_names": [
+            "hpmc,e464"
+        ]
+    },
+    "sodium alginate": {
+        "hidden_names": [
+            "e401"
+        ]
+    },
+    "calcium alginate": {
+        "hidden_names": [
+            "e404"
+        ]
+    },
+    "carmoisine": {
+        "hidden_names": [
+            "e122"
+        ]
+    },
+    "ponceau 4r": {
+        "hidden_names": [
+            "e124"
+        ]
+    },
+    "indigo carmine": {
+        "hidden_names": [
+            "e132"
+        ]
+    },
+    "fast green": {
+        "hidden_names": [
+            "e143"
+        ]
+    },
+    "acesulfame potassium": {
+        "hidden_names": [
+            "ace-k,e950"
+        ]
+    },
+    "neotame": {
+        "hidden_names": [
+            "e961"
+        ]
+    },
+    "erythritol": {
+        "hidden_names": [
+            "e968"
+        ]
+    },
+    "monocalcium phosphate": {
+        "hidden_names": [
+            "e341(i)"
+        ]
+    },
+    "dicalcium phosphate": {
+        "hidden_names": [
+            "e341(ii)"
+        ]
+    },
+    "smoke flavouring": {
+        "hidden_names": [
+            "liquid smoke"
+        ]
+    },
+    "menthol": {
+        "hidden_names": [
+            "mint extract"
+        ]
+    },
+    "interesterified vegetable fat": {
+        "hidden_names": [
+            "modified vegetable fat"
+        ]
+    },
+    "fractionated palm oil": {
+        "hidden_names": [
+            "palm olein"
+        ]
+    },
+    "antifoaming": {
+        "hidden_names": [
+            "dimethylpolysiloxane,e900"
+        ]
+    },
+    "propylene glycol": {
+        "hidden_names": [
+            "e1520"
+        ]
+    },
+    "propyl gallate": {
+        "hidden_names": [
+            "e310"
+        ]
+    },
+    "octyl gallate": {
+        "hidden_names": [
+            "e311"
+        ]
+    },
+    "dodecyl gallate": {
+        "hidden_names": [
+            "e312"
+        ]
+    },
+    "sodium ascorbate": {
+        "hidden_names": [
+            "e301"
+        ]
+    },
+    "potassium metabisulfite": {
+        "hidden_names": [
+            "e224"
+        ]
+    },
+    "sucrose esters of fatty acids": {
+        "hidden_names": [
+            "e473"
+        ]
+    },
+    "lactylated monoglycerides": {
+        "hidden_names": [
+            "e472b"
+        ]
+    },
+    "polyglycerol polyricinoleate": {
+        "hidden_names": [
+            "pgpr,e476"
+        ]
+    },
+    "agar agar": {
+        "hidden_names": [
+            "e406"
+        ]
+    },
+    "locust bean gum": {
+        "hidden_names": [
+            "e410"
+        ]
+    },
+    "tara gum": {
+        "hidden_names": [
+            "e417"
+        ]
+    },
+    "beta-carotene": {
+        "hidden_names": [
+            "e160a"
+        ]
+    },
+    "lutein": {
+        "hidden_names": [
+            "e161b"
+        ]
+    },
+    "quinoline yellow": {
+        "hidden_names": [
+            "e104"
+        ]
+    },
+    "patent blue v": {
+        "hidden_names": [
+            "e131"
+        ]
+    },
+    "mannitol": {
+        "hidden_names": [
+            "e421"
+        ]
+    },
+    "glycerol": {
+        "hidden_names": [
+            "e422"
+        ]
+    },
+    "tartaric acid": {
+        "hidden_names": [
+            "e334"
+        ]
+    },
+    "fumaric acid": {
+        "hidden_names": [
+            "e297"
+        ]
+    },
+    "enzyme": {
+        "hidden_names": [
+            "food enzymes"
+        ]
+    },
+    "antioxidant": {
+        "hidden_names": [
+            "mixed antioxidants"
+        ]
+    },
+    "magnesium carbonate": {
+        "hidden_names": [
+            "e504"
+        ]
+    },
+    "potassium chloride": {
+        "hidden_names": [
+            "e508"
+        ]
+    },
+    "calcium lactate": {
+        "hidden_names": [
+            "e327"
+        ]
+    },
+    "sodium lactate": {
+        "hidden_names": [
+            "e325"
+        ]
+    },
+    "potassium lactate": {
+        "hidden_names": [
+            "e326"
+        ]
+    },
+    "calcium chloride": {
+        "hidden_names": [
+            "e509"
+        ]
+    },
+    "calcium sulfate": {
+        "hidden_names": [
+            "e516"
+        ]
+    },
+    "ammonium phosphatides": {
+        "hidden_names": [
+            "e442"
+        ]
+    },
+    "propylene glycol esters": {
+        "hidden_names": [
+            "e477"
+        ]
+    },
+    "sorbitan monostearate": {
+        "hidden_names": [
+            "e491"
+        ]
+    },
+    "sorbitan tristearate": {
+        "hidden_names": [
+            "e492"
+        ]
+    },
+    "sorbitan monolaurate": {
+        "hidden_names": [
+            "e493"
+        ]
+    },
+    "brown ht": {
+        "hidden_names": [
+            "e155"
+        ]
+    },
+    "lithol rubine bk": {
+        "hidden_names": [
+            "e180"
+        ]
+    },
+    "lactitol": {
+        "hidden_names": [
+            "e966"
+        ]
+    },
+    "isomaltulose": {
+        "hidden_names": [
+            "palatinose"
+        ]
+    },
+    "triacetin": {
+        "hidden_names": [
+            "e1518"
+        ]
+    },
+    "shellac": {
+        "hidden_names": [
+            "e904"
+        ]
+    },
+    "anticaking": {
+        "hidden_names": [
+            "flow agent"
+        ]
+    },
+    "water": {
+        "hidden_names": [
+            "aqua,drinking water"
+        ]
+    },
+    "salt": {
+        "hidden_names": [
+            "sodium chloride,rock salt,sea salt"
+        ]
+    },
+    "wheat flour": {
+        "hidden_names": [
+            "maida,refined wheat flour"
+        ]
+    },
+    "whole wheat flour": {
+        "hidden_names": [
+            "atta"
+        ]
+    },
+    "rice flour": {
+        "hidden_names": [
+            "rice powder"
+        ]
+    },
+    "corn flour": {
+        "hidden_names": [
+            "maize flour"
+        ]
+    },
+    "vegetable oil": {
+        "hidden_names": [
+            "blend of edible oils"
+        ]
+    },
+    "refined palmolein": {
+        "hidden_names": [
+            "palm oil refined"
+        ]
+    },
+    "refined sunflower oil": {
+        "hidden_names": [
+            "sunflower oil refined"
+        ]
+    },
+    "vegetable protein": {
+        "hidden_names": [
+            "plant protein"
+        ]
+    },
+    "pea protein": {
+        "hidden_names": [
+            "pea isolate"
+        ]
+    },
+    "wheat protein": {
+        "hidden_names": [
+            "gluten"
+        ]
+    },
+    "flavourings": {
+        "hidden_names": [
+            "natural and nature-identical flavours"
+        ]
+    },
+    "natural flavouring substances": {
+        "hidden_names": [
+            "natural flavours"
+        ]
+    },
+    "vegetable concentrates": {
+        "hidden_names": [
+            "vegetable extracts"
+        ]
+    },
+    "fruit concentrates": {
+        "hidden_names": [
+            "fruit extracts"
+        ]
+    },
+    "beeswax": {
+        "hidden_names": [
+            "e901"
+        ]
+    },
+    "candelilla wax": {
+        "hidden_names": [
+            "e902"
+        ]
+    },
+    "anti-foaming": {
+        "hidden_names": [
+            "e900,dimethylpolysiloxane"
+        ]
+    },
+    "bulking": {
+        "hidden_names": [
+            "food bulking agent"
+        ]
+    },
+    "carrier": {
+        "hidden_names": [
+            "food carrier"
+        ]
+    },
+    "stabilising": {
+        "hidden_names": [
+            "food stabiliser"
+        ]
+    },
+    "maple syrup": {
+        "hidden_names": [
+            "natural maple syrup"
+        ]
+    },
+    "rice syrup": {
+        "hidden_names": [
+            "brown rice syrup"
+        ]
+    },
+    "golden syrup": {
+        "hidden_names": [
+            "invert sugar syrup"
+        ]
+    },
+    "molasses": {
+        "hidden_names": [
+            "black treacle"
+        ]
+    },
+    "acetic acid": {
+        "hidden_names": [
+            "vinegar,e260"
+        ]
+    },
+    "phosphoric acid": {
+        "hidden_names": [
+            "e338"
+        ]
+    },
+    "gluconic acid": {
+        "hidden_names": [
+            "e574"
+        ]
+    },
+    "lactic acid bacteria culture": {
+        "hidden_names": [
+            "starter culture"
+        ]
+    },
+    "gram flour": {
+        "hidden_names": [
+            "besan,chickpea flour"
+        ]
+    },
+    "sorghum flour": {
+        "hidden_names": [
+            "jowar flour"
+        ]
+    },
+    "millet flour": {
+        "hidden_names": [
+            "multi-millet flour"
+        ]
+    },
+    "potato flour": {
+        "hidden_names": [
+            "dehydrated potato"
+        ]
+    },
+    "garam masala": {
+        "hidden_names": [
+            "mixed spice powder"
+        ]
+    },
+    "chaat masala": {
+        "hidden_names": [
+            "seasoning mix"
+        ]
+    },
+    "curry powder": {
+        "hidden_names": [
+            "mixed curry spices"
+        ]
+    },
+    "pepper masala": {
+        "hidden_names": [
+            "black pepper mix"
+        ]
+    },
+    "milk fat": {
+        "hidden_names": [
+            "butterfat"
+        ]
+    },
+    "cream": {
+        "hidden_names": [
+            "fresh cream"
+        ]
+    },
+    "whipping cream": {
+        "hidden_names": [
+            "heavy cream"
+        ]
+    },
+    "milk solids": {
+        "hidden_names": [
+            "milk powder solids"
+        ]
+    },
+    "black pepper": {
+        "hidden_names": [
+            "peppercorn"
+        ]
+    },
+    "white pepper": {
+        "hidden_names": [
+            "white peppercorn"
+        ]
+    },
+    "red pepper": {
+        "hidden_names": [
+            "capsicum powder"
+        ]
+    },
+    "baking powder": {
+        "hidden_names": [
+            "raising agent blend"
+        ]
+    },
+    "baking soda": {
+        "hidden_names": [
+            "sodium bicarbonate"
+        ]
+    },
+    "active dry yeast": {
+        "hidden_names": [
+            "baker's yeast"
+        ]
+    },
+    "instant yeast": {
+        "hidden_names": [
+            "dry yeast"
+        ]
+    },
+    "onion powder": {
+        "hidden_names": [
+            "dehydrated onion"
+        ]
+    },
+    "onion paste": {
+        "hidden_names": [
+            "fresh onion paste"
+        ]
+    },
+    "carrot powder": {
+        "hidden_names": [
+            "dehydrated carrot"
+        ]
+    },
+    "carrot juice concentrate": {
+        "hidden_names": [
+            "carrot extract"
+        ]
+    },
+    "cumin seeds": {
+        "hidden_names": [
+            "jeera"
+        ]
+    },
+    "coriander seeds": {
+        "hidden_names": [
+            "dhania"
+        ]
+    },
+    "mustard seeds": {
+        "hidden_names": [
+            "rai"
+        ]
+    },
+    "fenugreek seeds": {
+        "hidden_names": [
+            "methi seeds"
+        ]
+    },
+    "rose extract": {
+        "hidden_names": [
+            "rose essence"
+        ]
+    },
+    "saffron": {
+        "hidden_names": [
+            "kesar"
+        ]
+    },
+    "hibiscus extract": {
+        "hidden_names": [
+            "hibiscus flower"
+        ]
+    },
+    "vanilla extract": {
+        "hidden_names": [
+            "natural vanilla flavour"
+        ]
+    },
+    "cocoa powder": {
+        "hidden_names": [
+            "cocoa solids"
+        ]
+    },
+    "coffee extract": {
+        "hidden_names": [
+            "coffee flavour"
+        ]
+    },
+    "ethyl alcohol": {
+        "hidden_names": [
+            "ethanol"
+        ]
+    },
+    "wine vinegar": {
+        "hidden_names": [
+            "fermented wine vinegar"
+        ]
+    },
+    "rum essence": {
+        "hidden_names": [
+            "alcohol flavouring"
+        ]
+    },
+    "agave syrup": {
+        "hidden_names": [
+            "agave nectar"
+        ]
+    },
+    "date syrup": {
+        "hidden_names": [
+            "dates extract"
+        ]
+    },
+    "corn syrup solids": {
+        "hidden_names": [
+            "dried glucose syrup"
+        ]
+    },
+    "citric acid monohydrate": {
+        "hidden_names": [
+            "e330 monohydrate"
+        ]
+    },
+    "lemon juice concentrate": {
+        "hidden_names": [
+            "concentrated lemon juice"
+        ]
+    },
+    "oat flour": {
+        "hidden_names": [
+            "ground oats"
+        ]
+    },
+    "barley flour": {
+        "hidden_names": [
+            "ground barley"
+        ]
+    },
+    "rye flour": {
+        "hidden_names": [
+            "ground rye"
+        ]
+    },
+    "tapioca flour": {
+        "hidden_names": [
+            "cassava flour"
+        ]
+    },
+    "sambar powder": {
+        "hidden_names": [
+            "south indian spice mix"
+        ]
+    },
+    "rasam powder": {
+        "hidden_names": [
+            "spice blend"
+        ]
+    },
+    "tandoori masala": {
+        "hidden_names": [
+            "tandoori spice blend"
+        ]
+    },
+    "skimmed milk powder": {
+        "hidden_names": [
+            "smp"
+        ]
+    },
+    "full cream milk powder": {
+        "hidden_names": [
+            "fcmp"
+        ]
+    },
+    "buttermilk powder": {
+        "hidden_names": [
+            "dried buttermilk"
+        ]
+    },
+    "non-dairy creamer": {
+        "hidden_names": [
+            "vegetable fat creamer"
+        ]
+    },
+    "coffee whitener": {
+        "hidden_names": [
+            "creamer"
+        ]
+    },
+    "tomato powder": {
+        "hidden_names": [
+            "dehydrated tomato"
+        ]
+    },
+    "spinach powder": {
+        "hidden_names": [
+            "dehydrated spinach"
+        ]
+    },
+    "garlic powder": {
+        "hidden_names": [
+            "dehydrated garlic"
+        ]
+    },
+    "sesame seed powder": {
+        "hidden_names": [
+            "til powder"
+        ]
+    },
+    "pumpkin seed": {
+        "hidden_names": [
+            "pepita"
+        ]
+    },
+    "sunflower seed": {
+        "hidden_names": [
+            "sunflower kernel"
+        ]
+    },
+    "jasmine extract": {
+        "hidden_names": [
+            "jasmine essence"
+        ]
+    },
+    "lavender extract": {
+        "hidden_names": [
+            "lavender essence"
+        ]
+    },
+    "strawberry flavour": {
+        "hidden_names": [
+            "natural strawberry flavour"
+        ]
+    },
+    "mango flavour": {
+        "hidden_names": [
+            "natural mango flavour"
+        ]
+    },
+    "butterscotch flavour": {
+        "hidden_names": [
+            "artificial flavour"
+        ]
+    },
+    "bread improver": {
+        "hidden_names": [
+            "bakery improver"
+        ]
+    },
+    "sourdough culture": {
+        "hidden_names": [
+            "fermentation culture"
+        ]
+    },
+    "vanilla essence": {
+        "hidden_names": [
+            "alcohol-based vanilla flavour"
+        ]
+    },
+    "brandy essence": {
+        "hidden_names": [
+            "alcohol flavour"
+        ]
+    },
+    "invert cane syrup": {
+        "hidden_names": [
+            "inverted cane sugar"
+        ]
+    },
+    "palm sugar syrup": {
+        "hidden_names": [
+            "palm jaggery syrup"
+        ]
+    },
+    "glucose-fructose syrup": {
+        "hidden_names": [
+            "hfcs"
+        ]
+    },
+    "apple cider vinegar": {
+        "hidden_names": [
+            "fermented apple vinegar"
+        ]
+    },
+    "starter culture": {
+        "hidden_names": [
+            "fermentation culture"
+        ]
+    },
+    "yogurt culture": {
+        "hidden_names": [
+            "lactic cultures"
+        ]
+    },
+    "buckwheat flour": {
+        "hidden_names": [
+            "kuttu flour"
+        ]
+    },
+    "almond flour": {
+        "hidden_names": [
+            "ground almonds"
+        ]
+    },
+    "coconut flour": {
+        "hidden_names": [
+            "defatted coconut flour"
+        ]
+    },
+    "soy flour": {
+        "hidden_names": [
+            "defatted soy flour"
+        ]
+    },
+    "chicken masala": {
+        "hidden_names": [
+            "spice blend"
+        ]
+    },
+    "meat masala": {
+        "hidden_names": [
+            "mixed spice powder"
+        ]
+    },
+    "pickle masala": {
+        "hidden_names": [
+            "spice seasoning"
+        ]
+    },
+    "clarified butter": {
+        "hidden_names": [
+            "ghee"
+        ]
+    },
+    "butter oil": {
+        "hidden_names": [
+            "anhydrous milk fat"
+        ]
+    },
+    "beetroot powder": {
+        "hidden_names": [
+            "dehydrated beetroot"
+        ]
+    },
+    "pumpkin powder": {
+        "hidden_names": [
+            "dehydrated pumpkin"
+        ]
+    },
+    "mushroom powder": {
+        "hidden_names": [
+            "dehydrated mushroom"
+        ]
+    },
+    "flaxseed": {
+        "hidden_names": [
+            "linseed"
+        ]
+    },
+    "chia seed": {
+        "hidden_names": [
+            "salvia hispanica seed"
+        ]
+    },
+    "nigella seed": {
+        "hidden_names": [
+            "kalonji"
+        ]
+    },
+    "chamomile extract": {
+        "hidden_names": [
+            "chamomile flower"
+        ]
+    },
+    "elderflower extract": {
+        "hidden_names": [
+            "elderflower essence"
+        ]
+    },
+    "orange oil": {
+        "hidden_names": [
+            "citrus oil"
+        ]
+    },
+    "lemon oil": {
+        "hidden_names": [
+            "citrus oil"
+        ]
+    },
+    "mint oil": {
+        "hidden_names": [
+            "peppermint oil"
+        ]
+    },
+    "fondant": {
+        "hidden_names": [
+            "sugar paste"
+        ]
+    },
+    "glaze": {
+        "hidden_names": [
+            "confectionery glaze"
+        ]
+    },
+    "beer extract": {
+        "hidden_names": [
+            "malt beverage extract"
+        ]
+    },
+    "treacle": {
+        "hidden_names": [
+            "sugar syrup"
+        ]
+    },
+    "cassava syrup": {
+        "hidden_names": [
+            "tapioca syrup"
+        ]
+    },
+    "sorghum syrup": {
+        "hidden_names": [
+            "jowar syrup"
+        ]
+    },
+    "malic acid dl": {
+        "hidden_names": [
+            "e296"
+        ]
+    },
+    "calcium citrate": {
+        "hidden_names": [
+            "e333"
+        ]
+    },
+    "sodium phosphate": {
+        "hidden_names": [
+            "e339"
+        ]
+    },
+    "rice bran flour": {
+        "hidden_names": [
+            "rice bran"
+        ]
+    },
+    "maize meal": {
+        "hidden_names": [
+            "corn meal"
+        ]
+    },
+    "pearl millet flour": {
+        "hidden_names": [
+            "bajra flour"
+        ]
+    },
+    "teff flour": {
+        "hidden_names": [
+            "teff grain flour"
+        ]
+    },
+    "fish masala": {
+        "hidden_names": [
+            "spice mix"
+        ]
+    },
+    "biryani masala": {
+        "hidden_names": [
+            "spice blend"
+        ]
+    },
+    "pav bhaji masala": {
+        "hidden_names": [
+            "vegetable spice mix"
+        ]
+    },
+    "condensed milk": {
+        "hidden_names": [
+            "sweetened condensed milk"
+        ]
+    },
+    "evaporated milk": {
+        "hidden_names": [
+            "unsweetened condensed milk"
+        ]
+    },
+    "cheese powder": {
+        "hidden_names": [
+            "dehydrated cheese"
+        ]
+    },
+    "capsicum powder": {
+        "hidden_names": [
+            "bell pepper powder"
+        ]
+    },
+    "cabbage powder": {
+        "hidden_names": [
+            "dehydrated cabbage"
+        ]
+    },
+    "celery powder": {
+        "hidden_names": [
+            "dehydrated celery"
+        ]
+    },
+    "hemp seed": {
+        "hidden_names": [
+            "hemp kernel"
+        ]
+    },
+    "poppy seed paste": {
+        "hidden_names": [
+            "khus khus paste"
+        ]
+    },
+    "watermelon seed": {
+        "hidden_names": [
+            "melon seed"
+        ]
+    },
+    "lotus stem powder": {
+        "hidden_names": [
+            "kamal kakdi powder"
+        ]
+    },
+    "clove bud": {
+        "hidden_names": [
+            "clove spice"
+        ]
+    },
+    "bay leaf powder": {
+        "hidden_names": [
+            "tej patta powder"
+        ]
+    },
+    "pineapple flavour": {
+        "hidden_names": [
+            "natural pineapple flavour"
+        ]
+    },
+    "banana flavour": {
+        "hidden_names": [
+            "natural banana flavour"
+        ]
+    },
+    "chocolate flavour": {
+        "hidden_names": [
+            "cocoa flavouring"
+        ]
+    },
+    "cake": {
+        "hidden_names": [
+            "bakery premix"
+        ]
+    },
+    "icing sugar": {
+        "hidden_names": [
+            "powdered sugar"
+        ]
+    },
+    "chocolate chips": {
+        "hidden_names": [
+            "compound chocolate bits"
+        ]
+    },
+    "malt extract": {
+        "hidden_names": [
+            "barley malt extract"
+        ]
+    },
+    "cooking wine": {
+        "hidden_names": [
+            "rice wine"
+        ]
+    },
+    "avocado oil": {
+        "hidden_names": [
+            "avocado extract oil"
+        ]
+    },
+    "flaxseed oil": {
+        "hidden_names": [
+            "linseed oil"
+        ]
+    },
+    "soy protein concentrate": {
+        "hidden_names": [
+            "spc"
+        ]
+    },
+    "milk caseinate": {
+        "hidden_names": [
+            "casein salt"
+        ]
+    },
+    "herb extract": {
+        "hidden_names": [
+            "mixed herb extract"
+        ]
+    },
+    "corn meal": {
+        "hidden_names": [
+            "maize meal"
+        ]
+    },
+    "rice meal": {
+        "hidden_names": [
+            "rice grits"
+        ]
+    },
+    "gram meal": {
+        "hidden_names": [
+            "besan meal"
+        ]
+    },
+    "seasoning": {
+        "hidden_names": [
+            "flavouring mix"
+        ]
+    },
+    "spices and condiments": {
+        "hidden_names": [
+            "mixed spices"
+        ]
+    },
+    "cheese": {
+        "hidden_names": [
+            "processed cheese"
+        ]
+    },
+    "salt substitute": {
+        "hidden_names": [
+            "potassium chloride"
+        ]
+    },
+    "flavour enhancer e": {
+        "hidden_names": [
+            "disodium guanylate"
+        ]
+    },
+    "emulsifier e": {
+        "hidden_names": [
+            "mono and diglycerides"
+        ]
+    },
+    "stabiliser e331": {
+        "hidden_names": [
+            "sodium citrate"
+        ]
+    },
+    "firming e170": {
+        "hidden_names": [
+            "calcium carbonate"
+        ]
+    },
+    "iodised salt": {
+        "hidden_names": [
+            "iodized salt"
+        ]
+    },
+    "natural and nature identical flavouring substances": {
+        "hidden_names": [
+            "flavourings"
+        ]
+    },
+    "potato": {
+        "hidden_names": [
+            "potatoes"
+        ]
+    },
+    "edible vegetable oil": {
+        "hidden_names": [
+            "palmolein oil"
+        ]
+    },
+    "black salt": {
+        "hidden_names": [
+            "kala namak"
+        ]
+    },
+    "acidity regulator e": {
+        "hidden_names": [
+            "tartaric acid"
+        ]
+    },
+    "anticaking e": {
+        "hidden_names": [
+            "silicon dioxide"
+        ]
+    },
+    "colour e160c": {
+        "hidden_names": [
+            "paprika extract"
+        ]
+    },
+    "contains onion and garlic": {
+        "hidden_names": [
+            "onion powder,garlic powder"
+        ]
+    },
+    "potato starch": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "sweet potato powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "tapioca pearls": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "cassava chips": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "yam powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "drumstick leaf powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "moringa powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "beetroot fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "carrot fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "pumpkin fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "onion flakes": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "garlic granules": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "ginger powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "green chilli powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "red chilli flakes": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "curry leaf powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "mint leaf powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "coriander leaf powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "spinach fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "fenugreek leaf powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "tomato fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "okra powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "bottle gourd powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "ridge gourd powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "ash gourd powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "cabbage fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "cauliflower powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "broccoli powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "mushroom fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "corn fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "pea fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "soy fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "lentil fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "chickpea fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "black bean powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "kidney bean powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "green gram powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "horse gram powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "cowpea powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "pigeon pea powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "sprouted grain powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "mixed vegetable powder": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "dehydrated vegetable": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "vegetable fibre": {
+        "hidden_names": [
+            "dehydrated vegetable derivative"
+        ]
+    },
+    "rice bran oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "mustard oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "groundnut oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "sesame oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "cottonseed oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "blended vegetable oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "interesterified fat": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "bakery fat": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "frying oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "seasoned oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "infused oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "cheese sauce": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "creamy sauce": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "emulsified fat": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "fat powder": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "spray dried oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "encapsulated oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "palm stearin": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "fractionated coconut oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "medium chain triglycerides": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "milk fat powder": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "butter powder": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "ghee powder": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "cheese fat": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "dairy fat": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "non-dairy fat": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "vegetable fat powder": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "oleoresin oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "spice oil extract": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "flavour oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "cooking oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "refined oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "stabilised oil": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "oil seasoning": {
+        "hidden_names": [
+            "processed edible fat or oil"
+        ]
+    },
+    "liquid glucose": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "powdered glucose": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "dextrose monohydrate": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "invert sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "caramelised sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "burnt sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "caramel syrup": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "caramel powder": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "isoglucose": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "fructose syrup": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "glucose solids": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "sugar powder": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "cane sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "raw sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "brown sugar powder": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "caster sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "palm jaggery": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "jaggery powder": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "jaggery syrup": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "date sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "coconut sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "fruit sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "milk sugar": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "lactose powder": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "modified corn starch": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "waxy maize starch": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "pre-gelatinised starch": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "starch": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "resistant starch": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "soluble fibre": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "inulin": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "oligofructose": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "polydextrose": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "dietary fibre": {
+        "hidden_names": [
+            "sugar or carbohydrate source"
+        ]
+    },
+    "masala seasoning": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "cheese seasoning": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "barbecue seasoning": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "peri peri seasoning": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "sour cream seasoning": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "tomato seasoning": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "chilli lime seasoning": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "herb seasoning": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "spice extract": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "oleoresin capsicum": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "oleoresin paprika": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "oleoresin black pepper": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "oleoresin ginger": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "oleoresin garlic": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "seasoning premix": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "flavour premix": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "taste enhancer": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "umami seasoning": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "savoury flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "sweet flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "smoky flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "grill flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "roasted flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "butter flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "cheese flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "cream flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "onion flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "garlic flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "tomato flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "masala flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "spice flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "herb flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "natural extract": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "botanical extract": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "flavour compound": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "flavour carrier": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "encapsulated flavour": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "batter": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "coating": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "crumb": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "snack": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "extruded snack": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "pellet": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "ready-to-fry": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "pre-cooked": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "instant": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "premix powder": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "functional": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "stabiliser": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "emulsifier": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "binder": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "texturiser": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "crunch enhancer": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "crisp": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "aerating": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "foaming": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "flow": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "release": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "surface treatment": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "polishing": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "seasoning carrier": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "spray drying carrier": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "encapsulation": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "nutrient premix": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "vitamin premix": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "mineral premix": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "functional fibre": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "plant-based": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "protein": {
+        "hidden_names": [
+            "food processing preparation"
+        ]
+    },
+    "carbohydrates": {
+        "hidden_names": [
+            "total carbohydrates"
+        ]
+    },
+    "total sugars": {
+        "hidden_names": [
+            "sugars"
+        ]
+    },
+    "added sugars": {
+        "hidden_names": [
+            "added sugar"
+        ]
+    },
+    "insoluble fibre": {
+        "hidden_names": [
+            "insoluble fiber"
+        ]
+    },
+    "total fat": {
+        "hidden_names": [
+            "fat"
+        ]
+    },
+    "saturated fatty acids": {
+        "hidden_names": [
+            "saturated fat"
+        ]
+    },
+    "monounsaturated fatty acids": {
+        "hidden_names": [
+            "mufa"
+        ]
+    },
+    "polyunsaturated fatty acids": {
+        "hidden_names": [
+            "pufa"
+        ]
+    },
+    "trans fatty acids": {
+        "hidden_names": [
+            "trans fat"
+        ]
+    },
+    "cholesterol": {
+        "hidden_names": [
+            "cholesterol"
+        ]
+    },
+    "sodium": {
+        "hidden_names": [
+            "salt sodium"
+        ]
+    },
+    "energy": {
+        "hidden_names": [
+            "calories"
+        ]
+    },
+    "vitamin a": {
+        "hidden_names": [
+            "vitamin a fortification"
+        ]
+    },
+    "vitamin b": {
+        "hidden_names": [
+            "vitamin b1 fortification"
+        ]
+    },
+    "vitamin c": {
+        "hidden_names": [
+            "vitamin c fortification"
+        ]
+    },
+    "vitamin d": {
+        "hidden_names": [
+            "vitamin d fortification"
+        ]
+    },
+    "vitamin e": {
+        "hidden_names": [
+            "vitamin e fortification"
+        ]
+    },
+    "vitamin k": {
+        "hidden_names": [
+            "vitamin k fortification"
+        ]
+    },
+    "folate": {
+        "hidden_names": [
+            "folate fortification"
+        ]
+    },
+    "niacin": {
+        "hidden_names": [
+            "niacin fortification"
+        ]
+    },
+    "pantothenic acid": {
+        "hidden_names": [
+            "pantothenic acid fortification"
+        ]
+    },
+    "biotin": {
+        "hidden_names": [
+            "biotin fortification"
+        ]
+    },
+    "riboflavin": {
+        "hidden_names": [
+            "riboflavin fortification"
+        ]
+    },
+    "thiamine": {
+        "hidden_names": [
+            "thiamine fortification"
+        ]
+    },
+    "calcium": {
+        "hidden_names": [
+            "calcium mineral"
+        ]
+    },
+    "iron": {
+        "hidden_names": [
+            "iron mineral"
+        ]
+    },
+    "magnesium": {
+        "hidden_names": [
+            "magnesium mineral"
+        ]
+    },
+    "zinc": {
+        "hidden_names": [
+            "zinc mineral"
+        ]
+    },
+    "potassium": {
+        "hidden_names": [
+            "potassium mineral"
+        ]
+    },
+    "phosphorus": {
+        "hidden_names": [
+            "phosphorus mineral"
+        ]
+    },
+    "copper": {
+        "hidden_names": [
+            "copper mineral"
+        ]
+    },
+    "manganese": {
+        "hidden_names": [
+            "manganese mineral"
+        ]
+    },
+    "iodine": {
+        "hidden_names": [
+            "iodine mineral"
+        ]
+    },
+    "selenium": {
+        "hidden_names": [
+            "selenium mineral"
+        ]
+    },
+    "refined wheat flour": {
+        "hidden_names": [
+            "refined wheat flour (maida)"
+        ]
+    },
+    "ragi flour": {
+        "hidden_names": [
+            "ragi flour"
+        ]
+    },
+    "wheat bran": {
+        "hidden_names": [
+            "wheat bran"
+        ]
+    },
+    "wheat fibre": {
+        "hidden_names": [
+            "wheat fibre"
+        ]
+    },
+    "oat fibre": {
+        "hidden_names": [
+            "oat fibre"
+        ]
+    },
+    "cereal fibre": {
+        "hidden_names": [
+            "cereal fibre"
+        ]
+    },
+    "grain": {
+        "hidden_names": [
+            "grain mix"
+        ]
+    },
+    "multi-grain": {
+        "hidden_names": [
+            "multi-grain base"
+        ]
+    },
+    "biscuit": {
+        "hidden_names": [
+            "biscuit base"
+        ]
+    },
+    "cookie": {
+        "hidden_names": [
+            "cookie base"
+        ]
+    },
+    "digestive biscuit": {
+        "hidden_names": [
+            "digestive biscuit base"
+        ]
+    },
+    "ammonium carbonates": {
+        "hidden_names": [
+            "ammonium carbonates"
+        ]
+    },
+    "sodium carbonates": {
+        "hidden_names": [
+            "sodium carbonates"
+        ]
+    },
+    "potassium carbonate": {
+        "hidden_names": [
+            "potassium carbonate"
+        ]
+    },
+    "disodium diphosphate": {
+        "hidden_names": [
+            "disodium diphosphate"
+        ]
+    },
+    "calcium phosphates": {
+        "hidden_names": [
+            "calcium phosphates"
+        ]
+    },
+    "potassium bicarbonate": {
+        "hidden_names": [
+            "potassium bicarbonate"
+        ]
+    },
+    "datem": {
+        "hidden_names": [
+            "datem"
+        ]
+    },
+    "calcium stearoyl lactylate": {
+        "hidden_names": [
+            "calcium stearoyl lactylate"
+        ]
+    },
+    "acetylated monoglycerides": {
+        "hidden_names": [
+            "acetylated monoglycerides"
+        ]
+    },
+    "lactic acid esters of monoglycerides": {
+        "hidden_names": [
+            "lactic acid esters of monoglycerides"
+        ]
+    },
+    "sucrose fatty acid esters": {
+        "hidden_names": [
+            "sucrose fatty acid esters"
+        ]
+    },
+    "artificial flavour": {
+        "hidden_names": [
+            "composite artificial flavour"
+        ]
+    },
+    "bakery processing": {
+        "hidden_names": [
+            "processing aid"
+        ]
+    },
+    "edible fat": {
+        "hidden_names": [
+            "composite fat blend"
+        ]
+    },
+    "fat": {
+        "hidden_names": [
+            "composite fat blend"
+        ]
+    },
+    "natural flavour": {
+        "hidden_names": [
+            "natural flavour blend"
+        ]
+    },
+    "bakery": {
+        "hidden_names": [
+            "bakery composite base"
+        ]
+    },
+    "vitamin & mineral": {
+        "hidden_names": [
+            "vitamin & mineral mix"
+        ]
+    },
+    "advanced seasoning": {
+        "hidden_names": [
+            "composite seasoning system"
+        ]
+    },
+    "snack flavour": {
+        "hidden_names": [
+            "snack flavour blend"
+        ]
+    },
+    "dairy flavour": {
+        "hidden_names": [
+            "milk-derived flavour base"
+        ]
+    },
+    "cereal composite": {
+        "hidden_names": [
+            "mixed cereal base"
+        ]
+    },
+    "functional nutrition": {
+        "hidden_names": [
+            "functional nutrient mix"
+        ]
+    },
+    "texture": {
+        "hidden_names": [
+            "texture modifier"
+        ]
+    },
+    "texture & mouthfeel": {
+        "hidden_names": [
+            "texture modifier"
+        ]
+    },
+    "atta": {
+        "hidden_names": [
+            "whole wheat flour,gehu atta"
+        ]
+    },
+    "maida": {
+        "hidden_names": [
+            "refined wheat flour"
+        ]
+    },
+    "sooji / rava": {
+        "hidden_names": [
+            "semolina"
+        ]
+    },
+    "poha": {
+        "hidden_names": [
+            "flattened rice"
+        ]
+    },
+    "aval": {
+        "hidden_names": [
+            "beaten rice"
+        ]
+    },
+    "idli rice": {
+        "hidden_names": [
+            "parboiled rice"
+        ]
+    },
+    "dosa rice": {
+        "hidden_names": [
+            "rice blend"
+        ]
+    },
+    "besan": {
+        "hidden_names": [
+            "chickpea flour"
+        ]
+    },
+    "chana dal powder": {
+        "hidden_names": [
+            "bengal gram powder"
+        ]
+    },
+    "toor dal flour": {
+        "hidden_names": [
+            "pigeon pea flour"
+        ]
+    },
+    "urad dal flour": {
+        "hidden_names": [
+            "black gram flour"
+        ]
+    },
+    "moong dal flour": {
+        "hidden_names": [
+            "green gram flour"
+        ]
+    },
+    "rice bran": {
+        "hidden_names": [
+            "rice outer layer"
+        ]
+    },
+    "rice husk extract": {
+        "hidden_names": [
+            "rice fiber"
+        ]
+    },
+    "palmolein oil": {
+        "hidden_names": [
+            "palmolein oil"
+        ]
+    },
+    "til oil": {
+        "hidden_names": [
+            "til oil"
+        ]
+    },
+    "gingelly oil": {
+        "hidden_names": [
+            "gingelly oil"
+        ]
+    },
+    "copra oil": {
+        "hidden_names": [
+            "copra oil"
+        ]
+    },
+    "vanaspati": {
+        "hidden_names": [
+            "vanaspati"
+        ]
+    },
+    "dalda": {
+        "hidden_names": [
+            "dalda"
+        ]
+    },
+    "desi ghee": {
+        "hidden_names": [
+            "desi ghee"
+        ]
+    },
+    "cow ghee": {
+        "hidden_names": [
+            "cow ghee"
+        ]
+    },
+    "buffalo ghee": {
+        "hidden_names": [
+            "buffalo ghee"
+        ]
+    },
+    "hydrogenated fat": {
+        "hidden_names": [
+            "hydrogenated fat"
+        ]
+    },
+    "bakery shortening": {
+        "hidden_names": [
+            "bakery shortening"
+        ]
+    },
+    "confectionery fat": {
+        "hidden_names": [
+            "confectionery fat"
+        ]
+    },
+    "vegetable fat": {
+        "hidden_names": [
+            "vegetable fat blend"
+        ]
+    },
+    "edible oil": {
+        "hidden_names": [
+            "edible oil blend"
+        ]
+    },
+    "double refined oil": {
+        "hidden_names": [
+            "double refined oil"
+        ]
+    },
+    "jeera": {
+        "hidden_names": [
+            "jeera"
+        ]
+    },
+    "jeera powder": {
+        "hidden_names": [
+            "jeera powder"
+        ]
+    },
+    "dhania": {
+        "hidden_names": [
+            "dhania"
+        ]
+    },
+    "dhania powder": {
+        "hidden_names": [
+            "dhania powder"
+        ]
+    },
+    "mirchi powder": {
+        "hidden_names": [
+            "mirchi powder"
+        ]
+    },
+    "kashmiri chilli": {
+        "hidden_names": [
+            "kashmiri chilli"
+        ]
+    },
+    "byadgi chilli": {
+        "hidden_names": [
+            "byadgi chilli"
+        ]
+    },
+    "pepper powder": {
+        "hidden_names": [
+            "pepper powder"
+        ]
+    },
+    "milagu": {
+        "hidden_names": [
+            "milagu"
+        ]
+    },
+    "saunf": {
+        "hidden_names": [
+            "saunf"
+        ]
+    },
+    "ajwain": {
+        "hidden_names": [
+            "ajwain"
+        ]
+    },
+    "omam": {
+        "hidden_names": [
+            "omam"
+        ]
+    },
+    "kalajeera": {
+        "hidden_names": [
+            "kalajeera"
+        ]
+    },
+    "kalonji": {
+        "hidden_names": [
+            "kalonji"
+        ]
+    },
+    "methi dana": {
+        "hidden_names": [
+            "methi dana"
+        ]
+    },
+    "methi powder": {
+        "hidden_names": [
+            "methi powder"
+        ]
+    },
+    "hing": {
+        "hidden_names": [
+            "hing"
+        ]
+    },
+    "asafoetida compound": {
+        "hidden_names": [
+            "asafoetida compound"
+        ]
+    },
+    "clove powder": {
+        "hidden_names": [
+            "clove powder"
+        ]
+    },
+    "lavang": {
+        "hidden_names": [
+            "lavang"
+        ]
+    },
+    "elaichi": {
+        "hidden_names": [
+            "elaichi"
+        ]
+    },
+    "green cardamom": {
+        "hidden_names": [
+            "green cardamom"
+        ]
+    },
+    "black cardamom": {
+        "hidden_names": [
+            "black cardamom"
+        ]
+    },
+    "cinnamon": {
+        "hidden_names": [
+            "cinnamon"
+        ]
+    },
+    "dalchini": {
+        "hidden_names": [
+            "dalchini"
+        ]
+    },
+    "nutmeg": {
+        "hidden_names": [
+            "nutmeg"
+        ]
+    },
+    "jaiphal": {
+        "hidden_names": [
+            "jaiphal"
+        ]
+    },
+    "mace": {
+        "hidden_names": [
+            "mace"
+        ]
+    },
+    "javitri": {
+        "hidden_names": [
+            "javitri"
+        ]
+    },
+    "star anise": {
+        "hidden_names": [
+            "star anise"
+        ]
+    },
+    "chakra phool": {
+        "hidden_names": [
+            "chakra phool"
+        ]
+    },
+    "bay leaf": {
+        "hidden_names": [
+            "bay leaf"
+        ]
+    },
+    "tej patta": {
+        "hidden_names": [
+            "tej patta"
+        ]
+    },
+    "dry ginger": {
+        "hidden_names": [
+            "dry ginger"
+        ]
+    },
+    "sukku": {
+        "hidden_names": [
+            "sukku"
+        ]
+    },
+    "turmeric": {
+        "hidden_names": [
+            "turmeric"
+        ]
+    },
+    "haldi": {
+        "hidden_names": [
+            "haldi"
+        ]
+    },
+    "kasturi methi": {
+        "hidden_names": [
+            "kasturi methi"
+        ]
+    },
+    "curry leaf": {
+        "hidden_names": [
+            "curry leaf"
+        ]
+    },
+    "kariveppilai": {
+        "hidden_names": [
+            "kariveppilai"
+        ]
+    },
+    "mint": {
+        "hidden_names": [
+            "mint"
+        ]
+    },
+    "pudina": {
+        "hidden_names": [
+            "pudina"
+        ]
+    },
+    "coriander leaf": {
+        "hidden_names": [
+            "coriander leaf"
+        ]
+    },
+    "permitted colour": {
+        "hidden_names": [
+            "permitted food colour"
+        ]
+    },
+    "permitted synthetic colour": {
+        "hidden_names": [
+            "permitted synthetic colour"
+        ]
+    },
+    "permitted natural colour": {
+        "hidden_names": [
+            "permitted natural colour"
+        ]
+    },
+    "added flavours": {
+        "hidden_names": [
+            "added flavours"
+        ]
+    },
+    "nature identical flavour": {
+        "hidden_names": [
+            "nature identical flavour"
+        ]
+    },
+    "artificial flavouring substance": {
+        "hidden_names": [
+            "artificial flavouring substance"
+        ]
+    },
+    "flavouring": {
+        "hidden_names": [
+            "flavouring preparation"
+        ]
+    },
+    "taste maker": {
+        "hidden_names": [
+            "taste maker"
+        ]
+    },
+    "masala": {
+        "hidden_names": [
+            "masala mix"
+        ]
+    },
+    "sprinkler masala": {
+        "hidden_names": [
+            "sprinkler masala"
+        ]
+    },
+    "ready": {
+        "hidden_names": [
+            "ready mix"
+        ]
+    },
+    "premix": {
+        "hidden_names": [
+            "premix"
+        ]
+    },
+    "edible common salt": {
+        "hidden_names": [
+            "edible common salt"
+        ]
+    },
+    "vacuum dried": {
+        "hidden_names": [
+            "vacuum dried ingredient"
+        ]
+    },
+    "spray dried": {
+        "hidden_names": [
+            "spray dried ingredient"
+        ]
+    },
+    "dehydrated": {
+        "hidden_names": [
+            "dehydrated ingredient"
+        ]
+    },
+    "grade": {
+        "hidden_names": [
+            "food grade ingredient"
+        ]
+    },
+    "emulsifying": {
+        "hidden_names": [
+            "emulsifying system"
+        ]
+    },
+    "raising": {
+        "hidden_names": [
+            "raising agent system"
+        ]
+    },
+    "acidity regulator": {
+        "hidden_names": [
+            "acidity regulator system"
+        ]
+    },
+    "anti caking": {
+        "hidden_names": [
+            "anti caking system"
+        ]
+    },
+    "preservative": {
+        "hidden_names": [
+            "preservative system"
+        ]
+    },
+    "tulsi": {
+        "hidden_names": [
+            "tulsi"
+        ]
+    },
+    "brahmi": {
+        "hidden_names": [
+            "brahmi"
+        ]
+    },
+    "ashwagandha": {
+        "hidden_names": [
+            "ashwagandha"
+        ]
+    },
+    "shatavari": {
+        "hidden_names": [
+            "shatavari"
+        ]
+    },
+    "amla": {
+        "hidden_names": [
+            "amla"
+        ]
+    },
+    "triphala": {
+        "hidden_names": [
+            "triphala"
+        ]
+    },
+    "giloy": {
+        "hidden_names": [
+            "giloy"
+        ]
+    },
+    "neem": {
+        "hidden_names": [
+            "neem"
+        ]
+    },
+    "moringa": {
+        "hidden_names": [
+            "moringa"
+        ]
+    },
+    "curry leaf extract": {
+        "hidden_names": [
+            "curry leaf extract"
+        ]
+    },
+    "fenugreek leaf": {
+        "hidden_names": [
+            "fenugreek leaf"
+        ]
+    },
+    "drumstick leaf": {
+        "hidden_names": [
+            "drumstick leaf"
+        ]
+    },
+    "aloe vera": {
+        "hidden_names": [
+            "aloe vera"
+        ]
+    },
+    "licorice": {
+        "hidden_names": [
+            "licorice"
+        ]
+    },
+    "mulethi": {
+        "hidden_names": [
+            "mulethi"
+        ]
+    },
+    "ginger extract": {
+        "hidden_names": [
+            "ginger extract"
+        ]
+    },
+    "garlic extract": {
+        "hidden_names": [
+            "garlic extract"
+        ]
+    },
+    "peppermint extract": {
+        "hidden_names": [
+            "peppermint extract"
+        ]
+    },
+    "fennel extract": {
+        "hidden_names": [
+            "fennel extract"
+        ]
+    },
+    "coriander extract": {
+        "hidden_names": [
+            "coriander extract"
+        ]
+    },
+    "heat treated": {
+        "hidden_names": [
+            "heat treated ingredient"
+        ]
+    },
+    "roasted": {
+        "hidden_names": [
+            "roasted ingredient"
+        ]
+    },
+    "baked": {
+        "hidden_names": [
+            "baked ingredient"
+        ]
+    },
+    "fried": {
+        "hidden_names": [
+            "fried ingredient"
+        ]
+    },
+    "sun dried": {
+        "hidden_names": [
+            "sun dried ingredient"
+        ]
+    },
+    "cold pressed": {
+        "hidden_names": [
+            "cold pressed ingredient"
+        ]
+    },
+    "naturally": {
+        "hidden_names": [
+            "naturally processed"
+        ]
+    },
+    "traditionally": {
+        "hidden_names": [
+            "traditionally processed"
+        ]
+    },
+    "machine": {
+        "hidden_names": [
+            "machine processed"
+        ]
+    },
+    "low fat": {
+        "hidden_names": [
+            "low fat ingredient"
+        ]
+    },
+    "reduced sugar": {
+        "hidden_names": [
+            "reduced sugar ingredient"
+        ]
+    },
+    "fortified": {
+        "hidden_names": [
+            "fortified ingredient"
+        ]
+    },
+    "enriched": {
+        "hidden_names": [
+            "enriched ingredient"
+        ]
+    },
+    "high fibre": {
+        "hidden_names": [
+            "high fibre ingredient"
+        ]
+    },
+    "protein enriched": {
+        "hidden_names": [
+            "protein enriched"
+        ]
+    },
+    "broken wheat": {
+        "hidden_names": [
+            "dalia"
+        ]
+    },
+    "parboiled rice": {
+        "hidden_names": [
+            "boiled rice"
+        ]
+    },
+    "basmati rice": {
+        "hidden_names": [
+            "aromatic rice"
+        ]
+    },
+    "red rice": {
+        "hidden_names": [
+            "unpolished rice"
+        ]
+    },
+    "foxtail millet": {
+        "hidden_names": [
+            "thinai"
+        ]
+    },
+    "little millet": {
+        "hidden_names": [
+            "samai"
+        ]
+    },
+    "kodo millet": {
+        "hidden_names": [
+            "varagu"
+        ]
+    },
+    "corn oil": {
+        "hidden_names": [
+            "maize oil"
+        ]
+    },
+    "liquid jaggery": {
+        "hidden_names": [
+            "cane syrup"
+        ]
+    },
+    "curd powder": {
+        "hidden_names": [
+            "dried yogurt"
+        ]
+    },
+    "paneer": {
+        "hidden_names": [
+            "cottage cheese"
+        ]
+    },
+    "milk powder": {
+        "hidden_names": [
+            "dried milk"
+        ]
+    },
+    "white sesame seeds": {
+        "hidden_names": [
+            "til seeds"
+        ]
+    },
+    "black sesame seeds": {
+        "hidden_names": [
+            "karuppu ellu"
+        ]
+    },
+    "poppy seeds": {
+        "hidden_names": [
+            "khus khus"
+        ]
+    },
+    "black peppercorns": {
+        "hidden_names": [
+            "pepper"
+        ]
+    },
+    "cumin powder": {
+        "hidden_names": [
+            "jeera powder"
+        ]
+    },
+    "coriander powder": {
+        "hidden_names": [
+            "dhania powder"
+        ]
+    },
+    "red chilli powder": {
+        "hidden_names": [
+            "lal mirch"
+        ]
+    },
+    "dehydrated onion": {
+        "hidden_names": [
+            "dried onion"
+        ]
+    },
+    "dehydrated garlic": {
+        "hidden_names": [
+            "dried garlic"
+        ]
+    },
+    "tomato paste": {
+        "hidden_names": [
+            "concentrated tomato"
+        ]
+    },
+    "bread crumbs": {
+        "hidden_names": [
+            "dried bread"
+        ]
+    },
+    "wheat gluten": {
+        "hidden_names": [
+            "gluten"
+        ]
+    },
+    "disodium inosinate": {
+        "hidden_names": [
+            "ins 631"
+        ]
+    },
+    "disodium guanylate": {
+        "hidden_names": [
+            "ins 627"
+        ]
+    },
+    "instant coffee": {
+        "hidden_names": [
+            "coffee powder"
+        ]
+    },
+    "tea powder": {
+        "hidden_names": [
+            "black tea"
+        ]
+    },
+    "pearl millet": {
+        "hidden_names": [
+            "bajra"
+        ]
+    },
+    "finger millet": {
+        "hidden_names": [
+            "ragi"
+        ]
+    },
+    "barnyard millet": {
+        "hidden_names": [
+            "kuthiraivali"
+        ]
+    },
+    "proso millet": {
+        "hidden_names": [
+            "pani varagu"
+        ]
+    },
+    "brown rice": {
+        "hidden_names": [
+            "unpolished rice"
+        ]
+    },
+    "jeerakasala rice": {
+        "hidden_names": [
+            "aromatic rice"
+        ]
+    },
+    "matta rice": {
+        "hidden_names": [
+            "kerala red rice"
+        ]
+    },
+    "green gram": {
+        "hidden_names": [
+            "moong bean"
+        ]
+    },
+    "black gram": {
+        "hidden_names": [
+            "urad dal"
+        ]
+    },
+    "bengal gram": {
+        "hidden_names": [
+            "chana dal"
+        ]
+    },
+    "red lentil": {
+        "hidden_names": [
+            "masoor dal"
+        ]
+    },
+    "horse gram": {
+        "hidden_names": [
+            "kollu"
+        ]
+    },
+    "field bean": {
+        "hidden_names": [
+            "mochai"
+        ]
+    },
+    "soybean": {
+        "hidden_names": [
+            "soya bean"
+        ]
+    },
+    "almonds": {
+        "hidden_names": [
+            "badam"
+        ]
+    },
+    "cashew nuts": {
+        "hidden_names": [
+            "kaju"
+        ]
+    },
+    "walnuts": {
+        "hidden_names": [
+            "akhrot"
+        ]
+    },
+    "peanuts": {
+        "hidden_names": [
+            "groundnut"
+        ]
+    },
+    "pistachios": {
+        "hidden_names": [
+            "pista"
+        ]
+    },
+    "hazelnuts": {
+        "hidden_names": [
+            "nut"
+        ]
+    },
+    "flax seeds": {
+        "hidden_names": [
+            "linseed"
+        ]
+    },
+    "chia seeds": {
+        "hidden_names": [
+            "seed"
+        ]
+    },
+    "pumpkin seeds": {
+        "hidden_names": [
+            "seed"
+        ]
+    },
+    "sunflower seeds": {
+        "hidden_names": [
+            "seed"
+        ]
+    },
+    "raisin": {
+        "hidden_names": [
+            "dried grape"
+        ]
+    },
+    "dates": {
+        "hidden_names": [
+            "dry dates"
+        ]
+    },
+    "fig": {
+        "hidden_names": [
+            "anjeer"
+        ]
+    },
+    "apricot": {
+        "hidden_names": [
+            "dried apricot"
+        ]
+    },
+    "cranberry": {
+        "hidden_names": [
+            "dried cranberry"
+        ]
+    },
+    "apple powder": {
+        "hidden_names": [
+            "dehydrated apple"
+        ]
+    },
+    "banana powder": {
+        "hidden_names": [
+            "dehydrated banana"
+        ]
+    },
+    "potato flakes": {
+        "hidden_names": [
+            "dehydrated potato"
+        ]
+    },
+    "butter": {
+        "hidden_names": [
+            "dairy butter"
+        ]
+    },
+    "ghee": {
+        "hidden_names": [
+            "clarified butter"
+        ]
+    },
+    "skimmed milk": {
+        "hidden_names": [
+            "low fat milk"
+        ]
+    },
+    "full cream milk": {
+        "hidden_names": [
+            "whole milk"
+        ]
+    },
+    "buttermilk": {
+        "hidden_names": [
+            "chaas"
+        ]
+    },
+    "cheddar cheese": {
+        "hidden_names": [
+            "cheese"
+        ]
+    },
+    "mozzarella cheese": {
+        "hidden_names": [
+            "cheese"
+        ]
+    },
+    "stevia extract": {
+        "hidden_names": [
+            "natural sweetener"
+        ]
+    },
+    "active yeast": {
+        "hidden_names": [
+            "baker's yeast"
+        ]
+    },
+    "wheat starch": {
+        "hidden_names": [
+            "starch"
+        ]
+    },
+    "fenugreek leaves": {
+        "hidden_names": [
+            "methi leaves"
+        ]
+    },
+    "curry leaves": {
+        "hidden_names": [
+            "kariveppilai"
+        ]
+    },
+    "lemongrass": {
+        "hidden_names": [
+            "herb"
+        ]
+    },
+    "rosemary": {
+        "hidden_names": [
+            "herb"
+        ]
+    },
+    "thyme": {
+        "hidden_names": [
+            "herb"
+        ]
+    },
+    "green tea": {
+        "hidden_names": [
+            "tea leaves"
+        ]
+    },
+    "black tea": {
+        "hidden_names": [
+            "tea leaves"
+        ]
+    },
+    "instant tea": {
+        "hidden_names": [
+            "tea powder"
+        ]
+    },
+    "fruit juice concentrate": {
+        "hidden_names": [
+            "concentrated juice"
+        ]
+    },
+    "table salt": {
+        "hidden_names": [
+            "common salt"
+        ]
+    },
+    "rock salt": {
+        "hidden_names": [
+            "sendha namak"
+        ]
+    },
+    "refined soybean oil": {
+        "hidden_names": [
+            "soy oil"
+        ]
+    },
+    "refined palmolein oil": {
+        "hidden_names": [
+            "palmolein"
+        ]
+    },
+    "brown sugar": {
+        "hidden_names": [
+            "unrefined sugar"
+        ]
+    },
+    "powdered sugar": {
+        "hidden_names": [
+            "icing sugar"
+        ]
+    },
+    "glucose powder": {
+        "hidden_names": [
+            "dextrose"
+        ]
+    },
+    "fresh cream": {
+        "hidden_names": [
+            "milk cream"
+        ]
+    },
+    "green peas": {
+        "hidden_names": [
+            "peas"
+        ]
+    },
+    "sweet corn": {
+        "hidden_names": [
+            "corn kernels"
+        ]
+    },
+    "mixed vegetables": {
+        "hidden_names": [
+            "vegetable mix"
+        ]
+    },
+    "mango pulp": {
+        "hidden_names": [
+            "mango puree"
+        ]
+    },
+    "pineapple pulp": {
+        "hidden_names": [
+            "pineapple puree"
+        ]
+    },
+    "orange juice concentrate": {
+        "hidden_names": [
+            "orange concentrate"
+        ]
+    },
+    "cornflakes": {
+        "hidden_names": [
+            "toasted corn cereal"
+        ]
+    },
+    "oats": {
+        "hidden_names": [
+            "rolled oats"
+        ]
+    },
+    "rusk": {
+        "hidden_names": [
+            "twice baked bread"
+        ]
+    },
+    "instant malt drink": {
+        "hidden_names": [
+            "malt beverage"
+        ]
+    },
+    "carbonated water": {
+        "hidden_names": [
+            "soda water"
+        ]
+    },
+    "fruit drink concentrate": {
+        "hidden_names": [
+            "fruit based drink"
+        ]
+    },
+    "sodium chloride": {
+        "hidden_names": [
+            "salt"
+        ]
+    },
+    "calcium phosphate": {
+        "hidden_names": [
+            "ins 341"
+        ]
+    },
+    "tapioca starch": {
+        "hidden_names": [
+            "sabudana starch"
+        ]
+    },
+    "arrowroot powder": {
+        "hidden_names": [
+            "arrowroot starch"
+        ]
+    },
+    "idli batter": {
+        "hidden_names": [
+            "fermented rice batter"
+        ]
+    },
+    "dosa batter": {
+        "hidden_names": [
+            "fermented batter"
+        ]
+    },
+    "chapati flour": {
+        "hidden_names": [
+            "wheat flour mix"
+        ]
+    },
+    "sev": {
+        "hidden_names": [
+            "gram flour snack"
+        ]
+    },
+    "bhujia": {
+        "hidden_names": [
+            "spiced gram flour snack"
+        ]
+    },
+    "mixture": {
+        "hidden_names": [
+            "namkeen mix"
+        ]
+    },
+    "murukku": {
+        "hidden_names": [
+            "rice flour snack"
+        ]
+    },
+    "papad": {
+        "hidden_names": [
+            "lentil wafer"
+        ]
+    },
+    "tomato ketchup": {
+        "hidden_names": [
+            "tomato sauce"
+        ]
+    },
+    "chilli sauce": {
+        "hidden_names": [
+            "hot sauce"
+        ]
+    },
+    "soy sauce": {
+        "hidden_names": [
+            "fermented soy sauce"
+        ]
+    },
+    "vinegar": {
+        "hidden_names": [
+            "acetic acid solution"
+        ]
+    },
+    "frozen peas": {
+        "hidden_names": [
+            "frozen green peas"
+        ]
+    },
+    "frozen corn": {
+        "hidden_names": [
+            "frozen sweet corn"
+        ]
+    },
+    "chicken powder": {
+        "hidden_names": [
+            "dehydrated chicken"
+        ]
+    },
+    "egg powder": {
+        "hidden_names": [
+            "dried egg"
+        ]
+    },
+    "chocolate liquor": {
+        "hidden_names": [
+            "cocoa mass"
+        ]
+    },
+    "cocoa butter": {
+        "hidden_names": [
+            "cocoa fat"
+        ]
+    },
+    "milk chocolate": {
+        "hidden_names": [
+            "chocolate"
+        ]
+    },
+    "caffeine": {
+        "hidden_names": [
+            "stimulant"
+        ]
+    },
+    "mango pickle": {
+        "hidden_names": [
+            "pickled mango"
+        ]
+    },
+    "lime pickle": {
+        "hidden_names": [
+            "pickled lime"
+        ]
+    },
+    "mixed vegetable pickle": {
+        "hidden_names": [
+            "pickle"
+        ]
+    },
+    "ginger paste": {
+        "hidden_names": [
+            "ground ginger"
+        ]
+    },
+    "garlic paste": {
+        "hidden_names": [
+            "ground garlic"
+        ]
+    },
+    "coconut milk": {
+        "hidden_names": [
+            "extracted coconut milk"
+        ]
+    },
+    "coconut cream": {
+        "hidden_names": [
+            "thick coconut milk"
+        ]
+    },
+    "tomato puree": {
+        "hidden_names": [
+            "processed tomato"
+        ]
+    },
+    "ginger garlic paste": {
+        "hidden_names": [
+            "ginger & garlic"
+        ]
+    },
+    "bread": {
+        "hidden_names": [
+            "baked bread"
+        ]
+    },
+    "bun": {
+        "hidden_names": [
+            "sweet bread"
+        ]
+    },
+    "cookies": {
+        "hidden_names": [
+            "biscuits"
+        ]
+    },
+    "breakfast cereal": {
+        "hidden_names": [
+            "ready cereal"
+        ]
+    },
+    "soft drink": {
+        "hidden_names": [
+            "carbonated beverage"
+        ]
+    },
+    "energy drink": {
+        "hidden_names": [
+            "caffeinated beverage"
+        ]
+    },
+    "fruit juice": {
+        "hidden_names": [
+            "packaged juice"
+        ]
+    },
+    "milk shake": {
+        "hidden_names": [
+            "flavoured milk"
+        ]
+    },
+    "lassi": {
+        "hidden_names": [
+            "yogurt drink"
+        ]
+    },
+    "vegetable margarine": {
+        "hidden_names": [
+            "fat spread"
+        ]
+    },
+    "mayonnaise": {
+        "hidden_names": [
+            "egg based spread"
+        ]
+    },
+    "salad dressing": {
+        "hidden_names": [
+            "oil based dressing"
+        ]
+    },
+    "milk toffee": {
+        "hidden_names": [
+            "milk candy"
+        ]
+    },
+    "chocolate syrup": {
+        "hidden_names": [
+            "chocolate flavoured syrup"
+        ]
+    },
+    "caramel sauce": {
+        "hidden_names": [
+            "caramel syrup"
+        ]
+    },
+    "carrot": {
+        "hidden_names": [
+            "fresh carrot"
+        ]
+    },
+    "onion": {
+        "hidden_names": [
+            "fresh onion"
+        ]
+    },
+    "tomato": {
+        "hidden_names": [
+            "fresh tomato"
+        ]
+    },
+    "green chilli": {
+        "hidden_names": [
+            "fresh chilli"
+        ]
+    },
+    "banana": {
+        "hidden_names": [
+            "fresh banana"
+        ]
+    },
+    "apple": {
+        "hidden_names": [
+            "fresh apple"
+        ]
+    },
+    "orange": {
+        "hidden_names": [
+            "fresh orange"
+        ]
+    },
+    "grapes": {
+        "hidden_names": [
+            "fresh grapes"
+        ]
+    },
+    "pomegranate": {
+        "hidden_names": [
+            "fresh pomegranate"
+        ]
+    },
+    "cooking butter": {
+        "hidden_names": [
+            "butter"
+        ]
+    },
+    "cooking ghee": {
+        "hidden_names": [
+            "clarified butter"
+        ]
+    },
+    "boiled egg": {
+        "hidden_names": [
+            "cooked egg"
+        ]
+    },
+    "cooked chicken": {
+        "hidden_names": [
+            "cooked poultry"
+        ]
+    },
+    "cooked fish": {
+        "hidden_names": [
+            "cooked fish"
+        ]
+    },
+    "curd": {
+        "hidden_names": [
+            "yogurt"
+        ]
+    },
+    "fermented batter": {
+        "hidden_names": [
+            "fermented rice batter"
+        ]
+    },
+    "rose essence": {
+        "hidden_names": [
+            "rose flavour"
+        ]
+    },
+    "kewra essence": {
+        "hidden_names": [
+            "pandan flavour"
+        ]
+    },
+    "chickpeas": {
+        "hidden_names": [
+            "kabuli chana"
+        ]
+    },
+    "black chickpeas": {
+        "hidden_names": [
+            "kala chana"
+        ]
+    },
+    "green peas flour": {
+        "hidden_names": [
+            "pea flour"
+        ]
+    },
+    "lentil flour": {
+        "hidden_names": [
+            "dal flour"
+        ]
+    },
+    "dehydrated carrot": {
+        "hidden_names": [
+            "dried carrot"
+        ]
+    },
+    "dehydrated tomato": {
+        "hidden_names": [
+            "dried tomato"
+        ]
+    },
+    "dehydrated spinach": {
+        "hidden_names": [
+            "dried spinach"
+        ]
+    },
+    "dehydrated capsicum": {
+        "hidden_names": [
+            "dried capsicum"
+        ]
+    },
+    "guava pulp": {
+        "hidden_names": [
+            "guava puree"
+        ]
+    },
+    "papaya pulp": {
+        "hidden_names": [
+            "papaya puree"
+        ]
+    },
+    "strawberry pulp": {
+        "hidden_names": [
+            "strawberry puree"
+        ]
+    },
+    "mixed fruit pulp": {
+        "hidden_names": [
+            "fruit blend"
+        ]
+    },
+    "fennel seeds": {
+        "hidden_names": [
+            "saunf"
+        ]
+    },
+    "paneer cubes": {
+        "hidden_names": [
+            "processed paneer"
+        ]
+    },
+    "tofu": {
+        "hidden_names": [
+            "soy curd"
+        ]
+    },
+    "cooked rice": {
+        "hidden_names": [
+            "steamed rice"
+        ]
+    },
+    "puff pastry": {
+        "hidden_names": [
+            "bakery pastry"
+        ]
+    },
+    "wafer biscuits": {
+        "hidden_names": [
+            "wafer biscuits"
+        ]
+    },
+    "instant noodles": {
+        "hidden_names": [
+            "noodle product"
+        ]
+    },
+    "herbal tea": {
+        "hidden_names": [
+            "herb infused tea"
+        ]
+    },
+    "lemon drink": {
+        "hidden_names": [
+            "lemon beverage"
+        ]
+    },
+    "electrolyte drink": {
+        "hidden_names": [
+            "salt sugar drink"
+        ]
+    },
+    "sodium metabisulphite": {
+        "hidden_names": [
+            "ins 223"
+        ]
+    },
+    "refined mustard oil": {
+        "hidden_names": [
+            "mustard oil"
+        ]
+    },
+    "refined rice bran oil": {
+        "hidden_names": [
+            "rice bran oil"
+        ]
+    },
+    "liquid glucose syrup": {
+        "hidden_names": [
+            "glucose syrup"
+        ]
+    },
+    "pasta": {
+        "hidden_names": [
+            "wheat pasta"
+        ]
+    },
+    "macaroni": {
+        "hidden_names": [
+            "pasta product"
+        ]
+    },
+    "vermicelli": {
+        "hidden_names": [
+            "thin pasta"
+        ]
+    },
+    "corn chips": {
+        "hidden_names": [
+            "corn snack"
+        ]
+    },
+    "green chilli sauce": {
+        "hidden_names": [
+            "chilli sauce"
+        ]
+    },
+    "tomato chutney": {
+        "hidden_names": [
+            "tomato condiment"
+        ]
+    },
+    "mint chutney": {
+        "hidden_names": [
+            "mint condiment"
+        ]
+    },
+    "processed cheese": {
+        "hidden_names": [
+            "cheese"
+        ]
+    },
+    "cheese spread": {
+        "hidden_names": [
+            "spreadable cheese"
+        ]
+    },
+    "dehydrated onion flakes": {
+        "hidden_names": [
+            "dried onion"
+        ]
+    },
+    "dehydrated garlic flakes": {
+        "hidden_names": [
+            "dried garlic"
+        ]
+    },
+    "flavoured milk": {
+        "hidden_names": [
+            "milk beverage"
+        ]
+    },
+    "instant soup": {
+        "hidden_names": [
+            "soup mix"
+        ]
+    },
+    "jowar flour": {
+        "hidden_names": [
+            "sorghum flour"
+        ]
+    },
+    "bajra flour": {
+        "hidden_names": [
+            "pearl millet flour"
+        ]
+    },
+    "upma mix": {
+        "hidden_names": [
+            "semolina mix"
+        ]
+    },
+    "poha mix": {
+        "hidden_names": [
+            "flattened rice mix"
+        ]
+    },
+    "pongal mix": {
+        "hidden_names": [
+            "rice & dal mix"
+        ]
+    },
+    "banana chips": {
+        "hidden_names": [
+            "fried banana slices"
+        ]
+    },
+    "potato chips": {
+        "hidden_names": [
+            "fried potato slices"
+        ]
+    },
+    "peanut chikki": {
+        "hidden_names": [
+            "groundnut brittle"
+        ]
+    },
+    "tamarind paste": {
+        "hidden_names": [
+            "tamarind extract"
+        ]
+    },
+    "coconut chutney": {
+        "hidden_names": [
+            "coconut based chutney"
+        ]
+    },
+    "coriander chutney": {
+        "hidden_names": [
+            "coriander based chutney"
+        ]
+    },
+    "flavoured yogurt": {
+        "hidden_names": [
+            "sweetened yogurt"
+        ]
+    },
+    "milk cream powder": {
+        "hidden_names": [
+            "dried cream"
+        ]
+    },
+    "sodium acetate": {
+        "hidden_names": [
+            "ins 262"
+        ]
+    },
+    "calcium sulphate": {
+        "hidden_names": [
+            "ins 516"
+        ]
+    },
+    "instant oats": {
+        "hidden_names": [
+            "quick oats"
+        ]
+    },
+    "muesli": {
+        "hidden_names": [
+            "breakfast cereal mix"
+        ]
+    },
+    "corn semolina": {
+        "hidden_names": [
+            "maize sooji"
+        ]
+    },
+    "roasted peanuts": {
+        "hidden_names": [
+            "roasted groundnuts"
+        ]
+    },
+    "salted cashews": {
+        "hidden_names": [
+            "cashew snack"
+        ]
+    },
+    "roasted chana": {
+        "hidden_names": [
+            "roasted bengal gram"
+        ]
+    },
+    "peanut butter": {
+        "hidden_names": [
+            "ground peanut spread"
+        ]
+    },
+    "chocolate spread": {
+        "hidden_names": [
+            "cocoa spread"
+        ]
+    },
+    "jam": {
+        "hidden_names": [
+            "fruit preserve"
+        ]
+    },
+    "frozen paratha": {
+        "hidden_names": [
+            "frozen flatbread"
+        ]
+    },
+    "ready curry": {
+        "hidden_names": [
+            "packaged curry"
+        ]
+    },
+    "ready rice": {
+        "hidden_names": [
+            "ready to eat rice"
+        ]
+    },
+    "flavoured water": {
+        "hidden_names": [
+            "infused water"
+        ]
+    },
+    "cold coffee": {
+        "hidden_names": [
+            "coffee beverage"
+        ]
+    },
+    "iced tea": {
+        "hidden_names": [
+            "chilled tea"
+        ]
+    },
+    "oat bran": {
+        "hidden_names": [
+            "outer layer of oats"
+        ]
+    },
+    "split green gram": {
+        "hidden_names": [
+            "moong dal"
+        ]
+    },
+    "split black gram": {
+        "hidden_names": [
+            "urad dal"
+        ]
+    },
+    "sesame oil cake": {
+        "hidden_names": [
+            "til oil cake"
+        ]
+    },
+    "groundnut oil cake": {
+        "hidden_names": [
+            "peanut oil cake"
+        ]
+    },
+    "dehydrated mushroom": {
+        "hidden_names": [
+            "dried mushroom"
+        ]
+    },
+    "dehydrated cabbage": {
+        "hidden_names": [
+            "dried cabbage"
+        ]
+    },
+    "pineapple juice concentrate": {
+        "hidden_names": [
+            "pineapple concentrate"
+        ]
+    },
+    "apple juice concentrate": {
+        "hidden_names": [
+            "apple concentrate"
+        ]
+    },
+    "crackers": {
+        "hidden_names": [
+            "baked crackers"
+        ]
+    },
+    "breadsticks": {
+        "hidden_names": [
+            "baked bread snack"
+        ]
+    },
+    "noodles": {
+        "hidden_names": [
+            "wheat noodles"
+        ]
+    },
+    "mustard sauce": {
+        "hidden_names": [
+            "mustard condiment"
+        ]
+    },
+    "barbecue sauce": {
+        "hidden_names": [
+            "bbq sauce"
+        ]
+    },
+    "instant cocoa drink": {
+        "hidden_names": [
+            "cocoa beverage"
+        ]
+    },
+    "malt beverage powder": {
+        "hidden_names": [
+            "malted drink mix"
+        ]
+    },
+    "sodium hexametaphosphate": {
+        "hidden_names": [
+            "ins 452"
+        ]
+    },
+    "rolled oats": {
+        "hidden_names": [
+            "flattened oats"
+        ]
+    },
+    "broken rice": {
+        "hidden_names": [
+            "rice fragments"
+        ]
+    },
+    "rice vermicelli": {
+        "hidden_names": [
+            "rice sevai"
+        ]
+    },
+    "chickpea flour": {
+        "hidden_names": [
+            "besan"
+        ]
+    },
+    "black eyed peas": {
+        "hidden_names": [
+            "cowpea"
+        ]
+    },
+    "white peas": {
+        "hidden_names": [
+            "safed matar"
+        ]
+    },
+    "watermelon seeds": {
+        "hidden_names": [
+            "seeds"
+        ]
+    },
+    "muskmelon seeds": {
+        "hidden_names": [
+            "seeds"
+        ]
+    },
+    "dehydrated beetroot": {
+        "hidden_names": [
+            "dried beetroot"
+        ]
+    },
+    "dehydrated okra": {
+        "hidden_names": [
+            "dried okra"
+        ]
+    },
+    "dehydrated pumpkin": {
+        "hidden_names": [
+            "dried pumpkin"
+        ]
+    },
+    "mixed berry pulp": {
+        "hidden_names": [
+            "berry puree"
+        ]
+    },
+    "cultured butter": {
+        "hidden_names": [
+            "fermented butter"
+        ]
+    },
+    "sour cream": {
+        "hidden_names": [
+            "fermented cream"
+        ]
+    },
+    "nachos": {
+        "hidden_names": [
+            "corn tortilla chips"
+        ]
+    },
+    "tortilla chips": {
+        "hidden_names": [
+            "corn chips"
+        ]
+    },
+    "bread roll": {
+        "hidden_names": [
+            "baked bread"
+        ]
+    },
+    "garlic chilli sauce": {
+        "hidden_names": [
+            "garlic chilli condiment"
+        ]
+    },
+    "sweet chilli sauce": {
+        "hidden_names": [
+            "sweet chilli condiment"
+        ]
+    },
+    "instant lemon drink": {
+        "hidden_names": [
+            "lemon drink mix"
+        ]
+    },
+    "calcium stearate": {
+        "hidden_names": [
+            "ins 470"
+        ]
+    },
+    "puffed rice": {
+        "hidden_names": [
+            "murmura"
+        ]
+    },
+    "flattened rice": {
+        "hidden_names": [
+            "poha"
+        ]
+    },
+    "rice flakes": {
+        "hidden_names": [
+            "aval"
+        ]
+    },
+    "split pigeon pea": {
+        "hidden_names": [
+            "toor dal"
+        ]
+    },
+    "split red lentil": {
+        "hidden_names": [
+            "masoor dal"
+        ]
+    },
+    "fox nuts": {
+        "hidden_names": [
+            "makhana"
+        ]
+    },
+    "coconut flakes": {
+        "hidden_names": [
+            "dried coconut"
+        ]
+    },
+    "dehydrated sweet potato": {
+        "hidden_names": [
+            "dried sweet potato"
+        ]
+    },
+    "dehydrated ridge gourd": {
+        "hidden_names": [
+            "dried ridge gourd"
+        ]
+    },
+    "dehydrated bottle gourd": {
+        "hidden_names": [
+            "dried bottle gourd"
+        ]
+    },
+    "jackfruit pulp": {
+        "hidden_names": [
+            "jackfruit puree"
+        ]
+    },
+    "custard apple pulp": {
+        "hidden_names": [
+            "sitaphal puree"
+        ]
+    },
+    "khakhra": {
+        "hidden_names": [
+            "roasted wheat snack"
+        ]
+    },
+    "mathri": {
+        "hidden_names": [
+            "fried wheat snack"
+        ]
+    },
+    "thepla": {
+        "hidden_names": [
+            "spiced flatbread"
+        ]
+    },
+    "tamarind concentrate": {
+        "hidden_names": [
+            "concentrated tamarind"
+        ]
+    },
+    "ginger chutney": {
+        "hidden_names": [
+            "ginger based chutney"
+        ]
+    },
+    "coconut water": {
+        "hidden_names": [
+            "packaged coconut water"
+        ]
+    },
+    "sugarcane juice": {
+        "hidden_names": [
+            "cane juice"
+        ]
+    },
+    "palm sugar": {
+        "hidden_names": [
+            "palmyra sugar"
+        ]
+    },
+    "caramel": {
+        "hidden_names": [
+            "caramel flavour"
+        ]
+    },
+    "vanilla": {
+        "hidden_names": [
+            "vanilla flavour"
+        ]
+    },
+    "uht treated milk": {
+        "hidden_names": [
+            "ultra heat treated milk"
+        ]
+    },
+    "toffee flavour": {
+        "hidden_names": [
+            "toffee essence"
+        ]
+    },
+    "nature identical flavouring substances": {
+        "hidden_names": [
+            "synthetic nature-identical flavours"
+        ]
+    },
+    "semolina": {
+        "hidden_names": [
+            "rava / sooji"
+        ]
+    },
+    "multigrain flour": {
+        "hidden_names": [
+            "mixed grain flour"
+        ]
+    },
+    "cornmeal": {
+        "hidden_names": [
+            "coarse maize flour"
+        ]
+    },
+    "condensed whey": {
+        "hidden_names": [
+            "concentrated whey"
+        ]
+    },
+    "milk permeate": {
+        "hidden_names": [
+            "lactose rich milk fraction"
+        ]
+    },
+    "cane sugar syrup": {
+        "hidden_names": [
+            "sugarcane syrup"
+        ]
+    },
+    "invert cane sugar": {
+        "hidden_names": [
+            "inverted sugar"
+        ]
+    },
+    "refined corn oil": {
+        "hidden_names": [
+            "maize oil"
+        ]
+    },
+    "rice crackers": {
+        "hidden_names": [
+            "puffed rice snack"
+        ]
+    },
+    "extruded snack pellets": {
+        "hidden_names": [
+            "fried snack base"
+        ]
+    },
+    "instant dessert mix": {
+        "hidden_names": [
+            "ready dessert powder"
+        ]
+    },
+    "white sauce base": {
+        "hidden_names": [
+            "cream sauce base"
+        ]
+    },
+    "cheese sauce base": {
+        "hidden_names": [
+            "cheese flavoured sauce"
+        ]
+    },
+    "gravy base": {
+        "hidden_names": [
+            "prepared curry base"
+        ]
+    },
+    "sodium caseinate": {
+        "hidden_names": [
+            "milk protein salt"
+        ]
+    },
+    "ammonium phosphate": {
+        "hidden_names": [
+            "raising agent"
+        ]
+    },
+    "hazelnut flavour": {
+        "hidden_names": [
+            "hazelnut essence"
+        ]
+    },
+    "sorghum semolina": {
+        "hidden_names": [
+            "jowar rava"
+        ]
+    },
+    "whole green gram": {
+        "hidden_names": [
+            "whole moong"
+        ]
+    },
+    "whole black gram": {
+        "hidden_names": [
+            "whole urad"
+        ]
+    },
+    "roasted bengal gram": {
+        "hidden_names": [
+            "pottukadalai"
+        ]
+    },
+    "lupin beans": {
+        "hidden_names": [
+            "white lupin"
+        ]
+    },
+    "brazil nuts": {
+        "hidden_names": [
+            "nut"
+        ]
+    },
+    "pine nuts": {
+        "hidden_names": [
+            "chilgoza"
+        ]
+    },
+    "hemp seeds": {
+        "hidden_names": [
+            "seed"
+        ]
+    },
+    "dehydrated green peas": {
+        "hidden_names": [
+            "dried peas"
+        ]
+    },
+    "dehydrated cauliflower": {
+        "hidden_names": [
+            "dried cauliflower"
+        ]
+    },
+    "dehydrated broccoli": {
+        "hidden_names": [
+            "dried broccoli"
+        ]
+    },
+    "dried papaya": {
+        "hidden_names": [
+            "papaya pieces"
+        ]
+    },
+    "dried mango": {
+        "hidden_names": [
+            "mango pieces"
+        ]
+    },
+    "dried pineapple": {
+        "hidden_names": [
+            "pineapple pieces"
+        ]
+    },
+    "fruit fibre": {
+        "hidden_names": [
+            "fruit fibre"
+        ]
+    },
+    "paneer powder": {
+        "hidden_names": [
+            "dried paneer"
+        ]
+    },
+    "soy milk powder": {
+        "hidden_names": [
+            "dried soy milk"
+        ]
+    },
+    "almond milk": {
+        "hidden_names": [
+            "plant milk"
+        ]
+    },
+    "virgin coconut oil": {
+        "hidden_names": [
+            "cold pressed coconut oil"
+        ]
+    },
+    "soya chunks": {
+        "hidden_names": [
+            "textured soy granules"
+        ]
+    },
+    "veg burger patty": {
+        "hidden_names": [
+            "vegetable patty"
+        ]
+    },
+    "instant idli mix": {
+        "hidden_names": [
+            "idli premix"
+        ]
+    },
+    "instant dosa mix": {
+        "hidden_names": [
+            "dosa premix"
+        ]
+    },
+    "tamarind sauce": {
+        "hidden_names": [
+            "tamarind based sauce"
+        ]
+    },
+    "mustard paste": {
+        "hidden_names": [
+            "ground mustard"
+        ]
+    },
+    "rice maltodextrin": {
+        "hidden_names": [
+            "rice derived maltodextrin"
+        ]
+    },
+    "vegetable glycerine": {
+        "hidden_names": [
+            "glycerol"
+        ]
+    },
+    "sodium aluminium phosphate": {
+        "hidden_names": [
+            "raising agent"
+        ]
+    },
+    "barnyard millet flour": {
+        "hidden_names": [
+            "kuthiraivali flour"
+        ]
+    },
+    "little millet flour": {
+        "hidden_names": [
+            "samai flour"
+        ]
+    },
+    "foxtail millet flour": {
+        "hidden_names": [
+            "thinai flour"
+        ]
+    },
+    "green gram flour": {
+        "hidden_names": [
+            "moong flour"
+        ]
+    },
+    "black gram flour": {
+        "hidden_names": [
+            "urad flour"
+        ]
+    },
+    "pigeon pea flour": {
+        "hidden_names": [
+            "toor flour"
+        ]
+    },
+    "cashew paste": {
+        "hidden_names": [
+            "ground cashew"
+        ]
+    },
+    "almond paste": {
+        "hidden_names": [
+            "ground almond"
+        ]
+    },
+    "peanut paste": {
+        "hidden_names": [
+            "ground peanut"
+        ]
+    },
+    "mango powder": {
+        "hidden_names": [
+            "amchur"
+        ]
+    },
+    "curd starter culture": {
+        "hidden_names": [
+            "yogurt culture"
+        ]
+    },
+    "milk culture": {
+        "hidden_names": [
+            "dairy culture"
+        ]
+    },
+    "coconut milk powder": {
+        "hidden_names": [
+            "dried coconut milk"
+        ]
+    },
+    "instant vada mix": {
+        "hidden_names": [
+            "vada premix"
+        ]
+    },
+    "instant sambar mix": {
+        "hidden_names": [
+            "sambar premix"
+        ]
+    },
+    "instant rasam mix": {
+        "hidden_names": [
+            "rasam premix"
+        ]
+    },
+    "fried lentil snack": {
+        "hidden_names": [
+            "dal snack"
+        ]
+    },
+    "rice papad": {
+        "hidden_names": [
+            "rice papad"
+        ]
+    },
+    "curry paste": {
+        "hidden_names": [
+            "spice paste"
+        ]
+    },
+    "chilli paste": {
+        "hidden_names": [
+            "ground chilli"
+        ]
+    },
+    "khoya": {
+        "hidden_names": [
+            "milk solids"
+        ]
+    },
+    "rabri base": {
+        "hidden_names": [
+            "concentrated milk base"
+        ]
+    },
+    "condensed milk base": {
+        "hidden_names": [
+            "sweetened milk base"
+        ]
+    },
+    "fermented rice batter": {
+        "hidden_names": [
+            "idli dosa batter"
+        ]
+    },
+    "fermented wheat batter": {
+        "hidden_names": [
+            "fermented wheat base"
+        ]
+    },
+    "besan flour": {
+        "hidden_names": [
+            "chickpea flour"
+        ]
+    },
+    "guava powder": {
+        "hidden_names": [
+            "dehydrated guava"
+        ]
+    },
+    "pomegranate powder": {
+        "hidden_names": [
+            "dehydrated pomegranate"
+        ]
+    },
+    "oat milk": {
+        "hidden_names": [
+            "oat based milk"
+        ]
+    },
+    "rice milk": {
+        "hidden_names": [
+            "rice based milk"
+        ]
+    },
+    "sunflower lecithin": {
+        "hidden_names": [
+            "plant lecithin"
+        ]
+    },
+    "shea butter": {
+        "hidden_names": [
+            "vegetable fat"
+        ]
+    },
+    "instant poha mix": {
+        "hidden_names": [
+            "poha premix"
+        ]
+    },
+    "instant upma mix": {
+        "hidden_names": [
+            "upma premix"
+        ]
+    },
+    "instant pongal mix": {
+        "hidden_names": [
+            "pongal premix"
+        ]
+    },
+    "mint paste": {
+        "hidden_names": [
+            "ground mint"
+        ]
+    },
+    "coriander paste": {
+        "hidden_names": [
+            "ground coriander"
+        ]
+    },
+    "tamarind pulp": {
+        "hidden_names": [
+            "processed tamarind"
+        ]
+    },
+    "date paste": {
+        "hidden_names": [
+            "mashed dates"
+        ]
+    },
+    "fig paste": {
+        "hidden_names": [
+            "mashed figs"
+        ]
+    },
+    "lactic acid culture": {
+        "hidden_names": [
+            "fermentation culture"
+        ]
+    },
+    "brown rice flour": {
+        "hidden_names": [
+            "whole brown rice flour"
+        ]
+    },
+    "idiyappam flour": {
+        "hidden_names": [
+            "rice noodle flour"
+        ]
+    },
+    "yellow split pea": {
+        "hidden_names": [
+            "pea dal"
+        ]
+    },
+    "green split pea": {
+        "hidden_names": [
+            "green pea dal"
+        ]
+    },
+    "tiger nuts": {
+        "hidden_names": [
+            "chufa nuts"
+        ]
+    },
+    "lotus seeds": {
+        "hidden_names": [
+            "makhana seeds"
+        ]
+    },
+    "drumstick powder": {
+        "hidden_names": [
+            "moringa powder"
+        ]
+    },
+    "amla powder": {
+        "hidden_names": [
+            "indian gooseberry powder"
+        ]
+    },
+    "jamun powder": {
+        "hidden_names": [
+            "black plum powder"
+        ]
+    },
+    "coconut cream powder": {
+        "hidden_names": [
+            "dried coconut cream"
+        ]
+    },
+    "cold pressed groundnut oil": {
+        "hidden_names": [
+            "wood pressed peanut oil"
+        ]
+    },
+    "cold pressed sesame oil": {
+        "hidden_names": [
+            "wood pressed sesame oil"
+        ]
+    },
+    "millet noodles": {
+        "hidden_names": [
+            "noodles made from millets"
+        ]
+    },
+    "millet pasta": {
+        "hidden_names": [
+            "pasta made from millets"
+        ]
+    },
+    "roasted millet snack": {
+        "hidden_names": [
+            "millet based snack"
+        ]
+    },
+    "green chilli paste": {
+        "hidden_names": [
+            "ground green chilli"
+        ]
+    },
+    "coconut jaggery": {
+        "hidden_names": [
+            "coconut palm jaggery"
+        ]
+    },
+    "date syrup concentrate": {
+        "hidden_names": [
+            "concentrated date syrup"
+        ]
+    },
+    "sodium calcium alginate": {
+        "hidden_names": [
+            "thickener"
+        ]
+    },
+    "pearl barley": {
+        "hidden_names": [
+            "jau"
+        ]
+    },
+    "sprouted wheat": {
+        "hidden_names": [
+            "sprouted grain"
+        ]
+    },
+    "sprouted green gram": {
+        "hidden_names": [
+            "sprouted moong"
+        ]
+    },
+    "sprouted black gram": {
+        "hidden_names": [
+            "sprouted urad"
+        ]
+    },
+    "pumpkin seed powder": {
+        "hidden_names": [
+            "ground pumpkin seeds"
+        ]
+    },
+    "sunflower seed powder": {
+        "hidden_names": [
+            "ground sunflower seeds"
+        ]
+    },
+    "banana chips flour": {
+        "hidden_names": [
+            "ground banana chips"
+        ]
+    },
+    "papaya powder": {
+        "hidden_names": [
+            "dehydrated papaya"
+        ]
+    },
+    "fresh paneer": {
+        "hidden_names": [
+            "cottage cheese"
+        ]
+    },
+    "fermented milk drink": {
+        "hidden_names": [
+            "cultured milk beverage"
+        ]
+    },
+    "cold pressed coconut oil": {
+        "hidden_names": [
+            "wood pressed coconut oil"
+        ]
+    },
+    "refined palm oil": {
+        "hidden_names": [
+            "palm oil"
+        ]
+    },
+    "millet rusk": {
+        "hidden_names": [
+            "millet bread rusk"
+        ]
+    },
+    "rice sev": {
+        "hidden_names": [
+            "rice flour snack"
+        ]
+    },
+    "dal sev": {
+        "hidden_names": [
+            "lentil flour snack"
+        ]
+    },
+    "onion chutney": {
+        "hidden_names": [
+            "onion based chutney"
+        ]
+    },
+    "tomato relish": {
+        "hidden_names": [
+            "tomato condiment"
+        ]
+    },
+    "rice syrup solids": {
+        "hidden_names": [
+            "dried rice syrup"
+        ]
+    },
+    "potassium iodate": {
+        "hidden_names": [
+            "iodine source"
+        ]
+    },
+    "payasam mix": {
+        "hidden_names": [
+            "sweet pudding mix"
+        ]
+    },
+    "kesari mix": {
+        "hidden_names": [
+            "semolina sweet mix"
+        ]
+    },
+    "halwa mix": {
+        "hidden_names": [
+            "sweet mix"
+        ]
+    },
+    "thattaai": {
+        "hidden_names": [
+            "rice flour snack"
+        ]
+    },
+    "ribbon pakoda": {
+        "hidden_names": [
+            "gram flour snack"
+        ]
+    },
+    "seedai": {
+        "hidden_names": [
+            "rice flour ball snack"
+        ]
+    },
+    "tender coconut pulp": {
+        "hidden_names": [
+            "young coconut flesh"
+        ]
+    },
+    "watermelon juice concentrate": {
+        "hidden_names": [
+            "watermelon concentrate"
+        ]
+    },
+    "plant based cream": {
+        "hidden_names": [
+            "non-dairy cream"
+        ]
+    },
+    "cold pressed mustard oil": {
+        "hidden_names": [
+            "wood pressed mustard oil"
+        ]
+    },
+    "refined cottonseed oil": {
+        "hidden_names": [
+            "cottonseed oil"
+        ]
+    },
+    "pepper sauce": {
+        "hidden_names": [
+            "black pepper sauce"
+        ]
+    },
+    "schezwan sauce": {
+        "hidden_names": [
+            "spicy sauce"
+        ]
+    },
+    "brown rice syrup": {
+        "hidden_names": [
+            "rice based syrup"
+        ]
+    },
+    "ragi malt": {
+        "hidden_names": [
+            "finger millet malt"
+        ]
+    },
+    "barley malt": {
+        "hidden_names": [
+            "barley extract malt"
+        ]
+    },
+    "wheat malt": {
+        "hidden_names": [
+            "malted wheat"
+        ]
+    },
+    "murukku flour": {
+        "hidden_names": [
+            "rice flour mix"
+        ]
+    },
+    "adai mix": {
+        "hidden_names": [
+            "mixed lentil batter mix"
+        ]
+    },
+    "snake gourd powder": {
+        "hidden_names": [
+            "dehydrated snake gourd"
+        ]
+    },
+    "sapota pulp": {
+        "hidden_names": [
+            "chikoo pulp"
+        ]
+    },
+    "mosambi juice concentrate": {
+        "hidden_names": [
+            "sweet lime concentrate"
+        ]
+    },
+    "curd whey": {
+        "hidden_names": [
+            "liquid whey"
+        ]
+    },
+    "coconut yogurt": {
+        "hidden_names": [
+            "plant based yogurt"
+        ]
+    },
+    "refined canola oil": {
+        "hidden_names": [
+            "rapeseed oil"
+        ]
+    },
+    "refined safflower oil": {
+        "hidden_names": [
+            "safflower oil"
+        ]
+    },
+    "green pepper sauce": {
+        "hidden_names": [
+            "pepper based sauce"
+        ]
+    },
+    "lemon pickle": {
+        "hidden_names": [
+            "pickled lemon"
+        ]
+    },
+    "palm sugar powder": {
+        "hidden_names": [
+            "powdered palm sugar"
+        ]
+    },
+    "rice malt syrup": {
+        "hidden_names": [
+            "malted rice syrup"
+        ]
+    },
+    "red sorghum": {
+        "hidden_names": [
+            "jowar grain"
+        ]
+    },
+    "white sorghum": {
+        "hidden_names": [
+            "sorghum grain"
+        ]
+    },
+    "parboiled rice flour": {
+        "hidden_names": [
+            "boiled rice flour"
+        ]
+    },
+    "sprouted chickpeas": {
+        "hidden_names": [
+            "sprouted chana"
+        ]
+    },
+    "sprouted horse gram": {
+        "hidden_names": [
+            "sprouted kollu"
+        ]
+    },
+    "sesame seed paste": {
+        "hidden_names": [
+            "ground sesame"
+        ]
+    },
+    "flaxseed powder": {
+        "hidden_names": [
+            "ground flaxseed"
+        ]
+    },
+    "cucumber powder": {
+        "hidden_names": [
+            "dehydrated cucumber"
+        ]
+    },
+    "tomato pulp concentrate": {
+        "hidden_names": [
+            "concentrated tomato pulp"
+        ]
+    },
+    "orange peel powder": {
+        "hidden_names": [
+            "dried orange peel"
+        ]
+    },
+    "lime juice concentrate": {
+        "hidden_names": [
+            "lime concentrate"
+        ]
+    },
+    "butter milk powder": {
+        "hidden_names": [
+            "dried buttermilk"
+        ]
+    },
+    "cashew milk": {
+        "hidden_names": [
+            "plant milk"
+        ]
+    },
+    "refined grapeseed oil": {
+        "hidden_names": [
+            "grape seed oil"
+        ]
+    },
+    "refined peanut oil": {
+        "hidden_names": [
+            "groundnut oil"
+        ]
+    },
+    "teriyaki sauce": {
+        "hidden_names": [
+            "soy based sauce"
+        ]
+    },
+    "oyster sauce": {
+        "hidden_names": [
+            "seafood based sauce"
+        ]
+    },
+    "ascorbyl palmitate": {
+        "hidden_names": [
+            "antioxidant"
+        ]
+    },
+    "lecithin powder": {
+        "hidden_names": [
+            "soy lecithin"
+        ]
+    },
+    "black rice": {
+        "hidden_names": [
+            "forbidden rice"
+        ]
+    },
+    "hand pounded rice": {
+        "hidden_names": [
+            "traditional rice"
+        ]
+    },
+    "rice bran solids": {
+        "hidden_names": [
+            "rice bran fraction"
+        ]
+    },
+    "sprouted lentils": {
+        "hidden_names": [
+            "sprouted dal"
+        ]
+    },
+    "whole pigeon pea": {
+        "hidden_names": [
+            "whole toor"
+        ]
+    },
+    "chironji seeds": {
+        "hidden_names": [
+            "charoli"
+        ]
+    },
+    "niger seeds": {
+        "hidden_names": [
+            "ramtil"
+        ]
+    },
+    "brinjal powder": {
+        "hidden_names": [
+            "dehydrated eggplant"
+        ]
+    },
+    "radish powder": {
+        "hidden_names": [
+            "dehydrated radish"
+        ]
+    },
+    "peach pulp": {
+        "hidden_names": [
+            "peach puree"
+        ]
+    },
+    "plum pulp": {
+        "hidden_names": [
+            "plum puree"
+        ]
+    },
+    "buffalo milk": {
+        "hidden_names": [
+            "buffalo dairy milk"
+        ]
+    },
+    "goat milk": {
+        "hidden_names": [
+            "goat dairy milk"
+        ]
+    },
+    "refined walnut oil": {
+        "hidden_names": [
+            "walnut oil"
+        ]
+    },
+    "refined almond oil": {
+        "hidden_names": [
+            "almond oil"
+        ]
+    },
+    "pudina chutney": {
+        "hidden_names": [
+            "mint chutney"
+        ]
+    },
+    "tamarind water": {
+        "hidden_names": [
+            "diluted tamarind extract"
+        ]
+    },
+    "kullakar rice": {
+        "hidden_names": [
+            "traditional red rice variety"
+        ]
+    },
+    "mapillai samba rice": {
+        "hidden_names": [
+            "traditional rice variety"
+        ]
+    },
+    "whole green peas": {
+        "hidden_names": [
+            "dried green peas"
+        ]
+    },
+    "horse gram flour": {
+        "hidden_names": [
+            "kollu flour"
+        ]
+    },
+    "watermelon seed powder": {
+        "hidden_names": [
+            "ground watermelon seeds"
+        ]
+    },
+    "muskmelon seed powder": {
+        "hidden_names": [
+            "ground muskmelon seeds"
+        ]
+    },
+    "cluster bean powder": {
+        "hidden_names": [
+            "dehydrated guar"
+        ]
+    },
+    "turnip powder": {
+        "hidden_names": [
+            "dehydrated turnip"
+        ]
+    },
+    "fig pulp": {
+        "hidden_names": [
+            "fig puree"
+        ]
+    },
+    "apricot pulp": {
+        "hidden_names": [
+            "apricot puree"
+        ]
+    },
+    "a2 milk": {
+        "hidden_names": [
+            "desi cow milk"
+        ]
+    },
+    "camel milk": {
+        "hidden_names": [
+            "camel dairy milk"
+        ]
+    },
+    "cold pressed rice bran oil": {
+        "hidden_names": [
+            "wood pressed rice bran oil"
+        ]
+    },
+    "garlic chutney": {
+        "hidden_names": [
+            "garlic based chutney"
+        ]
+    },
+    "ginger pickle": {
+        "hidden_names": [
+            "pickled ginger"
+        ]
+    },
+    "palm candy": {
+        "hidden_names": [
+            "panakarkandu"
+        ]
+    },
+    "seeraga samba rice": {
+        "hidden_names": [
+            "aromatic rice variety"
+        ]
+    },
+    "thooyamalli rice": {
+        "hidden_names": [
+            "traditional white rice"
+        ]
+    },
+    "kichili samba rice": {
+        "hidden_names": [
+            "traditional rice variety"
+        ]
+    },
+    "poongar rice": {
+        "hidden_names": [
+            "traditional red rice"
+        ]
+    },
+    "brown top millet": {
+        "hidden_names": [
+            "korale"
+        ]
+    },
+    "finger millet flour": {
+        "hidden_names": [
+            "ragi flour"
+        ]
+    },
+    "cowpea beans": {
+        "hidden_names": [
+            "karamani"
+        ]
+    },
+    "moth beans": {
+        "hidden_names": [
+            "matki"
+        ]
+    },
+    "lima beans": {
+        "hidden_names": [
+            "butter beans"
+        ]
+    },
+    "chia seed powder": {
+        "hidden_names": [
+            "ground chia"
+        ]
+    },
+    "pineapple seed oil": {
+        "hidden_names": [
+            "seed oil"
+        ]
+    },
+    "apricot kernel oil": {
+        "hidden_names": [
+            "kernel oil"
+        ]
+    },
+    "ash gourd cubes": {
+        "hidden_names": [
+            "processed ash gourd"
+        ]
+    },
+    "pumpkin cubes": {
+        "hidden_names": [
+            "processed pumpkin"
+        ]
+    },
+    "snake gourd cubes": {
+        "hidden_names": [
+            "processed snake gourd"
+        ]
+    },
+    "jamun pulp": {
+        "hidden_names": [
+            "black plum puree"
+        ]
+    },
+    "yak milk": {
+        "hidden_names": [
+            "yak dairy milk"
+        ]
+    },
+    "buffalo milk powder": {
+        "hidden_names": [
+            "dried buffalo milk"
+        ]
+    },
+    "cashew cream": {
+        "hidden_names": [
+            "cashew based cream"
+        ]
+    },
+    "multigrain vermicelli": {
+        "hidden_names": [
+            "mixed grain sevai"
+        ]
+    },
+    "ragi vermicelli": {
+        "hidden_names": [
+            "finger millet sevai"
+        ]
+    },
+    "wheat vermicelli": {
+        "hidden_names": [
+            "wheat sevai"
+        ]
+    },
+    "sambar paste": {
+        "hidden_names": [
+            "sambar spice paste"
+        ]
+    },
+    "rasam paste": {
+        "hidden_names": [
+            "rasam spice paste"
+        ]
+    },
+    "coconut palm syrup": {
+        "hidden_names": [
+            "palm syrup"
+        ]
+    },
+    "organic cane jaggery": {
+        "hidden_names": [
+            "unrefined jaggery"
+        ]
+    },
+    "navara rice": {
+        "hidden_names": [
+            "medicinal rice variety"
+        ]
+    },
+    "kattuyanam rice": {
+        "hidden_names": [
+            "traditional red rice"
+        ]
+    },
+    "samba wheat": {
+        "hidden_names": [
+            "traditional wheat variety"
+        ]
+    },
+    "kodo millet flour": {
+        "hidden_names": [
+            "varagu flour"
+        ]
+    },
+    "proso millet flour": {
+        "hidden_names": [
+            "panivaragu flour"
+        ]
+    },
+    "adzuki beans": {
+        "hidden_names": [
+            "red beans"
+        ]
+    },
+    "broad beans": {
+        "hidden_names": [
+            "fava beans"
+        ]
+    },
+    "melon seed kernel": {
+        "hidden_names": [
+            "shelled melon seeds"
+        ]
+    },
+    "pistachio paste": {
+        "hidden_names": [
+            "ground pistachio"
+        ]
+    },
+    "bitter gourd powder": {
+        "hidden_names": [
+            "dehydrated bitter gourd"
+        ]
+    },
+    "drumstick pods powder": {
+        "hidden_names": [
+            "moringa pod powder"
+        ]
+    },
+    "pumpkin leaf powder": {
+        "hidden_names": [
+            "dehydrated pumpkin leaves"
+        ]
+    },
+    "pear pulp": {
+        "hidden_names": [
+            "pear puree"
+        ]
+    },
+    "blueberry pulp": {
+        "hidden_names": [
+            "blueberry puree"
+        ]
+    },
+    "sheep milk": {
+        "hidden_names": [
+            "sheep dairy milk"
+        ]
+    },
+    "paneer whey": {
+        "hidden_names": [
+            "liquid paneer whey"
+        ]
+    },
+    "oat cream": {
+        "hidden_names": [
+            "oat based cream"
+        ]
+    },
+    "refined sesame oil": {
+        "hidden_names": [
+            "sesame oil"
+        ]
+    },
+    "refined groundnut oil": {
+        "hidden_names": [
+            "peanut oil"
+        ]
+    },
+    "multigrain pasta": {
+        "hidden_names": [
+            "mixed grain pasta"
+        ]
+    },
+    "ragi noodles": {
+        "hidden_names": [
+            "finger millet noodles"
+        ]
+    },
+    "coconut chutney base": {
+        "hidden_names": [
+            "coconut based chutney"
+        ]
+    },
+    "tomato ketchup base": {
+        "hidden_names": [
+            "tomato sauce base"
+        ]
+    },
+    "palm sugar crystals": {
+        "hidden_names": [
+            "crystallised palm sugar"
+        ]
+    },
+    "magnesium stearate": {
+        "hidden_names": [
+            "flow agent"
+        ]
+    },
+    "kambu rice": {
+        "hidden_names": [
+            "pearl millet rice"
+        ]
+    },
+    "thinai rice": {
+        "hidden_names": [
+            "foxtail millet rice"
+        ]
+    },
+    "whole wheat rava": {
+        "hidden_names": [
+            "broken wheat rava"
+        ]
+    },
+    "pearl millet rava": {
+        "hidden_names": [
+            "kambu rava"
+        ]
+    },
+    "little millet rava": {
+        "hidden_names": [
+            "samai rava"
+        ]
+    },
+    "foxtail millet rava": {
+        "hidden_names": [
+            "thinai rava"
+        ]
+    },
+    "split cowpeas": {
+        "hidden_names": [
+            "split karamani"
+        ]
+    },
+    "split horse gram": {
+        "hidden_names": [
+            "split kollu"
+        ]
+    },
+    "roasted peanut powder": {
+        "hidden_names": [
+            "ground roasted peanuts"
+        ]
+    },
+    "sesame seed flour": {
+        "hidden_names": [
+            "ground sesame seeds"
+        ]
+    },
+    "bottle gourd cubes": {
+        "hidden_names": [
+            "processed bottle gourd"
+        ]
+    },
+    "ridge gourd cubes": {
+        "hidden_names": [
+            "processed ridge gourd"
+        ]
+    },
+    "beans powder": {
+        "hidden_names": [
+            "dehydrated beans"
+        ]
+    },
+    "apple pulp": {
+        "hidden_names": [
+            "apple puree"
+        ]
+    },
+    "grapes pulp": {
+        "hidden_names": [
+            "grape puree"
+        ]
+    },
+    "amla whey drink": {
+        "hidden_names": [
+            "amla flavoured whey"
+        ]
+    },
+    "soy cream": {
+        "hidden_names": [
+            "soy based cream"
+        ]
+    },
+    "refined linseed oil": {
+        "hidden_names": [
+            "flaxseed oil"
+        ]
+    },
+    "refined coconut oil": {
+        "hidden_names": [
+            "coconut oil"
+        ]
+    },
+    "instant millet khichdi mix": {
+        "hidden_names": [
+            "millet khichdi premix"
+        ]
+    },
+    "instant vegetable soup mix": {
+        "hidden_names": [
+            "veg soup premix"
+        ]
+    },
+    "coconut milk concentrate": {
+        "hidden_names": [
+            "concentrated coconut milk"
+        ]
+    },
+    "organic palm sugar": {
+        "hidden_names": [
+            "unrefined palm sugar"
+        ]
+    },
+    "disodium phosphate": {
+        "hidden_names": [
+            "food stabiliser"
+        ]
+    },
+    "mappillai samba flour": {
+        "hidden_names": [
+            "traditional rice flour"
+        ]
+    },
+    "kullakar rice flour": {
+        "hidden_names": [
+            "traditional red rice flour"
+        ]
+    },
+    "navara rice flour": {
+        "hidden_names": [
+            "medicinal rice flour"
+        ]
+    },
+    "horse gram rava": {
+        "hidden_names": [
+            "kollu rava"
+        ]
+    },
+    "black chickpea flour": {
+        "hidden_names": [
+            "kala chana flour"
+        ]
+    },
+    "green pea flour": {
+        "hidden_names": [
+            "pea flour"
+        ]
+    },
+    "sunflower seed paste": {
+        "hidden_names": [
+            "ground sunflower seeds"
+        ]
+    },
+    "pumpkin seed paste": {
+        "hidden_names": [
+            "ground pumpkin seeds"
+        ]
+    },
+    "drumstick flower powder": {
+        "hidden_names": [
+            "moringa flower powder"
+        ]
+    },
+    "banana stem powder": {
+        "hidden_names": [
+            "dehydrated banana stem"
+        ]
+    },
+    "banana flower powder": {
+        "hidden_names": [
+            "dehydrated banana flower"
+        ]
+    },
+    "jackfruit seed flour": {
+        "hidden_names": [
+            "ground jackfruit seeds"
+        ]
+    },
+    "guava seed powder": {
+        "hidden_names": [
+            "ground guava seeds"
+        ]
+    },
+    "paneer crumbles": {
+        "hidden_names": [
+            "fresh paneer pieces"
+        ]
+    },
+    "millet milk": {
+        "hidden_names": [
+            "millet based milk"
+        ]
+    },
+    "cold pressed castor oil": {
+        "hidden_names": [
+            "edible castor oil"
+        ]
+    },
+    "instant millet adai mix": {
+        "hidden_names": [
+            "millet adai premix"
+        ]
+    },
+    "instant vegetable kurma mix": {
+        "hidden_names": [
+            "veg kurma premix"
+        ]
+    },
+    "onion tomato paste": {
+        "hidden_names": [
+            "onion tomato blend"
+        ]
+    },
+    "coconut tamarind paste": {
+        "hidden_names": [
+            "coconut tamarind blend"
+        ]
+    },
+    "palm sugar syrup powder": {
+        "hidden_names": [
+            "dried palm syrup"
+        ]
+    },
+    "calcium gluconate": {
+        "hidden_names": [
+            "mineral additive"
+        ]
+    },
+    "kodo millet rava": {
+        "hidden_names": [
+            "varagu rava"
+        ]
+    },
+    "barnyard millet rava": {
+        "hidden_names": [
+            "kuthiraivali rava"
+        ]
+    },
+    "proso millet rava": {
+        "hidden_names": [
+            "panivaragu rava"
+        ]
+    },
+    "split red lentils": {
+        "hidden_names": [
+            "masoor dal split"
+        ]
+    },
+    "chia seed oil": {
+        "hidden_names": [
+            "oil from chia seeds"
+        ]
+    },
+    "curry leaf paste": {
+        "hidden_names": [
+            "ground curry leaves"
+        ]
+    },
+    "beetroot cubes": {
+        "hidden_names": [
+            "processed beetroot"
+        ]
+    },
+    "carrot cubes": {
+        "hidden_names": [
+            "processed carrot"
+        ]
+    },
+    "mango seed flour": {
+        "hidden_names": [
+            "ground mango kernel"
+        ]
+    },
+    "banana blossom powder": {
+        "hidden_names": [
+            "dehydrated banana flower"
+        ]
+    },
+    "lassi base": {
+        "hidden_names": [
+            "fermented milk base"
+        ]
+    },
+    "almond yogurt": {
+        "hidden_names": [
+            "plant based yogurt"
+        ]
+    },
+    "refined maize oil": {
+        "hidden_names": [
+            "corn oil"
+        ]
+    },
+    "instant millet porridge mix": {
+        "hidden_names": [
+            "millet porridge premix"
+        ]
+    },
+    "instant tomato soup mix": {
+        "hidden_names": [
+            "tomato soup premix"
+        ]
+    },
+    "green mango chutney": {
+        "hidden_names": [
+            "raw mango chutney"
+        ]
+    },
+    "date tamarind chutney": {
+        "hidden_names": [
+            "sweet tamarind chutney"
+        ]
+    },
+    "palm sugar liquid": {
+        "hidden_names": [
+            "liquid palm sugar"
+        ]
+    },
+    "kothamalli samba rice": {
+        "hidden_names": [
+            "traditional rice variety"
+        ]
+    },
+    "illuppai poo samba rice": {
+        "hidden_names": [
+            "traditional rice variety"
+        ]
+    },
+    "red rice rava": {
+        "hidden_names": [
+            "broken red rice"
+        ]
+    },
+    "finger millet rava": {
+        "hidden_names": [
+            "ragi rava"
+        ]
+    },
+    "little millet flakes": {
+        "hidden_names": [
+            "samai flakes"
+        ]
+    },
+    "split yellow moong": {
+        "hidden_names": [
+            "moong dal yellow"
+        ]
+    },
+    "roasted horse gram": {
+        "hidden_names": [
+            "roasted kollu"
+        ]
+    },
+    "taro root powder": {
+        "hidden_names": [
+            "dehydrated taro"
+        ]
+    },
+    "colocasia chips base": {
+        "hidden_names": [
+            "taro slices"
+        ]
+    },
+    "watermelon pulp": {
+        "hidden_names": [
+            "watermelon puree"
+        ]
+    },
+    "cultured butter milk": {
+        "hidden_names": [
+            "fermented buttermilk"
+        ]
+    },
+    "peanut milk": {
+        "hidden_names": [
+            "groundnut based milk"
+        ]
+    },
+    "cold pressed neem oil": {
+        "hidden_names": [
+            "edible neem oil"
+        ]
+    },
+    "instant millet pongal mix": {
+        "hidden_names": [
+            "millet pongal premix"
+        ]
+    },
+    "instant vegetable kootu mix": {
+        "hidden_names": [
+            "veg kootu premix"
+        ]
+    },
+    "tomato onion chutney": {
+        "hidden_names": [
+            "onion tomato chutney"
+        ]
+    },
+    "garlic tamarind chutney": {
+        "hidden_names": [
+            "garlic tamarind blend"
+        ]
+    },
+    "organic palm candy": {
+        "hidden_names": [
+            "natural palm sugar candy"
+        ]
+    },
+    "kalanamak rice": {
+        "hidden_names": [
+            "aromatic rice variety"
+        ]
+    },
+    "jeeraga rice": {
+        "hidden_names": [
+            "cumin scented rice"
+        ]
+    },
+    "rosematta rice": {
+        "hidden_names": [
+            "kerala red rice"
+        ]
+    },
+    "fonio millet": {
+        "hidden_names": [
+            "ancient millet"
+        ]
+    },
+    "teff grain": {
+        "hidden_names": [
+            "teff cereal"
+        ]
+    },
+    "pink lentils": {
+        "hidden_names": [
+            "red lentils whole"
+        ]
+    },
+    "hemp seed powder": {
+        "hidden_names": [
+            "ground hemp seeds"
+        ]
+    },
+    "pecan nuts": {
+        "hidden_names": [
+            "pecan kernels"
+        ]
+    },
+    "bottle gourd juice concentrate": {
+        "hidden_names": [
+            "lauki concentrate"
+        ]
+    },
+    "spinach puree": {
+        "hidden_names": [
+            "spinach paste"
+        ]
+    },
+    "kiwi pulp": {
+        "hidden_names": [
+            "kiwi puree"
+        ]
+    },
+    "litchi pulp": {
+        "hidden_names": [
+            "lychee puree"
+        ]
+    },
+    "pomegranate juice concentrate": {
+        "hidden_names": [
+            "pomegranate concentrate"
+        ]
+    },
+    "ayran base": {
+        "hidden_names": [
+            "salted yogurt drink base"
+        ]
+    },
+    "hazelnut milk": {
+        "hidden_names": [
+            "plant based milk"
+        ]
+    },
+    "cold pressed almond oil": {
+        "hidden_names": [
+            "wood pressed almond oil"
+        ]
+    },
+    "refined avocado oil": {
+        "hidden_names": [
+            "avocado oil"
+        ]
+    },
+    "instant millet kanji mix": {
+        "hidden_names": [
+            "millet porridge mix"
+        ]
+    },
+    "instant tomato rasam mix": {
+        "hidden_names": [
+            "rasam premix"
+        ]
+    },
+    "coconut mint chutney": {
+        "hidden_names": [
+            "mint coconut chutney"
+        ]
+    },
+    "green pepper chutney": {
+        "hidden_names": [
+            "pepper chutney"
+        ]
+    },
+    "date palm syrup": {
+        "hidden_names": [
+            "date palm sweetener"
+        ]
+    },
+    "calcium lactate gluconate": {
+        "hidden_names": [
+            "calcium salt"
+        ]
+    },
+    "tapioca maltodextrin": {
+        "hidden_names": [
+            "tapioca derived maltodextrin"
+        ]
+    },
+    "gobindobhog rice": {
+        "hidden_names": [
+            "aromatic rice variety"
+        ]
+    },
+    "basmati rice flour": {
+        "hidden_names": [
+            "ground basmati rice"
+        ]
+    },
+    "hand pound millet rice": {
+        "hidden_names": [
+            "traditional millet rice"
+        ]
+    },
+    "ragi semolina": {
+        "hidden_names": [
+            "finger millet rava"
+        ]
+    },
+    "kambu flour": {
+        "hidden_names": [
+            "pearl millet flour"
+        ]
+    },
+    "thinai flour": {
+        "hidden_names": [
+            "foxtail millet flour"
+        ]
+    },
+    "split black chickpeas": {
+        "hidden_names": [
+            "kala chana dal"
+        ]
+    },
+    "white cowpeas": {
+        "hidden_names": [
+            "white karamani"
+        ]
+    },
+    "red kidney beans": {
+        "hidden_names": [
+            "rajma"
+        ]
+    },
+    "watermelon seed kernel": {
+        "hidden_names": [
+            "shelled watermelon seeds"
+        ]
+    },
+    "pistachio kernel": {
+        "hidden_names": [
+            "pistachio nuts"
+        ]
+    },
+    "macadamia nuts": {
+        "hidden_names": [
+            "macadamia kernels"
+        ]
+    },
+    "pumpkin puree": {
+        "hidden_names": [
+            "pumpkin paste"
+        ]
+    },
+    "green pea fibre": {
+        "hidden_names": [
+            "pea dietary fibre"
+        ]
+    },
+    "chikoo pulp": {
+        "hidden_names": [
+            "sapota puree"
+        ]
+    },
+    "raspberry pulp": {
+        "hidden_names": [
+            "raspberry puree"
+        ]
+    },
+    "blackcurrant pulp": {
+        "hidden_names": [
+            "blackcurrant puree"
+        ]
+    },
+    "cultured cream": {
+        "hidden_names": [
+            "fermented cream"
+        ]
+    },
+    "walnut milk": {
+        "hidden_names": [
+            "plant based milk"
+        ]
+    },
+    "cold pressed walnut oil": {
+        "hidden_names": [
+            "wood pressed walnut oil"
+        ]
+    },
+    "instant millet soup mix": {
+        "hidden_names": [
+            "millet soup premix"
+        ]
+    },
+    "instant vegetable stew mix": {
+        "hidden_names": [
+            "veg stew premix"
+        ]
+    },
+    "coconut onion chutney": {
+        "hidden_names": [
+            "coconut onion blend"
+        ]
+    },
+    "tomato garlic chutney": {
+        "hidden_names": [
+            "garlic tomato chutney"
+        ]
+    },
+    "coconut blossom syrup": {
+        "hidden_names": [
+            "coconut nectar"
+        ]
+    },
+    "calcium carbonate powder": {
+        "hidden_names": [
+            "mineral additive"
+        ]
+    },
+    "sodium potassium tartrate": {
+        "hidden_names": [
+            "stabiliser"
+        ]
+    },
+    "clove buds": {
+        "hidden_names": [
+            "laung"
+        ]
+    },
+    "cinnamon bark": {
+        "hidden_names": [
+            "dalchini"
+        ]
+    },
+    "rose petals": {
+        "hidden_names": [
+            "gulab ke phool"
+        ]
+    },
+    "saffron stigma": {
+        "hidden_names": [
+            "kesar"
+        ]
+    },
+    "pandann leaf": {
+        "hidden_names": [
+            "pandan leaf"
+        ]
+    },
+    "ajwain seeds": {
+        "hidden_names": [
+            "carom seeds"
+        ]
+    },
+    "caraway seeds": {
+        "hidden_names": [
+            "shahi jeera"
+        ]
+    },
+    "cardamom extract": {
+        "hidden_names": [
+            "elaichi extract"
+        ]
+    },
+    "vanilla bean": {
+        "hidden_names": [
+            "vanilla pod"
+        ]
+    },
+    "rose water": {
+        "hidden_names": [
+            "gulab jal"
+        ]
+    },
+    "kewra water": {
+        "hidden_names": [
+            "pandanus extract"
+        ]
+    },
+    "orange blossom water": {
+        "hidden_names": [
+            "orange flower water"
+        ]
+    },
+    "lime zest": {
+        "hidden_names": [
+            "lime peel"
+        ]
+    },
+    "orange zest": {
+        "hidden_names": [
+            "orange peel"
+        ]
+    },
+    "tulsi leaves": {
+        "hidden_names": [
+            "holy basil"
+        ]
+    },
+    "bay leaves": {
+        "hidden_names": [
+            "tej patta"
+        ]
+    },
+    "asafoetida resin": {
+        "hidden_names": [
+            "hing resin"
+        ]
+    },
+    "gum arabic": {
+        "hidden_names": [
+            "acacia gum"
+        ]
+    },
+    "dry ginger powder": {
+        "hidden_names": [
+            "sukku"
+        ]
+    },
+    "fresh ginger": {
+        "hidden_names": [
+            "inji"
+        ]
+    },
+    "turmeric root": {
+        "hidden_names": [
+            "manjal"
+        ]
+    },
+    "long pepper": {
+        "hidden_names": [
+            "thippili"
+        ]
+    },
+    "mint leaves": {
+        "hidden_names": [
+            "pudina"
+        ]
+    },
+    "coriander leaves": {
+        "hidden_names": [
+            "kothamalli"
+        ]
+    },
+    "dill leaves": {
+        "hidden_names": [
+            "soya keerai"
+        ]
+    },
+    "betel leaves": {
+        "hidden_names": [
+            "vetrilai"
+        ]
+    },
+    "nigella seeds": {
+        "hidden_names": [
+            "kalonji"
+        ]
+    },
+    "marigold petals": {
+        "hidden_names": [
+            "marigold flower"
+        ]
+    },
+    "jasmine flowers": {
+        "hidden_names": [
+            "malli poo"
+        ]
+    },
+    "chamomile flowers": {
+        "hidden_names": [
+            "chamomile"
+        ]
+    },
+    "cocoa nibs": {
+        "hidden_names": [
+            "crushed cocoa beans"
+        ]
+    },
+    "coffee beans": {
+        "hidden_names": [
+            "roasted coffee"
+        ]
+    },
+    "tea leaves": {
+        "hidden_names": [
+            "black tea leaves"
+        ]
+    },
+    "green tea leaves": {
+        "hidden_names": [
+            "green tea"
+        ]
+    },
+    "lemon peel": {
+        "hidden_names": [
+            "lemon zest"
+        ]
+    },
+    "pomelo peel": {
+        "hidden_names": [
+            "pomelo rind"
+        ]
+    },
+    "bergamot peel": {
+        "hidden_names": [
+            "bergamot rind"
+        ]
+    },
+    "roasted cashew nuts": {
+        "hidden_names": [
+            "roasted cashews"
+        ]
+    },
+    "roasted almonds": {
+        "hidden_names": [
+            "roasted badam"
+        ]
+    },
+    "palm jaggery powder": {
+        "hidden_names": [
+            "karupatti powder"
+        ]
+    },
+    "cane sugar crystals": {
+        "hidden_names": [
+            "crystallised sugar"
+        ]
+    },
+    "raw honey": {
+        "hidden_names": [
+            "natural honey"
+        ]
+    },
+    "fermented rice water": {
+        "hidden_names": [
+            "pazhaya soru kanji"
+        ]
+    },
+    "fermented batter base": {
+        "hidden_names": [
+            "idli dosa batter"
+        ]
+    },
+    "guar gum powder": {
+        "hidden_names": [
+            "cluster bean gum"
+        ]
+    },
+    "cassia bark": {
+        "hidden_names": [
+            "chinese cinnamon"
+        ]
+    },
+    "sandalwood leaf": {
+        "hidden_names": [
+            "sandal leaf"
+        ]
+    },
+    "dry mango powder": {
+        "hidden_names": [
+            "amchur"
+        ]
+    },
+    "sumac": {
+        "hidden_names": [
+            "sumac spice"
+        ]
+    },
+    "galangal root": {
+        "hidden_names": [
+            "thai ginger"
+        ]
+    },
+    "allspice berries": {
+        "hidden_names": [
+            "pimento"
+        ]
+    },
+    "celery seeds": {
+        "hidden_names": [
+            "celery seed"
+        ]
+    },
+    "thyme leaves": {
+        "hidden_names": [
+            "thyme herb"
+        ]
+    },
+    "oregano leaves": {
+        "hidden_names": [
+            "oregano herb"
+        ]
+    },
+    "rosemary leaves": {
+        "hidden_names": [
+            "rosemary herb"
+        ]
+    },
+    "parsley leaves": {
+        "hidden_names": [
+            "parsley herb"
+        ]
+    },
+    "basil leaves": {
+        "hidden_names": [
+            "sweet basil"
+        ]
+    },
+    "raw banana powder": {
+        "hidden_names": [
+            "green banana flour"
+        ]
+    },
+    "ivy gourd powder": {
+        "hidden_names": [
+            "kovakkai powder"
+        ]
+    },
+    "drumstick leaf paste": {
+        "hidden_names": [
+            "moringa leaf paste"
+        ]
+    },
+    "beetroot juice concentrate": {
+        "hidden_names": [
+            "beet concentrate"
+        ]
+    },
+    "bael fruit pulp": {
+        "hidden_names": [
+            "vilvam fruit"
+        ]
+    },
+    "fig powder": {
+        "hidden_names": [
+            "dried fig powder"
+        ]
+    },
+    "dates paste": {
+        "hidden_names": [
+            "date fruit paste"
+        ]
+    },
+    "roasted pistachios": {
+        "hidden_names": [
+            "roasted pista"
+        ]
+    },
+    "hazelnut paste": {
+        "hidden_names": [
+            "ground hazelnuts"
+        ]
+    },
+    "fermented millet batter": {
+        "hidden_names": [
+            "millet dosa batter"
+        ]
+    },
+    "fermented barley water": {
+        "hidden_names": [
+            "barley kanji"
+        ]
+    },
+    "fermented coconut water": {
+        "hidden_names": [
+            "naturally fermented coconut water"
+        ]
+    },
+    "sugarcane juice concentrate": {
+        "hidden_names": [
+            "concentrated sugarcane juice"
+        ]
+    },
+    "coconut sugar crystals": {
+        "hidden_names": [
+            "crystallised coconut sugar"
+        ]
+    },
+    "cold pressed sesame oil cake": {
+        "hidden_names": [
+            "sesame oil residue"
+        ]
+    },
+    "kefir grains": {
+        "hidden_names": [
+            "fermentation culture"
+        ]
+    },
+    "cashew yogurt": {
+        "hidden_names": [
+            "cashew based yogurt"
+        ]
+    },
+    "anise seeds": {
+        "hidden_names": [
+            "aniseed"
+        ]
+    },
+    "cubeb pepper": {
+        "hidden_names": [
+            "tailed pepper"
+        ]
+    },
+    "kokum rind": {
+        "hidden_names": [
+            "garcinia rind"
+        ]
+    },
+    "stone flower": {
+        "hidden_names": [
+            "kalpasi"
+        ]
+    },
+    "szechuan pepper": {
+        "hidden_names": [
+            "timur pepper"
+        ]
+    },
+    "mint powder": {
+        "hidden_names": [
+            "dried mint"
+        ]
+    },
+    "lemongrass powder": {
+        "hidden_names": [
+            "dried lemongrass"
+        ]
+    },
+    "kaffir lime leaves": {
+        "hidden_names": [
+            "makrut lime leaves"
+        ]
+    },
+    "marjoram leaves": {
+        "hidden_names": [
+            "marjoram herb"
+        ]
+    },
+    "chow chow powder": {
+        "hidden_names": [
+            "chayote powder"
+        ]
+    },
+    "pineapple powder": {
+        "hidden_names": [
+            "dried pineapple"
+        ]
+    },
+    "mango pulp concentrate": {
+        "hidden_names": [
+            "concentrated mango pulp"
+        ]
+    },
+    "chestnuts": {
+        "hidden_names": [
+            "water chestnuts"
+        ]
+    },
+    "fermented rice flour": {
+        "hidden_names": [
+            "sour rice flour"
+        ]
+    },
+    "fermented millet water": {
+        "hidden_names": [
+            "millet kanji"
+        ]
+    },
+    "fermented tamarind water": {
+        "hidden_names": [
+            "sour tamarind water"
+        ]
+    },
+    "rice bran wax": {
+        "hidden_names": [
+            "rice oil wax"
+        ]
+    },
+    "rice milk powder": {
+        "hidden_names": [
+            "dried rice milk"
+        ]
+    },
+    "vetiver root": {
+        "hidden_names": [
+            "khus root"
+        ]
+    },
+    "nagkesar flower": {
+        "hidden_names": [
+            "mesua ferrea"
+        ]
+    },
+    "indian bay berry": {
+        "hidden_names": [
+            "myrica nagi"
+        ]
+    },
+    "barnyard millet flakes": {
+        "hidden_names": [
+            "kuthiraivali flakes"
+        ]
+    },
+    "proso millet flakes": {
+        "hidden_names": [
+            "panivaragu flakes"
+        ]
+    },
+    "yam tuber powder": {
+        "hidden_names": [
+            "suran powder"
+        ]
+    },
+    "elephant foot yam flour": {
+        "hidden_names": [
+            "suran flour"
+        ]
+    },
+    "raw jackfruit powder": {
+        "hidden_names": [
+            "kathal powder"
+        ]
+    },
+    "wood apple pulp": {
+        "hidden_names": [
+            "vilampazham pulp"
+        ]
+    },
+    "karonda fruit": {
+        "hidden_names": [
+            "carissa carandas"
+        ]
+    },
+    "fermented ragi batter": {
+        "hidden_names": [
+            "ragi dosa batter"
+        ]
+    },
+    "fermented palm sap": {
+        "hidden_names": [
+            "neera (fermented)"
+        ]
+    },
+    "palm treacle": {
+        "hidden_names": [
+            "palm honey"
+        ]
+    },
+    "tamarind seed powder": {
+        "hidden_names": [
+            "tamarind kernel powder"
+        ]
+    },
+    "bamboo rice": {
+        "hidden_names": [
+            "moongil arisi"
+        ]
+    },
+    "palmyra sprout flour": {
+        "hidden_names": [
+            "panai kizhangu flour"
+        ]
+    },
+    "sweet flag root": {
+        "hidden_names": [
+            "vasambu"
+        ]
+    },
+    "indian borage leaves": {
+        "hidden_names": [
+            "karpooravalli"
+        ]
+    },
+    "agathi leaves powder": {
+        "hidden_names": [
+            "sesbania powder"
+        ]
+    },
+    "tindora powder": {
+        "hidden_names": [
+            "ivy gourd powder"
+        ]
+    },
+    "jamun seed powder": {
+        "hidden_names": [
+            "black plum seed"
+        ]
+    },
+    "star fruit pulp": {
+        "hidden_names": [
+            "carambola pulp"
+        ]
+    },
+    "water chestnut flour": {
+        "hidden_names": [
+            "singhara flour"
+        ]
+    },
+    "sal seeds": {
+        "hidden_names": [
+            "sal tree seeds"
+        ]
+    },
+    "fermented palm toddy": {
+        "hidden_names": [
+            "kallu (fermented)"
+        ]
+    },
+    "date palm jaggery": {
+        "hidden_names": [
+            "kharik gur"
+        ]
+    },
+    "isabgol husk": {
+        "hidden_names": [
+            "psyllium husk"
+        ]
+    },
+    "kudampuli": {
+        "hidden_names": [
+            "malabar tamarind"
+        ]
+    },
+    "wild turmeric": {
+        "hidden_names": [
+            "kasturi manjal"
+        ]
+    },
+    "indian gooseberry leaves": {
+        "hidden_names": [
+            "amla leaves"
+        ]
+    },
+    "coconut flower nectar": {
+        "hidden_names": [
+            "coconut neera syrup"
+        ]
+    },
+    "red banana powder": {
+        "hidden_names": [
+            "red banana flour"
+        ]
+    },
+    "horse gram sprouts": {
+        "hidden_names": [
+            "sprouted kollu"
+        ]
+    },
+    "jackfruit bulb powder": {
+        "hidden_names": [
+            "jackfruit flesh powder"
+        ]
+    },
+    "neem flower": {
+        "hidden_names": [
+            "veppam poo"
+        ]
+    },
+    "palm sprout flour": {
+        "hidden_names": [
+            "panai kizhangu flour"
+        ]
+    },
+    "indian hog plum": {
+        "hidden_names": [
+            "ambarella fruit"
+        ]
+    },
+    "mahua flower": {
+        "hidden_names": [
+            "madhuca flower"
+        ]
+    },
+    "banyan fig fruit": {
+        "hidden_names": [
+            "aal fruit"
+        ]
+    },
+    "indian fig leaves": {
+        "hidden_names": [
+            "aththi ilai"
+        ]
+    },
+    "drumstick seed powder": {
+        "hidden_names": [
+            "moringa seed powder"
+        ]
+    },
+    "water lily stem": {
+        "hidden_names": [
+            "thamarai thandu"
+        ]
+    },
+    "lotus flower petals": {
+        "hidden_names": [
+            "lotus petals"
+        ]
+    },
+    "cluster fig fruit": {
+        "hidden_names": [
+            "aththi pazham"
+        ]
+    },
+    "indian almond fruit": {
+        "hidden_names": [
+            "nattu badam pazham"
+        ]
+    },
+    "palm fruit pulp": {
+        "hidden_names": [
+            "nungu pulp"
+        ]
+    },
+    "sesbania flowers": {
+        "hidden_names": [
+            "agathi poo"
+        ]
+    },
+    "sal leaf plate powder": {
+        "hidden_names": [
+            "sal leaf residue"
+        ]
+    },
+    "mahua seed oil": {
+        "hidden_names": [
+            "mahua oil"
+        ]
+    },
+    "tendu fruit": {
+        "hidden_names": [
+            "indian persimmon"
+        ]
+    },
+    "kend fruit": {
+        "hidden_names": [
+            "diospyros melonoxylon fruit"
+        ]
+    },
+    "kusum seed oil": {
+        "hidden_names": [
+            "schleichera oil"
+        ]
+    },
+    "seaweed powder": {
+        "hidden_names": [
+            "edible seaweed"
+        ]
+    },
+    "banana pith extract": {
+        "hidden_names": [
+            "banana stem extract"
+        ]
+    },
+    "coconut inflorescence sap": {
+        "hidden_names": [
+            "fresh neera"
+        ]
+    },
+    "malabar spinach leaves": {
+        "hidden_names": [
+            "basella leaves"
+        ]
+    },
+    "colocasia leaves": {
+        "hidden_names": [
+            "arbi leaves"
+        ]
+    },
+    "sweet potato leaves": {
+        "hidden_names": [
+            "sweet potato greens"
+        ]
+    },
+    "job's tears grain": {
+        "hidden_names": [
+            "adlay millet"
+        ]
+    },
+    "foxtail millet flakes": {
+        "hidden_names": [
+            "thinai flakes"
+        ]
+    },
+    "pearl millet flakes": {
+        "hidden_names": [
+            "kambu flakes"
+        ]
+    },
+    "breadfruit pulp": {
+        "hidden_names": [
+            "breadfruit puree"
+        ]
+    },
+    "governor plum": {
+        "hidden_names": [
+            "karonda berry"
+        ]
+    },
+    "indian olive fruit": {
+        "hidden_names": [
+            "jalpai"
+        ]
+    },
+    "purple yam powder": {
+        "hidden_names": [
+            "purple yam flour"
+        ]
+    },
+    "arrowroot tuber powder": {
+        "hidden_names": [
+            "arrowroot flour"
+        ]
+    },
+    "indian cardamom husk": {
+        "hidden_names": [
+            "elaichi husk"
+        ]
+    },
+    "curry leaf stem powder": {
+        "hidden_names": [
+            "curry leaf stem"
+        ]
+    },
+    "betel nut powder": {
+        "hidden_names": [
+            "areca nut powder"
+        ]
+    },
+    "fermented bamboo shoot": {
+        "hidden_names": [
+            "soibum"
+        ]
+    },
+    "fermented fish paste": {
+        "hidden_names": [
+            "ngari style paste"
+        ]
+    },
+    "mahua flower syrup": {
+        "hidden_names": [
+            "mahua sweet syrup"
+        ]
+    },
+    "rice husk ash": {
+        "hidden_names": [
+            "food grade ash"
+        ]
+    },
+    "plant charcoal": {
+        "hidden_names": [
+            "vegetable carbon"
+        ]
+    },
+    "indian rose apple": {
+        "hidden_names": [
+            "water apple"
+        ]
+    },
+    "jungle jalebi fruit": {
+        "hidden_names": [
+            "kodukkapuli"
+        ]
+    },
+    "wood sorrel leaves": {
+        "hidden_names": [
+            "pulichakeerai"
+        ]
+    },
+    "drumstick bark powder": {
+        "hidden_names": [
+            "moringa bark"
+        ]
+    },
+    "palmyra palm fruit pulp": {
+        "hidden_names": [
+            "panai nungu pulp"
+        ]
+    },
+    "indian gooseberry candy base": {
+        "hidden_names": [
+            "amla candy base"
+        ]
+    },
+    "black nightshade berries": {
+        "hidden_names": [
+            "manathakkali berries"
+        ]
+    },
+    "indian pennywort leaves": {
+        "hidden_names": [
+            "vallarai"
+        ]
+    },
+    "bael leaves powder": {
+        "hidden_names": [
+            "vilvam leaves powder"
+        ]
+    },
+    "lotus root powder": {
+        "hidden_names": [
+            "thamarai kizhangu powder"
+        ]
+    },
+    "sugar palm fruit": {
+        "hidden_names": [
+            "toddy palm fruit"
+        ]
+    },
+    "indian water spinach": {
+        "hidden_names": [
+            "vallai keerai"
+        ]
+    },
+    "indian cranberry": {
+        "hidden_names": [
+            "karonda berry"
+        ]
+    },
+    "velvet tamarind": {
+        "hidden_names": [
+            "kodampuli fruit"
+        ]
+    },
+    "forest jackfruit seed flour": {
+        "hidden_names": [
+            "wild jackfruit seed flour"
+        ]
+    },
+    "wild banana stem powder": {
+        "hidden_names": [
+            "forest banana stem"
+        ]
+    },
+    "indian sorrel seeds": {
+        "hidden_names": [
+            "gongura seeds"
+        ]
+    },
+    "fenugreek flower": {
+        "hidden_names": [
+            "vendhaya poo"
+        ]
+    },
+    "wild spinach leaves": {
+        "hidden_names": [
+            "forest spinach"
+        ]
+    },
+    "indian plum": {
+        "hidden_names": [
+            "ber fruit"
+        ]
+    },
+    "indian hog weed greens": {
+        "hidden_names": [
+            "forest greens"
+        ]
+    },
+    "wild sesame seeds": {
+        "hidden_names": [
+            "forest sesame"
+        ]
+    },
+    "indian basil seeds": {
+        "hidden_names": [
+            "sabja seeds"
+        ]
+    },
+    "forest honey": {
+        "hidden_names": [
+            "wild honey"
+        ]
+    },
+    "indian gooseberry bark": {
+        "hidden_names": [
+            "amla bark"
+        ]
+    },
+    "wild date fruit": {
+        "hidden_names": [
+            "khajur jungle"
+        ]
+    },
+    "indian breadfruit": {
+        "hidden_names": [
+            "jeev kadgi"
+        ]
+    },
+    "forest drumstick pods": {
+        "hidden_names": [
+            "wild moringa pods"
+        ]
+    },
+    "indian wild spinach": {
+        "hidden_names": [
+            "forest keerai"
+        ]
+    },
+    "sacred fig fruit": {
+        "hidden_names": [
+            "peepal fruit"
+        ]
+    },
+    "wild bamboo shoot powder": {
+        "hidden_names": [
+            "forest bamboo shoot"
+        ]
+    },
+    "indian laurel fruit": {
+        "hidden_names": [
+            "bay fruit"
+        ]
+    },
+    "wild tamarind seeds": {
+        "hidden_names": [
+            "forest tamarind seeds"
+        ]
+    },
+    "indian water chestnut": {
+        "hidden_names": [
+            "singhara fresh"
+        ]
+    },
+    "indian cork tree flower": {
+        "hidden_names": [
+            "akash neem flower"
+        ]
+    },
+    "forest tamarind pulp": {
+        "hidden_names": [
+            "wild tamarind pulp"
+        ]
+    },
+    "indian mountain yam": {
+        "hidden_names": [
+            "hill suran"
+        ]
+    },
+    "wild gooseberry fruit": {
+        "hidden_names": [
+            "forest amla"
+        ]
+    },
+    "indian soapnut": {
+        "hidden_names": [
+            "reetha (food grade)"
+        ]
+    },
+    "wild colocasia stem": {
+        "hidden_names": [
+            "forest seppankizhangu"
+        ]
+    },
+    "indian tree tomato": {
+        "hidden_names": [
+            "tamarillo"
+        ]
+    },
+    "forest palm sugar": {
+        "hidden_names": [
+            "wild palm jaggery"
+        ]
+    },
+    "indian wild okra": {
+        "hidden_names": [
+            "forest vendakkai"
+        ]
+    },
+    "wild rice grass": {
+        "hidden_names": [
+            "forest paddy grass"
+        ]
+    },
+    "indian cassia leaf": {
+        "hidden_names": [
+            "bay leaf (tej patta)"
+        ]
+    },
+    "black stone flower": {
+        "hidden_names": [
+            "dagad phool"
+        ]
+    },
+    "indian celery leaves": {
+        "hidden_names": [
+            "ajmoda leaves"
+        ]
+    },
+    "indian sweet basil seeds": {
+        "hidden_names": [
+            "sabja tukmaria"
+        ]
+    },
+    "indian coriander root": {
+        "hidden_names": [
+            "coriander root"
+        ]
+    },
+    "indian raspberry": {
+        "hidden_names": [
+            "himalayan raspberry"
+        ]
+    },
+    "wild jamun pulp": {
+        "hidden_names": [
+            "forest jamun"
+        ]
+    },
+    "indian custard apple seed flour": {
+        "hidden_names": [
+            "sitaphal seed flour"
+        ]
+    },
+    "indian hog plum seed": {
+        "hidden_names": [
+            "ambade seed"
+        ]
+    },
+    "wild mango kernel": {
+        "hidden_names": [
+            "forest mango seed"
+        ]
+    },
+    "indian mustard greens": {
+        "hidden_names": [
+            "sarson leaves"
+        ]
+    },
+    "indian amaranth stem": {
+        "hidden_names": [
+            "thandu keerai stem"
+        ]
+    },
+    "indian lotus seed flour": {
+        "hidden_names": [
+            "lotus seed flour"
+        ]
+    },
+    "indian cluster beans seeds": {
+        "hidden_names": [
+            "kothavarangai seeds"
+        ]
+    },
+    "indian fenugreek sprouts": {
+        "hidden_names": [
+            "vendhaya sprouts"
+        ]
+    },
+    "fermented jackfruit seed": {
+        "hidden_names": [
+            "jackfruit seed ferment"
+        ]
+    },
+    "fermented millet gruel": {
+        "hidden_names": [
+            "kambu kanji"
+        ]
+    },
+    "fermented coconut paste": {
+        "hidden_names": [
+            "thengai ferment"
+        ]
+    },
+    "indian palm candy": {
+        "hidden_names": [
+            "panai kalkandu"
+        ]
+    },
+    "indian cane jaggery syrup": {
+        "hidden_names": [
+            "liquid jaggery"
+        ]
+    },
+    "indian mustard oil cake": {
+        "hidden_names": [
+            "mustard oil residue"
+        ]
+    },
+    "indian coconut oil cake": {
+        "hidden_names": [
+            "coconut oil residue"
+        ]
+    },
+    "indian lime shell powder": {
+        "hidden_names": [
+            "calcium lime powder"
+        ]
+    },
+    "indian rice malt": {
+        "hidden_names": [
+            "rice malt extract"
+        ]
+    },
+    "indian buffalo milk powder": {
+        "hidden_names": [
+            "buffalo milk solids"
+        ]
+    },
+    "indian goat milk powder": {
+        "hidden_names": [
+            "goat milk solids"
+        ]
+    },
+    "indian clove leaf": {
+        "hidden_names": [
+            "clove leaf"
+        ]
+    },
+    "indian cinnamon leaf": {
+        "hidden_names": [
+            "dalchini leaf"
+        ]
+    },
+    "indian nutmeg shell": {
+        "hidden_names": [
+            "nutmeg husk"
+        ]
+    },
+    "indian wild pear": {
+        "hidden_names": [
+            "forest pear"
+        ]
+    },
+    "indian sour orange": {
+        "hidden_names": [
+            "narthangai"
+        ]
+    },
+    "indian citron fruit": {
+        "hidden_names": [
+            "nimbu thurunji"
+        ]
+    },
+    "indian longan fruit": {
+        "hidden_names": [
+            "indian longan"
+        ]
+    },
+    "indian taro leaf stem": {
+        "hidden_names": [
+            "seppankizhangu thandu"
+        ]
+    },
+    "indian mustard stem": {
+        "hidden_names": [
+            "kadugu thandu"
+        ]
+    },
+    "indian pumpkin leaves": {
+        "hidden_names": [
+            "poosanikai ilai"
+        ]
+    },
+    "indian bottle gourd seeds": {
+        "hidden_names": [
+            "suraikai seeds"
+        ]
+    },
+    "indian hemp seeds": {
+        "hidden_names": [
+            "hemp seeds (food grade)"
+        ]
+    },
+    "indian teff grain": {
+        "hidden_names": [
+            "teff millet"
+        ]
+    },
+    "indian lupin beans": {
+        "hidden_names": [
+            "lupini beans"
+        ]
+    },
+    "fermented rice malt": {
+        "hidden_names": [
+            "rice malt ferment"
+        ]
+    },
+    "fermented sorghum gruel": {
+        "hidden_names": [
+            "cholam kanji"
+        ]
+    },
+    "indian coconut sugar syrup": {
+        "hidden_names": [
+            "liquid coconut sugar"
+        ]
+    },
+    "indian tamarind fibre": {
+        "hidden_names": [
+            "tamarind fibre"
+        ]
+    },
+    "kodo millet flakes": {
+        "hidden_names": [
+            "varagu flakes"
+        ]
+    },
+    "little millet semolina": {
+        "hidden_names": [
+            "samai rava"
+        ]
+    },
+    "foxtail millet vermicelli": {
+        "hidden_names": [
+            "thinai sevai"
+        ]
+    },
+    "pearl millet bran": {
+        "hidden_names": [
+            "kambu bran"
+        ]
+    },
+    "green gram sprouts powder": {
+        "hidden_names": [
+            "sprouted moong powder"
+        ]
+    },
+    "red lentil flour": {
+        "hidden_names": [
+            "masoor flour"
+        ]
+    },
+    "pigeon pea sprouts": {
+        "hidden_names": [
+            "thuvaram sprouts"
+        ]
+    },
+    "perilla seeds": {
+        "hidden_names": [
+            "bhangeera seeds"
+        ]
+    },
+    "garden cress seeds": {
+        "hidden_names": [
+            "halim seeds"
+        ]
+    },
+    "flaxseed meal": {
+        "hidden_names": [
+            "linseed meal"
+        ]
+    },
+    "indian knotweed stem": {
+        "hidden_names": [
+            "mudakathan thandu"
+        ]
+    },
+    "balloon vine leaves": {
+        "hidden_names": [
+            "mudakathan ilai"
+        ]
+    },
+    "indian purslane leaves": {
+        "hidden_names": [
+            "paruppu keerai"
+        ]
+    },
+    "indian malabar melon": {
+        "hidden_names": [
+            "kachri melon"
+        ]
+    },
+    "indian snake tomato": {
+        "hidden_names": [
+            "kantakari fruit"
+        ]
+    },
+    "indian wild fig": {
+        "hidden_names": [
+            "atti forest fig"
+        ]
+    },
+    "indian indian mulberry fruit": {
+        "hidden_names": [
+            "noni fruit"
+        ]
+    },
+    "indian wild guava": {
+        "hidden_names": [
+            "forest guava"
+        ]
+    },
+    "indian bael seed": {
+        "hidden_names": [
+            "vilvam seed"
+        ]
+    },
+    "indian indian gooseberry seed": {
+        "hidden_names": [
+            "amla seed"
+        ]
+    },
+    "indian water almond": {
+        "hidden_names": [
+            "singhara nut"
+        ]
+    },
+    "indian walnut kernel": {
+        "hidden_names": [
+            "akhrot kernel"
+        ]
+    },
+    "indian sweet neem leaves": {
+        "hidden_names": [
+            "murraya koenigii leaves"
+        ]
+    },
+    "indian brahmi leaves": {
+        "hidden_names": [
+            "bacopa leaves"
+        ]
+    },
+    "indian gotu kola leaves": {
+        "hidden_names": [
+            "vallarai leaves"
+        ]
+    },
+    "indian curry berry": {
+        "hidden_names": [
+            "curry plant berry"
+        ]
+    },
+    "indian banana blossom powder": {
+        "hidden_names": [
+            "vazhaipoo powder"
+        ]
+    },
+    "indian pumpkin blossom": {
+        "hidden_names": [
+            "poosanikai poo"
+        ]
+    },
+    "indian neem blossom powder": {
+        "hidden_names": [
+            "veppam poo powder"
+        ]
+    },
+    "indian wild arrowroot": {
+        "hidden_names": [
+            "koova kizhangu"
+        ]
+    },
+    "indian yam bean": {
+        "hidden_names": [
+            "sankalu"
+        ]
+    },
+    "indian wild taro": {
+        "hidden_names": [
+            "forest seppankizhangu"
+        ]
+    },
+    "fermented millet porridge": {
+        "hidden_names": [
+            "samai kanji"
+        ]
+    },
+    "fermented rice vinegar": {
+        "hidden_names": [
+            "rice vinegar"
+        ]
+    },
+    "fermented palm vinegar": {
+        "hidden_names": [
+            "palm vinegar"
+        ]
+    },
+    "indian date sugar": {
+        "hidden_names": [
+            "khajur sugar"
+        ]
+    },
+    "indian palm sugar powder": {
+        "hidden_names": [
+            "panai sugar powder"
+        ]
+    },
+    "indian coconut blossom sugar": {
+        "hidden_names": [
+            "coconut palm sugar"
+        ]
+    },
+    "indian rice bran oil (cold pressed)": {
+        "hidden_names": [
+            "rice bran oil"
+        ]
+    },
+    "indian sesame oil (cold pressed)": {
+        "hidden_names": [
+            "gingelly oil"
+        ]
+    },
+    "indian tamarind kernel fibre": {
+        "hidden_names": [
+            "tamarind seed fibre"
+        ]
+    },
+    "indian rice starch": {
+        "hidden_names": [
+            "rice starch"
+        ]
+    },
+    "indian tapioca fibre": {
+        "hidden_names": [
+            "cassava fibre"
+        ]
+    },
+    "indian cardamom seed": {
+        "hidden_names": [
+            "elaichi seed"
+        ]
+    },
+    "indian pepper husk": {
+        "hidden_names": [
+            "black pepper husk"
+        ]
+    },
+    "indian coriander seed coat": {
+        "hidden_names": [
+            "dhaniya seed skin"
+        ]
+    },
+    "indian fennel seed powder": {
+        "hidden_names": [
+            "saunf powder"
+        ]
+    },
+    "indian drumstick leaves powder": {
+        "hidden_names": [
+            "murungai ilai powder"
+        ]
+    },
+    "indian sweet potato leaves": {
+        "hidden_names": [
+            "sakkara valli ilai"
+        ]
+    },
+    "indian colocasia leaves powder": {
+        "hidden_names": [
+            "seppankizhangu ilai powder"
+        ]
+    },
+    "indian mustard leaf powder": {
+        "hidden_names": [
+            "sarson leaf powder"
+        ]
+    },
+    "indian fenugreek leaf powder": {
+        "hidden_names": [
+            "kasuri methi powder"
+        ]
+    },
+    "indian jasmine flower extract": {
+        "hidden_names": [
+            "malligai poo extract"
+        ]
+    },
+    "indian rose petal powder": {
+        "hidden_names": [
+            "rose petal powder"
+        ]
+    },
+    "indian screw pine flower": {
+        "hidden_names": [
+            "thazhai poo"
+        ]
+    },
+    "indian flame of the forest flower": {
+        "hidden_names": [
+            "palash flower"
+        ]
+    },
+    "indian jackfruit seed flour": {
+        "hidden_names": [
+            "jackfruit seed flour"
+        ]
+    },
+    "indian mango kernel flour": {
+        "hidden_names": [
+            "mango seed flour"
+        ]
+    },
+    "indian banana stem powder": {
+        "hidden_names": [
+            "vazhai thandu powder"
+        ]
+    },
+    "indian banana pith": {
+        "hidden_names": [
+            "vazhai naru"
+        ]
+    },
+    "indian fig leaf": {
+        "hidden_names": [
+            "aththi ilai"
+        ]
+    },
+    "indian cotton seeds (food grade)": {
+        "hidden_names": [
+            "cotton seed"
+        ]
+    },
+    "indian mahua seed kernel": {
+        "hidden_names": [
+            "mahua kernel"
+        ]
+    },
+    "indian tamarind seed flour": {
+        "hidden_names": [
+            "tamarind seed flour"
+        ]
+    },
+    "indian pumpkin seed powder": {
+        "hidden_names": [
+            "pumpkin seed powder"
+        ]
+    },
+    "indian watermelon seed powder": {
+        "hidden_names": [
+            "watermelon seed powder"
+        ]
+    },
+    "indian elephant foot yam powder": {
+        "hidden_names": [
+            "karunai kizhangu powder"
+        ]
+    },
+    "indian arrowroot flour": {
+        "hidden_names": [
+            "koova flour"
+        ]
+    },
+    "indian sweet potato flour": {
+        "hidden_names": [
+            "sweet potato flour"
+        ]
+    },
+    "fermented ragi malt": {
+        "hidden_names": [
+            "ragi malt ferment"
+        ]
+    },
+    "fermented barley gruel": {
+        "hidden_names": [
+            "barley kanji"
+        ]
+    },
+    "fermented coconut water vinegar": {
+        "hidden_names": [
+            "coconut water vinegar"
+        ]
+    },
+    "indian sugarcane fibre": {
+        "hidden_names": [
+            "sugarcane fibre"
+        ]
+    },
+    "indian palm nectar": {
+        "hidden_names": [
+            "panai thean"
+        ]
+    },
+    "indian coconut nectar": {
+        "hidden_names": [
+            "coconut flower nectar"
+        ]
+    },
+    "indian groundnut oil cake": {
+        "hidden_names": [
+            "peanut oil residue"
+        ]
+    },
+    "indian sesame oil cake": {
+        "hidden_names": [
+            "sesame oil residue"
+        ]
+    },
+    "indian rice protein": {
+        "hidden_names": [
+            "rice protein"
+        ]
+    },
+    "indian pea protein": {
+        "hidden_names": [
+            "pea protein"
+        ]
+    },
+    "indian chickpea protein": {
+        "hidden_names": [
+            "chickpea protein"
+        ]
+    },
+    "indian tamarind leaf": {
+        "hidden_names": [
+            "puliyilai"
+        ]
+    },
+    "indian drumstick flower powder": {
+        "hidden_names": [
+            "murungai poo powder"
+        ]
+    },
+    "indian banana flower stem": {
+        "hidden_names": [
+            "vazhaipoo thandu"
+        ]
+    },
+    "indian pumpkin seed kernel": {
+        "hidden_names": [
+            "poosanikai vithai"
+        ]
+    },
+    "indian bitter gourd seed": {
+        "hidden_names": [
+            "pavakkai vithai"
+        ]
+    },
+    "indian ridge gourd seed": {
+        "hidden_names": [
+            "peerkangai vithai"
+        ]
+    },
+    "indian snake gourd seed": {
+        "hidden_names": [
+            "pudalankai vithai"
+        ]
+    },
+    "indian bottle gourd peel": {
+        "hidden_names": [
+            "suraikai thol"
+        ]
+    },
+    "indian ash gourd peel": {
+        "hidden_names": [
+            "poosanikai thol"
+        ]
+    },
+    "indian raw mango peel": {
+        "hidden_names": [
+            "manga thol"
+        ]
+    },
+    "indian coconut kernel flour": {
+        "hidden_names": [
+            "thengai punnakku flour"
+        ]
+    },
+    "indian cashew apple pulp": {
+        "hidden_names": [
+            "cashew fruit pulp"
+        ]
+    },
+    "indian jackfruit rind": {
+        "hidden_names": [
+            "jackfruit peel"
+        ]
+    },
+    "indian sapota seed": {
+        "hidden_names": [
+            "chikoo seed"
+        ]
+    },
+    "indian papaya seed powder": {
+        "hidden_names": [
+            "papaya seed powder"
+        ]
+    },
+    "indian gooseberry peel": {
+        "hidden_names": [
+            "amla thol"
+        ]
+    },
+    "indian lemon seed": {
+        "hidden_names": [
+            "elumichai vithai"
+        ]
+    },
+    "indian orange seed": {
+        "hidden_names": [
+            "orange vithai"
+        ]
+    },
+    "indian sesame seed coat": {
+        "hidden_names": [
+            "ellu thol"
+        ]
+    },
+    "indian mustard seed coat": {
+        "hidden_names": [
+            "kadugu thol"
+        ]
+    },
+    "indian rice husk fibre": {
+        "hidden_names": [
+            "rice husk fibre"
+        ]
+    },
+    "indian wheat bran fibre": {
+        "hidden_names": [
+            "wheat bran fibre"
+        ]
+    },
+    "indian sorghum malt": {
+        "hidden_names": [
+            "cholam malt"
+        ]
+    },
+    "indian pearl millet malt": {
+        "hidden_names": [
+            "kambu malt"
+        ]
+    },
+    "indian palm fruit seed": {
+        "hidden_names": [
+            "panai vithai"
+        ]
+    },
+    "indian palm kernel flour": {
+        "hidden_names": [
+            "panai kottai flour"
+        ]
+    },
+    "indian turmeric leaf": {
+        "hidden_names": [
+            "manjal ilai"
+        ]
+    },
+    "indian banana leaf powder": {
+        "hidden_names": [
+            "vazhai ilai powder"
+        ]
+    },
+    "indian wild spinach stem": {
+        "hidden_names": [
+            "forest keerai thandu"
+        ]
+    },
+    "indian ivy gourd peel": {
+        "hidden_names": [
+            "kovakkai thol"
+        ]
+    },
+    "indian mango leaf powder": {
+        "hidden_names": [
+            "mango ilai powder"
+        ]
+    },
+    "indian neem tender leaves": {
+        "hidden_names": [
+            "young neem leaves"
+        ]
+    },
+    "indian guava leaf powder": {
+        "hidden_names": [
+            "guava ilai powder"
+        ]
+    },
+    "indian banana stem juice powder": {
+        "hidden_names": [
+            "vazhai thandu juice powder"
+        ]
+    },
+    "indian drumstick pod skin": {
+        "hidden_names": [
+            "murungai thol"
+        ]
+    },
+    "indian ridge gourd skin": {
+        "hidden_names": [
+            "peerkangai thol"
+        ]
+    },
+    "indian snake gourd skin": {
+        "hidden_names": [
+            "pudalankai thol"
+        ]
+    },
+    "indian sweet lime peel": {
+        "hidden_names": [
+            "sathukudi thol"
+        ]
+    },
+    "indian pomegranate peel": {
+        "hidden_names": [
+            "mathulai thol"
+        ]
+    },
+    "indian custard apple peel": {
+        "hidden_names": [
+            "seethapazham thol"
+        ]
+    },
+    "indian jackfruit seed skin": {
+        "hidden_names": [
+            "jackfruit seed skin"
+        ]
+    },
+    "indian tamarind seed coat": {
+        "hidden_names": [
+            "tamarind seed coat"
+        ]
+    },
+    "indian rice leaf": {
+        "hidden_names": [
+            "paddy leaf"
+        ]
+    },
+    "indian wheat grass powder": {
+        "hidden_names": [
+            "wheat grass"
+        ]
+    },
+    "indian coconut husk fibre": {
+        "hidden_names": [
+            "coconut fibre (food grade)"
+        ]
+    },
+    "indian sugarcane bagasse fibre": {
+        "hidden_names": [
+            "sugarcane fibre"
+        ]
+    },
+    "indian palm sprout powder": {
+        "hidden_names": [
+            "panai kizhangu powder"
+        ]
+    },
+    "indian date palm pollen": {
+        "hidden_names": [
+            "palm pollen"
+        ]
+    },
+    "indian lotus seed coat": {
+        "hidden_names": [
+            "lotus seed skin"
+        ]
+    },
+    "indian sesame leaf": {
+        "hidden_names": [
+            "ellu ilai"
+        ]
+    },
+    "indian coriander stem": {
+        "hidden_names": [
+            "kothamalli thandu"
+        ]
+    },
+    "indian mint stem": {
+        "hidden_names": [
+            "pudina thandu"
+        ]
+    },
+    "indian fenugreek stem": {
+        "hidden_names": [
+            "vendhaya thandu"
+        ]
+    },
+    "indian curry leaf stem": {
+        "hidden_names": [
+            "karuveppilai thandu"
+        ]
+    },
+    "indian banana flower nectar": {
+        "hidden_names": [
+            "vazhaipoo nectar"
+        ]
+    },
+    "indian coconut flower pollen": {
+        "hidden_names": [
+            "coconut pollen"
+        ]
+    },
+    "indian palm flower pollen": {
+        "hidden_names": [
+            "panai poo pollen"
+        ]
+    },
+    "indian tomato seed oil": {
+        "hidden_names": [
+            "tomato seed oil"
+        ]
+    },
+    "indian pumpkin seed oil": {
+        "hidden_names": [
+            "pumpkin seed oil"
+        ]
+    },
+    "indian watermelon seed oil": {
+        "hidden_names": [
+            "watermelon seed oil"
+        ]
+    },
+    "indian rice germ": {
+        "hidden_names": [
+            "rice embryo"
+        ]
+    },
+    "indian wheat germ": {
+        "hidden_names": [
+            "wheat embryo"
+        ]
+    },
+    "indian coconut milk powder": {
+        "hidden_names": [
+            "thengai paal powder"
+        ]
+    },
+    "indian almond milk powder": {
+        "hidden_names": [
+            "badam milk powder"
+        ]
+    },
+    "indian tamarind bark": {
+        "hidden_names": [
+            "puliyamaram pattai"
+        ]
+    },
+    "indian neem bark powder": {
+        "hidden_names": [
+            "neem bark"
+        ]
+    },
+    "indian cashew nut skin": {
+        "hidden_names": [
+            "cashew testa"
+        ]
+    },
+    "indian groundnut skin": {
+        "hidden_names": [
+            "peanut skin"
+        ]
+    },
+    "indian rice leaf extract": {
+        "hidden_names": [
+            "paddy leaf extract"
+        ]
+    },
+    "indian sugarcane leaf extract": {
+        "hidden_names": [
+            "sugarcane leaf extract"
+        ]
+    },
+    "indian coconut testa": {
+        "hidden_names": [
+            "brown coconut skin"
+        ]
+    },
+    "indian rice aleurone layer": {
+        "hidden_names": [
+            "rice bran layer"
+        ]
+    },
+    "indian wheat aleurone layer": {
+        "hidden_names": [
+            "wheat bran layer"
+        ]
+    },
+    "indian banana peel flour": {
+        "hidden_names": [
+            "banana peel flour"
+        ]
+    },
+    "indian orange pith": {
+        "hidden_names": [
+            "orange albedo"
+        ]
+    },
+    "indian lemon pith": {
+        "hidden_names": [
+            "lemon albedo"
+        ]
+    },
+    "indian pomegranate aril powder": {
+        "hidden_names": [
+            "pomegranate aril powder"
+        ]
+    },
+    "indian jackfruit latex (food grade)": {
+        "hidden_names": [
+            "jackfruit sap"
+        ]
+    },
+    "indian coconut sugar granules": {
+        "hidden_names": [
+            "coconut sugar granules"
+        ]
+    },
+    "indian palm sugar granules": {
+        "hidden_names": [
+            "palm sugar granules"
+        ]
+    },
+    "indian rice endosperm": {
+        "hidden_names": [
+            "rice core grain"
+        ]
+    },
+    "indian wheat endosperm": {
+        "hidden_names": [
+            "wheat core grain"
+        ]
+    },
+    "indian coconut endosperm": {
+        "hidden_names": [
+            "coconut kernel core"
+        ]
+    },
+    "indian sugarcane juice fibre": {
+        "hidden_names": [
+            "sugarcane juice fibre"
+        ]
+    },
+    "indian banana sap powder": {
+        "hidden_names": [
+            "banana sap"
+        ]
+    },
+    "indian drumstick leaf stem": {
+        "hidden_names": [
+            "moringa leaf stem"
+        ]
+    },
+    "indian tamarind flower": {
+        "hidden_names": [
+            "tamarind blossom"
+        ]
+    },
+    "indian mango blossom": {
+        "hidden_names": [
+            "mango flower"
+        ]
+    },
+    "indian coconut milk skin": {
+        "hidden_names": [
+            "coconut cream skin"
+        ]
+    },
+    "indian rice protein concentrate": {
+        "hidden_names": [
+            "rice protein concentrate"
+        ]
+    },
+    "indian wheat protein concentrate": {
+        "hidden_names": [
+            "wheat protein concentrate"
+        ]
+    },
+    "indian bengal gram hull": {
+        "hidden_names": [
+            "chana husk"
+        ]
+    },
+    "indian green gram hull": {
+        "hidden_names": [
+            "moong husk"
+        ]
+    },
+    "indian black gram hull": {
+        "hidden_names": [
+            "urad husk"
+        ]
+    },
+    "indian palm kernel oil cake": {
+        "hidden_names": [
+            "palm kernel residue"
+        ]
+    },
+    "indian groundnut testa": {
+        "hidden_names": [
+            "peanut red skin"
+        ]
+    },
+    "indian sesame testa": {
+        "hidden_names": [
+            "sesame seed skin"
+        ]
+    },
+    "indian coconut water solids": {
+        "hidden_names": [
+            "dried coconut water solids"
+        ]
+    },
+    "indian rice vinegar mother": {
+        "hidden_names": [
+            "vinegar culture"
+        ]
+    },
+    "indian barley malt extract": {
+        "hidden_names": [
+            "barley malt"
+        ]
+    },
+    "indian ginger peel": {
+        "hidden_names": [
+            "inji thol"
+        ]
+    },
+    "indian turmeric stem": {
+        "hidden_names": [
+            "manjal thandu"
+        ]
+    },
+    "indian drumstick seed coat": {
+        "hidden_names": [
+            "murungai vithai thol"
+        ]
+    },
+    "indian fenugreek seed coat": {
+        "hidden_names": [
+            "vendhaya thol"
+        ]
+    },
+    "indian banana pseudostem fibre": {
+        "hidden_names": [
+            "vazhai thandu fibre"
+        ]
+    },
+    "indian coconut cream solids": {
+        "hidden_names": [
+            "thick coconut cream solids"
+        ]
+    },
+    "indian rice malt solids": {
+        "hidden_names": [
+            "rice malt solids"
+        ]
+    },
+    "indian pearl millet germ": {
+        "hidden_names": [
+            "kambu germ"
+        ]
+    },
+    "indian sorghum germ": {
+        "hidden_names": [
+            "cholam germ"
+        ]
+    },
+    "indian guava seed powder": {
+        "hidden_names": [
+            "guava seed powder"
+        ]
+    },
+    "indian tomato skin powder": {
+        "hidden_names": [
+            "tomato peel powder"
+        ]
+    },
+    "indian coriander leaf fibre": {
+        "hidden_names": [
+            "coriander leaf fibre"
+        ]
+    },
+    "indian mint leaf fibre": {
+        "hidden_names": [
+            "mint leaf fibre"
+        ]
+    },
+    "indian curry leaf fibre": {
+        "hidden_names": [
+            "curry leaf fibre"
+        ]
+    },
+    "indian drumstick pod fibre": {
+        "hidden_names": [
+            "moringa pod fibre"
+        ]
+    },
+    "indian rice malt fibre": {
+        "hidden_names": [
+            "rice malt fibre"
+        ]
+    },
+    "indian barley husk fibre": {
+        "hidden_names": [
+            "barley husk fibre"
+        ]
+    },
+    "indian coconut milk solids": {
+        "hidden_names": [
+            "coconut milk solids"
+        ]
+    },
+    "indian banana leaf fibre": {
+        "hidden_names": [
+            "banana leaf fibre"
+        ]
+    },
+    "indian coriander flower": {
+        "hidden_names": [
+            "coriander blossom"
+        ]
+    },
+    "indian fenugreek flower": {
+        "hidden_names": [
+            "methi flower"
+        ]
+    },
+    "indian mustard flower": {
+        "hidden_names": [
+            "mustard blossom"
+        ]
+    },
+    "indian banana flower nectar powder": {
+        "hidden_names": [
+            "vazhaipoo nectar powder"
+        ]
+    },
+    "indian coconut flower syrup": {
+        "hidden_names": [
+            "coconut blossom syrup"
+        ]
+    },
+    "indian rice leaf fibre": {
+        "hidden_names": [
+            "rice leaf fibre"
+        ]
+    },
+    "indian wheat leaf fibre": {
+        "hidden_names": [
+            "wheat leaf fibre"
+        ]
+    },
+    "indian sorghum leaf fibre": {
+        "hidden_names": [
+            "cholam leaf fibre"
+        ]
+    },
+    "indian bitter gourd leaf": {
+        "hidden_names": [
+            "pavakkai ilai"
+        ]
+    },
+    "indian ridge gourd leaf": {
+        "hidden_names": [
+            "peerkangai ilai"
+        ]
+    },
+    "indian bottle gourd leaf": {
+        "hidden_names": [
+            "suraikai ilai"
+        ]
+    },
+    "indian snake gourd leaf": {
+        "hidden_names": [
+            "pudalankai ilai"
+        ]
+    },
+    "indian drumstick leaf fibre": {
+        "hidden_names": [
+            "moringa leaf fibre"
+        ]
+    },
+    "indian banana stem fibre": {
+        "hidden_names": [
+            "vazhai thandu fibre"
+        ]
+    },
+    "indian jackfruit leaf": {
+        "hidden_names": [
+            "palaa ilai"
+        ]
+    },
+    "indian tamarind tender leaf": {
+        "hidden_names": [
+            "ila puliyilai"
+        ]
+    },
+    "indian curry leaf flower": {
+        "hidden_names": [
+            "curry leaf blossom"
+        ]
+    },
+    "indian coconut flower nectar powder": {
+        "hidden_names": [
+            "coconut blossom powder"
+        ]
+    },
+    "indian rice stem fibre": {
+        "hidden_names": [
+            "paddy stem fibre"
+        ]
+    },
+    "indian wheat stem fibre": {
+        "hidden_names": [
+            "wheat stem fibre"
+        ]
+    },
+    "indian sorghum stem fibre": {
+        "hidden_names": [
+            "cholam stem fibre"
+        ]
+    },
+    "indian pearl millet stem fibre": {
+        "hidden_names": [
+            "kambu stem fibre"
+        ]
+    },
+    "indian coriander leaf juice powder": {
+        "hidden_names": [
+            "coriander juice powder"
+        ]
+    },
+    "indian mint leaf juice powder": {
+        "hidden_names": [
+            "mint juice powder"
+        ]
+    },
+    "indian curry leaf juice powder": {
+        "hidden_names": [
+            "curry leaf juice powder"
+        ]
+    },
+    "indian drumstick leaf juice powder": {
+        "hidden_names": [
+            "moringa juice powder"
+        ]
+    },
+    "indian banana flower fibre": {
+        "hidden_names": [
+            "vazhaipoo fibre"
+        ]
+    },
+    "indian coconut flower fibre": {
+        "hidden_names": [
+            "coconut blossom fibre"
+        ]
+    },
+    "indian rice sprout powder": {
+        "hidden_names": [
+            "sprouted rice powder"
+        ]
+    },
+    "indian wheat sprout powder": {
+        "hidden_names": [
+            "sprouted wheat powder"
+        ]
+    }
+}
