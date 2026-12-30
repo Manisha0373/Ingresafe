@@ -356,18 +356,21 @@ describe('IngreSafe Web Application — 400 Selenium E2E Test Cases', function (
 
     it('TC-037: Settings page renders navigation cards and Logout', async () => {
       await goto('/settings');
+      await driver.wait(until.elementLocated(By.xpath("//button[contains(., 'Logout')]")), 10000);
       const body = await driver.findElement(By.tagName('body')).getText();
       expect(body).to.include('Logout');
     });
 
     it('TC-038: About page renders IngreSafe overview', async () => {
       await goto('/about');
+      await driver.wait(until.elementLocated(By.xpath("//h1[contains(., 'About IngreSafe')]")), 10000);
       const body = await driver.findElement(By.tagName('body')).getText();
       expect(body).to.include('About IngreSafe');
     });
 
     it('TC-039: Premium page renders IngreSafe Premium perks', async () => {
       await goto('/premium');
+      await driver.wait(until.elementLocated(By.xpath("//h1[contains(., 'IngreSafe Premium')]")), 10000);
       const body = await driver.findElement(By.tagName('body')).getText();
       expect(body).to.include('IngreSafe Premium');
     });

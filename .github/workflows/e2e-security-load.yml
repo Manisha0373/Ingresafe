@@ -67,7 +67,7 @@ jobs:
         run: |
           npm ci
           npm run build
-          nohup npm run dev -- --host 127.0.0.1 --port 5173 > vite.log 2>&1 &
+          nohup npm run preview -- --host 127.0.0.1 --port 5173 > vite.log 2>&1 &
           for i in $(seq 1 15); do
             if curl -sf http://127.0.0.1:5173 > /dev/null; then
               echo "Vite is up!"
