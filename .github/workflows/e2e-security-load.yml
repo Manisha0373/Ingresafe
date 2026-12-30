@@ -50,7 +50,16 @@ jobs:
           for i in $(seq 1 30); do nc -z 127.0.0.1 3306 && break || sleep 2; done
           python manage.py migrate
           nohup python manage.py runserver 0.0.0.0:8000 > django.log 2>&1 &
-          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8000/admin/login/ > /dev/null && break || sleep 2; done
+          for i in $(seq 1 15); do
+            if curl -sf http://127.0.0.1:8000/admin/login/ > /dev/null; then
+              echo "Django is up!"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Django failed to start. Logs:"
+          cat django.log
+          exit 1
 
       - name: Build & start React Vite Web App
         working-directory: web-app
@@ -58,7 +67,16 @@ jobs:
           npm ci
           npm run build
           nohup npm run dev -- --host 127.0.0.1 --port 5173 > vite.log 2>&1 &
-          for i in $(seq 1 30); do curl -sf http://127.0.0.1:5173 > /dev/null && break || sleep 2; done
+          for i in $(seq 1 15); do
+            if curl -sf http://127.0.0.1:5173 > /dev/null; then
+              echo "Vite is up!"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Vite failed to start. Logs:"
+          cat vite.log
+          exit 1
 
       - name: Install Node.js E2E test dependencies
         working-directory: tests
@@ -74,7 +92,6 @@ jobs:
 
       - name: Run Vulnerability & Security Test Suite
         working-directory: tests
-        if: ${{ !cancelled() }}
         env:
           WEB_BASE_URL: http://127.0.0.1:5173
           API_BASE_URL: http://127.0.0.1:8000/api
@@ -82,7 +99,6 @@ jobs:
 
       - name: Run Load Test Suite (Autocannon)
         working-directory: tests
-        if: ${{ !cancelled() }}
         env:
           WEB_BASE_URL: http://127.0.0.1:5173
           API_BASE_URL: http://127.0.0.1:8000/api
@@ -139,7 +155,16 @@ jobs:
           for i in $(seq 1 30); do nc -z 127.0.0.1 3306 && break || sleep 2; done
           python manage.py migrate
           nohup python manage.py runserver 0.0.0.0:8000 > django.log 2>&1 &
-          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8000/admin/login/ > /dev/null && break || sleep 2; done
+          for i in $(seq 1 15); do
+            if curl -sf http://127.0.0.1:8000/admin/login/ > /dev/null; then
+              echo "Django is up!"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Django failed to start. Logs:"
+          cat django.log
+          exit 1
 
       - name: Set up Node.js 22 & Appium 2
         uses: actions/setup-node@v4
