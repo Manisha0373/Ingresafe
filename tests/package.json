@@ -1,0 +1,24 @@
+{
+  "name": "ingresafe-e2e-suite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "400 Web E2E (Selenium), 400 Android E2E (Appium), Vulnerability, and Load tests for IngreSafe",
+  "scripts": {
+    "test:web": "mocha web/web.e2e.test.mjs --timeout 60000 --reporter mochawesome --reporter-options reportDir=reports/web,reportFilename=web-e2e-report,quiet=true",
+    "test:android": "mocha android/android.e2e.test.mjs --timeout 90000 --reporter mochawesome --reporter-options reportDir=reports/android,reportFilename=android-e2e-report,quiet=true",
+    "test:security": "mocha security/vulnerability.test.mjs --timeout 60000 --reporter mochawesome --reporter-options reportDir=reports/security,reportFilename=vulnerability-report,quiet=true",
+    "test:load": "node load/load.test.mjs",
+    "test:all-web": "npm run test:web && npm run test:security && npm run test:load"
+  },
+  "dependencies": {
+    "autocannon": "^8.0.0",
+    "axios": "^1.8.4",
+    "chai": "^5.2.0",
+    "dotenv": "^16.4.7",
+    "mocha": "^11.1.0",
+    "mochawesome": "^7.1.3",
+    "selenium-webdriver": "^4.30.0",
+    "webdriverio": "^9.12.0"
+  }
+}

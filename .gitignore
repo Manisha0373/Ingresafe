@@ -15,3 +15,5 @@ local.properties
 # Environment & local DB
 .env
 db.sqlite3
+tests/reports/
+
