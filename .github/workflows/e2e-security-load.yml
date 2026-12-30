@@ -21,7 +21,7 @@ jobs:
         ports:
           - 3306:3306
         options: >-
-          --health-cmd="mysqladmin ping -h localhost -pRootPass@123"
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -pRootPass@123"
           --health-interval=10s
           --health-timeout=5s
           --health-retries=5
@@ -43,13 +43,14 @@ jobs:
       - name: Install system libs & start Django backend
         working-directory: AndroidBackend/backend
         run: |
-          sudo apt-get update && sudo apt-get install -y default-libmysqlclient-dev pkg-config
+          sudo apt-get update && sudo apt-get install -y build-essential python3-dev default-libmysqlclient-dev pkg-config netcat-openbsd
           python -m pip install --upgrade pip
           pip install django djangorestframework djangorestframework-simplejwt mysqlclient joblib scikit-learn numpy pillow
           sed -i "s/'HOST': 'localhost'/'HOST': '127.0.0.1'/" backend/settings.py
+          for i in $(seq 1 30); do nc -z 127.0.0.1 3306 && break || sleep 2; done
           python manage.py migrate
           nohup python manage.py runserver 0.0.0.0:8000 > django.log 2>&1 &
-          sleep 5
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8000/admin/login/ > /dev/null && break || sleep 2; done
 
       - name: Build & start React Vite Web App
         working-directory: web-app
@@ -57,7 +58,7 @@ jobs:
           npm ci
           npm run build
           nohup npm run dev -- --host 127.0.0.1 --port 5173 > vite.log 2>&1 &
-          sleep 5
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:5173 > /dev/null && break || sleep 2; done
 
       - name: Install Node.js E2E test dependencies
         working-directory: tests
@@ -73,7 +74,7 @@ jobs:
 
       - name: Run Vulnerability & Security Test Suite
         working-directory: tests
-        if: always()
+        if: ${{ !cancelled() }}
         env:
           WEB_BASE_URL: http://127.0.0.1:5173
           API_BASE_URL: http://127.0.0.1:8000/api
@@ -81,7 +82,7 @@ jobs:
 
       - name: Run Load Test Suite (Autocannon)
         working-directory: tests
-        if: always()
+        if: ${{ !cancelled() }}
         env:
           WEB_BASE_URL: http://127.0.0.1:5173
           API_BASE_URL: http://127.0.0.1:8000/api
@@ -108,7 +109,7 @@ jobs:
         ports:
           - 3306:3306
         options: >-
-          --health-cmd="mysqladmin ping -h localhost -pRootPass@123"
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -pRootPass@123"
           --health-interval=10s
           --health-timeout=5s
           --health-retries=5
@@ -131,12 +132,14 @@ jobs:
       - name: Start Django backend
         working-directory: AndroidBackend/backend
         run: |
-          sudo apt-get update && sudo apt-get install -y default-libmysqlclient-dev pkg-config
+          sudo apt-get update && sudo apt-get install -y build-essential python3-dev default-libmysqlclient-dev pkg-config netcat-openbsd
+          python -m pip install --upgrade pip
           pip install django djangorestframework djangorestframework-simplejwt mysqlclient joblib scikit-learn numpy pillow
           sed -i "s/'HOST': 'localhost'/'HOST': '127.0.0.1'/" backend/settings.py
+          for i in $(seq 1 30); do nc -z 127.0.0.1 3306 && break || sleep 2; done
           python manage.py migrate
           nohup python manage.py runserver 0.0.0.0:8000 > django.log 2>&1 &
-          sleep 5
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8000/admin/login/ > /dev/null && break || sleep 2; done
 
       - name: Set up Node.js 22 & Appium 2
         uses: actions/setup-node@v4
