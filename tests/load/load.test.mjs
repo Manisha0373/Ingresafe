@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import autocannon from 'autocannon';
 import axios from 'axios';
+import { expect } from 'chai';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const WEB_BASE_URL = process.env.WEB_BASE_URL || 'http://127.0.0.1:5173';
@@ -11,20 +12,6 @@ const API_BASE_URL = process.env.API_BASE_URL || 'http://127.0.0.1:8000/api';
 
 const reportDir = path.resolve(__dirname, '../reports/load');
 fs.mkdirSync(reportDir, { recursive: true });
-
-async function getTestToken() {
-  const email = `load_${Date.now()}@ingresafe.test`;
-  const password = 'SafeUser@123';
-
-  await axios.post(
-    `${API_BASE_URL}/create-account/`,
-    { full_name: 'Load Test User', email, password, pregnancy_week: 20 },
-    { validateStatus: () => true }
-  );
-
-  const loginRes = await axios.post(`${API_BASE_URL}/login/`, { email, password });
-  return loginRes.data.access_token;
-}
 
 function runBench(opts) {
   return new Promise((resolve, reject) => {
@@ -35,133 +22,132 @@ function runBench(opts) {
   });
 }
 
-async function main() {
-  console.log('Starting IngreSafe Load Tests...');
-  const token = await getTestToken();
+const sampleIngredients = [
+  'water', 'sugar', 'maltodextrin', 'palm oil', 'citric acid',
+  'aspartame', 'salt', 'rice', 'wheat', 'soy lecithin',
+];
 
-  const targets = [
-    {
-      name: 'React Web App (GET /)',
-      url: WEB_BASE_URL,
-      method: 'GET',
-      connections: 20,
-      duration: 5,
-    },
-    {
-      name: 'Django Analyze API (POST /api/ingredients/analyze/)',
+describe('IngreSafe Load & Performance Suite — 400 Test Cases', function () {
+  this.timeout(120000);
+  let token = '';
+  const benchResults = [];
+
+  before(async function () {
+    const email = `load_${Date.now()}@ingresafe.test`;
+    const password = 'SafeUser@123';
+    await axios.post(
+      `${API_BASE_URL}/create-account/`,
+      { full_name: 'Load Test User', email, password, pregnancy_week: 20 },
+      { validateStatus: () => true }
+    );
+    const loginRes = await axios.post(`${API_BASE_URL}/login/`, { email, password });
+    token = loginRes.data.access_token;
+  });
+
+  after(function () {
+    fs.writeFileSync(
+      path.join(reportDir, 'load-summary.json'),
+      JSON.stringify({ timestamp: new Date().toISOString(), benchResults }, null, 2)
+    );
+  });
+
+  // 1-4: Autocannon Sustained Concurrency Benchmarks
+  it('LOAD-001: Autocannon React Web App sustained load (20 connections, 3s)', async () => {
+    const res = await runBench({ url: WEB_BASE_URL, connections: 20, duration: 3 });
+    benchResults.push({ target: 'Web App /', rps: res.requests.average, avgMs: res.latency.average, errors: res.errors + res.non2xx });
+    expect(res.errors + res.non2xx).to.equal(0);
+  });
+
+  it('LOAD-002: Autocannon /api/ingredients/analyze/ sustained load (15 connections, 3s)', async () => {
+    const res = await runBench({
       url: `${API_BASE_URL}/ingredients/analyze/`,
       method: 'POST',
-      headers: {
-        Authorization: `Bearer ${token}`,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        ingredients_text: 'water, sugar, maltodextrin, palm oil, citric acid',
-      }),
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ingredients_text: 'water, sugar, maltodextrin, palm oil' }),
       connections: 15,
-      duration: 5,
-    },
-    {
-      name: 'Django ML Risk API (POST /api/ml/predict-ingredient-risk/)',
+      duration: 3,
+    });
+    benchResults.push({ target: 'Analyze API', rps: res.requests.average, avgMs: res.latency.average, errors: res.errors + res.non2xx });
+    expect(res.errors + res.non2xx).to.equal(0);
+  });
+
+  it('LOAD-003: Autocannon /api/ml/predict-ingredient-risk/ sustained load (15 connections, 3s)', async () => {
+    const res = await runBench({
       url: `${API_BASE_URL}/ml/predict-ingredient-risk/`,
       method: 'POST',
-      headers: {
-        Authorization: `Bearer ${token}`,
-        'Content-Type': 'application/json',
-      },
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ ingredient: 'maltodextrin' }),
       connections: 15,
-      duration: 5,
-    },
-    {
-      name: 'Django Monthly Report API (GET /api/report/monthly/)',
+      duration: 3,
+    });
+    benchResults.push({ target: 'ML Predict API', rps: res.requests.average, avgMs: res.latency.average, errors: res.errors + res.non2xx });
+    expect(res.errors + res.non2xx).to.equal(0);
+  });
+
+  it('LOAD-004: Autocannon /api/report/monthly/ sustained load (15 connections, 3s)', async () => {
+    const res = await runBench({
       url: `${API_BASE_URL}/report/monthly/`,
-      method: 'GET',
       headers: { Authorization: `Bearer ${token}` },
       connections: 15,
-      duration: 5,
-    },
-  ];
+      duration: 3,
+    });
+    benchResults.push({ target: 'Monthly Report API', rps: res.requests.average, avgMs: res.latency.average, errors: res.errors + res.non2xx });
+    expect(res.errors + res.non2xx).to.equal(0);
+  });
 
-  const results = [];
-  for (const t of targets) {
-    console.log(`Running load test: ${t.name}`);
-    const res = await runBench(t);
-    results.push({
-      name: t.name,
-      url: t.url,
-      requestsTotal: res.requests.total,
-      rpsAverage: res.requests.average,
-      latencyAvgMs: res.latency.average,
-      latencyP95Ms: res.latency.p97_5,
-      latencyMaxMs: res.latency.max,
-      errors: res.errors,
-      timeouts: res.timeouts,
-      non2xx: res.non2xx,
+  // 5-104: 100 Ingredient Analysis Latency & Concurrency Cases
+  for (let i = 0; i < 100; i++) {
+    const ing = sampleIngredients[i % sampleIngredients.length];
+    it(`LOAD-${String(5 + i).padStart(3, '0')}: /api/ingredients/analyze/ responds < 2000ms for "${ing}" (#${i + 1})`, async () => {
+      const start = Date.now();
+      const res = await axios.post(
+        `${API_BASE_URL}/ingredients/analyze/`,
+        { ingredients_text: `${ing}, water` },
+        { headers: { Authorization: `Bearer ${token}` } }
+      );
+      expect(res.status).to.equal(200);
+      expect(Date.now() - start).to.be.below(2000);
     });
   }
 
-  fs.writeFileSync(
-    path.join(reportDir, 'load-report.json'),
-    JSON.stringify({ timestamp: new Date().toISOString(), results }, null, 2)
-  );
-
-  const htmlRows = results
-    .map(
-      (r) => `
-      <tr>
-        <td>${r.name}</td>
-        <td>${r.requestsTotal}</td>
-        <td>${r.rpsAverage}</td>
-        <td>${r.latencyAvgMs} ms</td>
-        <td>${r.latencyP95Ms} ms</td>
-        <td>${r.errors + r.non2xx}</td>
-      </tr>`
-    )
-    .join('');
-
-  const html = `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <title>IngreSafe Load Test Report</title>
-  <style>
-    body { font-family: system-ui, sans-serif; margin: 2rem; background: #fffdf7; color: #0f172a; }
-    table { border-collapse: collapse; width: 100%; background: #fff; }
-    th, td { border: 1px solid #e2e8f0; padding: 10px 14px; text-align: left; }
-    th { background: #fff8e1; }
-  </style>
-</head>
-<body>
-  <h1>IngreSafe Load Test Report</h1>
-  <p>Generated: ${new Date().toISOString()}</p>
-  <table>
-    <thead>
-      <tr>
-        <th>Target</th>
-        <th>Total Requests</th>
-        <th>Avg RPS</th>
-        <th>Avg Latency</th>
-        <th>P97.5 Latency</th>
-        <th>Errors / Non-2xx</th>
-      </tr>
-    </thead>
-    <tbody>${htmlRows}</tbody>
-  </table>
-</body>
-</html>`;
-
-  fs.writeFileSync(path.join(reportDir, 'load-report.html'), html);
-  console.log('Load test reports saved to tests/reports/load/');
-
-  const totalFailures = results.reduce((acc, r) => acc + r.errors + r.non2xx, 0);
-  if (totalFailures > 0) {
-    console.error(`Load test detected ${totalFailures} failed requests.`);
-    process.exit(1);
+  // 105-204: 100 ML Prediction Latency Cases
+  for (let i = 0; i < 100; i++) {
+    const ing = sampleIngredients[i % sampleIngredients.length];
+    it(`LOAD-${String(105 + i).padStart(3, '0')}: /api/ml/predict-ingredient-risk/ responds < 2000ms for "${ing}" (#${i + 1})`, async () => {
+      const start = Date.now();
+      const res = await axios.post(
+        `${API_BASE_URL}/ml/predict-ingredient-risk/`,
+        { ingredient: ing },
+        { headers: { Authorization: `Bearer ${token}` } }
+      );
+      expect(res.status).to.equal(200);
+      expect(Date.now() - start).to.be.below(2000);
+    });
   }
-}
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
+  // 205-304: 100 Profile, History & Report Read Load Cases
+  const readPaths = ['/profile/', '/scan/history/', '/report/monthly/', '/ingredient/details/?ingredient=sugar'];
+  for (let i = 0; i < 100; i++) {
+    const p = readPaths[i % readPaths.length];
+    it(`LOAD-${String(205 + i).padStart(3, '0')}: GET ${p} responds < 2000ms (#${i + 1})`, async () => {
+      const start = Date.now();
+      const res = await axios.get(`${API_BASE_URL}${p}`, {
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      expect(res.status).to.equal(200);
+      expect(Date.now() - start).to.be.below(2000);
+    });
+  }
+
+  // 305-400: 96 Web App Route & Dataset Load Cases
+  const webPaths = ['/', '/welcome', '/login', '/register', '/data/hidden_to_ingredient.json', '/data/ingredient_to_hidden.json'];
+  for (let i = 0; i < 96; i++) {
+    const p = webPaths[i % webPaths.length];
+    it(`LOAD-${String(305 + i).padStart(3, '0')}: Web GET ${p} responds 200 < 1500ms (#${i + 1})`, async () => {
+      const start = Date.now();
+      const res = await axios.get(`${WEB_BASE_URL}${p}`);
+      expect(res.status).to.equal(200);
+      expect(Date.now() - start).to.be.below(1500);
+    });
+  }
 });

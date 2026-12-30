@@ -8,7 +8,7 @@
     "test:web": "mocha web/web.e2e.test.mjs --timeout 60000 --reporter mochawesome --reporter-options reportDir=reports/web,reportFilename=web-e2e-report,quiet=true",
     "test:android": "mocha android/android.e2e.test.mjs --timeout 90000 --reporter mochawesome --reporter-options reportDir=reports/android,reportFilename=android-e2e-report,quiet=true",
     "test:security": "mocha security/vulnerability.test.mjs --timeout 60000 --reporter mochawesome --reporter-options reportDir=reports/security,reportFilename=vulnerability-report,quiet=true",
-    "test:load": "node load/load.test.mjs",
+    "test:load": "mocha load/load.test.mjs --timeout 120000 --reporter mochawesome --reporter-options reportDir=reports/load,reportFilename=load-report,quiet=true",
     "test:all-web": "npm run test:web && npm run test:security && npm run test:load"
   },
   "dependencies": {

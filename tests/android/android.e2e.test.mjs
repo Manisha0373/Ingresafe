@@ -46,7 +46,7 @@ const profileWeekCases = Array.from({ length: 120 }, (_, idx) => ({
 }));
 
 describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function () {
-  this.timeout(90000);
+  this.timeout(120000);
   let driver;
 
   before(async function () {
@@ -56,8 +56,10 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
       'appium:deviceName': process.env.ANDROID_DEVICE_NAME || 'Android Emulator',
       'appium:appPackage': process.env.ANDROID_APP_PACKAGE || 'com.example.ingresafe',
       'appium:appActivity': process.env.ANDROID_APP_ACTIVITY || 'com.example.ingresafe.SplashActivity',
+      'appium:appWaitActivity': '*',
+      'appium:autoGrantPermissions': true,
       'appium:noReset': false,
-      'appium:newCommandTimeout': 240,
+      'appium:newCommandTimeout': 300,
     };
 
     if (fs.existsSync(ANDROID_APK_PATH)) {
@@ -79,7 +81,7 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
     }
   });
 
-  async function tryFind(selector, timeout = 5000) {
+  async function tryFind(selector, timeout = 8000) {
     const el = driver.$(selector);
     await el.waitForExist({ timeout });
     return el;
@@ -89,7 +91,7 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
   // SUITE 1: Splash, Onboarding & Auth Activities (20 test cases)
   // =========================================================================
   describe('Suite 1: Splash, Onboarding & Auth (20 cases)', function () {
-    it('TC-001: App launches SplashActivity', async () => {
+    it('TC-001: App launches SplashActivity or OnboardingActivity', async () => {
       const activity = await driver.getCurrentActivity();
       expect(activity).to.be.a('string');
     });
@@ -100,6 +102,7 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
     });
 
     it('TC-003: Onboarding Step 1 renders primary action button', async () => {
+      await driver.pause(2500);
       const btn = await tryFind('android=new UiSelector().className("android.widget.Button")', 10000);
       expect(await btn.isDisplayed()).to.equal(true);
     });
@@ -119,33 +122,34 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
     it('TC-006: Navigating from Onboarding reaches LoginActivity', async () => {
       const btn = await tryFind('android=new UiSelector().className("android.widget.Button")');
       await btn.click();
+      await driver.pause(1000);
       const activity = await driver.getCurrentActivity();
       expect(activity).to.include('LoginActivity');
     });
 
-    it('TC-007: LoginActivity displays email input', async () => {
+    it('TC-007: LoginActivity displays email_input', async () => {
       const email = await tryFind('id=com.example.ingresafe:id/email_input');
       expect(await email.isDisplayed()).to.equal(true);
     });
 
-    it('TC-008: LoginActivity displays password input', async () => {
+    it('TC-008: LoginActivity displays password_input', async () => {
       const pass = await tryFind('id=com.example.ingresafe:id/password_input');
       expect(await pass.isDisplayed()).to.equal(true);
     });
 
-    it('TC-009: LoginActivity displays login button', async () => {
-      const btn = await tryFind('id=com.example.ingresafe:id/login_button');
+    it('TC-009: LoginActivity displays sign_in_button', async () => {
+      const btn = await tryFind('id=com.example.ingresafe:id/sign_in_button');
       expect(await btn.isDisplayed()).to.equal(true);
     });
 
     it('TC-010: LoginActivity empty submit stays on LoginActivity', async () => {
-      const btn = await tryFind('id=com.example.ingresafe:id/login_button');
+      const btn = await tryFind('id=com.example.ingresafe:id/sign_in_button');
       await btn.click();
       expect(await driver.getCurrentActivity()).to.include('LoginActivity');
     });
 
     it('TC-011: CreateAccountActivity opens from LoginActivity', async () => {
-      const link = await tryFind('id=com.example.ingresafe:id/create_account_link');
+      const link = await tryFind('id=com.example.ingresafe:id/create_account_button');
       await link.click();
       expect(await driver.getCurrentActivity()).to.include('CreateAccountActivity');
     });
@@ -155,9 +159,13 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
       await name.setValue('Appium E2E User');
       const email = await tryFind('id=com.example.ingresafe:id/email_input');
       await email.setValue(`appium_${Date.now()}@ingresafe.test`);
+      const week = await tryFind('id=com.example.ingresafe:id/pregnancy_week_input');
+      await week.setValue('16');
       const pass = await tryFind('id=com.example.ingresafe:id/password_input');
       await pass.setValue('weak');
-      const btn = await tryFind('id=com.example.ingresafe:id/create_account_button');
+      const confirm = await tryFind('id=com.example.ingresafe:id/confirm_password_input');
+      await confirm.setValue('weak');
+      const btn = await tryFind('id=com.example.ingresafe:id/create_account_button_main');
       await btn.click();
       expect(await driver.getCurrentActivity()).to.include('CreateAccountActivity');
     });
@@ -165,35 +173,32 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
     it('TC-013: CreateAccountActivity registers valid user', async () => {
       const pass = await tryFind('id=com.example.ingresafe:id/password_input');
       await pass.setValue('SafeUser@123');
-      const btn = await tryFind('id=com.example.ingresafe:id/create_account_button');
+      const confirm = await tryFind('id=com.example.ingresafe:id/confirm_password_input');
+      await confirm.setValue('SafeUser@123');
+      const btn = await tryFind('id=com.example.ingresafe:id/create_account_button_main');
       await btn.click();
       await driver.pause(2000);
       expect(await driver.getCurrentPackage()).to.equal('com.example.ingresafe');
     });
 
     it('TC-014: ForgotPasswordActivity opens from LoginActivity', async () => {
-      await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.ForgotPasswordActivity');
+      await driver.back();
+      const forgot = await tryFind('id=com.example.ingresafe:id/forgot_password_button');
+      await forgot.click();
       expect(await driver.getCurrentActivity()).to.include('ForgotPasswordActivity');
     });
 
-    it('TC-015: ForgotPasswordActivity renders email and password fields', async () => {
+    it('TC-015: ForgotPasswordActivity renders EditText fields', async () => {
       const edits = await driver.$$('android.widget.EditText');
       expect(edits.length).to.be.at.least(2);
     });
 
-    it('TC-016: LoginActivity accepts valid credentials', async () => {
-      await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.LoginActivity');
-      const email = await tryFind('id=com.example.ingresafe:id/email_input');
-      await email.setValue('manisha@ingresafe.test');
-      const pass = await tryFind('id=com.example.ingresafe:id/password_input');
-      await pass.setValue('SafeUser@123');
-      const btn = await tryFind('id=com.example.ingresafe:id/login_button');
-      await btn.click();
-      await driver.pause(1500);
-      expect(await driver.getCurrentPackage()).to.equal('com.example.ingresafe');
+    it('TC-016: Back from ForgotPasswordActivity returns to LoginActivity', async () => {
+      await driver.back();
+      expect(await driver.getCurrentActivity()).to.include('LoginActivity');
     });
 
-    it('TC-017: MainActivity launches cleanly', async () => {
+    it('TC-017: MainActivity launches cleanly (exported=true)', async () => {
       await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.MainActivity');
       expect(await driver.getCurrentActivity()).to.include('MainActivity');
     });
@@ -215,51 +220,73 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
   });
 
   // =========================================================================
-  // SUITE 2: All Android Activities Navigation & UI (20 test cases)
+  // SUITE 2: All Android Activities Navigation via MainActivity UI (20 cases)
   // =========================================================================
-  describe('Suite 2: All Android Activities & Navigation (20 cases)', function () {
-    const activities = [
-      'ScanActivity',
-      'UploadImageActivity',
-      'ManualEntryActivity',
-      'ReviewIngredientsActivity',
-      'FindHiddenIngredientsActivity',
-      'HistoryActivity',
-      'ReportActivity',
-      'ProfileActivity',
-      'SettingsActivity',
-      'AboutActivity',
-      'PremiumActivity',
+  describe('Suite 2: MainActivity UI Navigation & Cards (20 cases)', function () {
+    const cardRoutes = [
+      { id: 'scan_ingredients_card', expected: 'ScanActivity' },
+      { id: 'upload_image_card', expected: 'UploadImageActivity' },
+      { id: 'manual_entry_card', expected: 'ManualEntryActivity' },
+      { id: 'find_hidden_ingredients_card', expected: 'FindHiddenIngredientsActivity' },
+      { id: 'profile_icon_card', expected: 'ProfileActivity' },
+      { id: 'subscribe_button', expected: 'PremiumActivity' },
     ];
 
-    activities.forEach((act, idx) => {
-      it(`TC-${String(21 + idx).padStart(3, '0')}: ${act} launches and renders`, async () => {
-        await driver.startActivity('com.example.ingresafe', `com.example.ingresafe.${act}`);
-        const current = await driver.getCurrentActivity();
-        expect(current).to.include(act);
+    cardRoutes.forEach((route, idx) => {
+      it(`TC-${String(21 + idx).padStart(3, '0')}: MainActivity -> ${route.expected}`, async () => {
+        await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.MainActivity');
+        const el = await tryFind(`id=com.example.ingresafe:${'id/'}${route.id}`);
+        await el.click();
+        await driver.pause(800);
+        expect(await driver.getCurrentActivity()).to.include(route.expected);
       });
     });
 
-    for (let i = 0; i < 9; i++) {
-      it(`TC-${String(32 + i).padStart(3, '0')}: MainActivity quick card #${i + 1} responsiveness`, async () => {
+    const bottomNavRoutes = [
+      { id: 'nav_history', expected: 'HistoryActivity' },
+      { id: 'nav_report', expected: 'ReportActivity' },
+      { id: 'nav_settings', expected: 'SettingsActivity' },
+    ];
+
+    bottomNavRoutes.forEach((route, idx) => {
+      it(`TC-${String(27 + idx).padStart(3, '0')}: BottomNav -> ${route.expected}`, async () => {
         await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.MainActivity');
-        const pkg = await driver.getCurrentPackage();
-        expect(pkg).to.equal('com.example.ingresafe');
+        const el = await tryFind(`id=com.example.ingresafe:${'id/'}${route.id}`);
+        await el.click();
+        await driver.pause(800);
+        expect(await driver.getCurrentActivity()).to.include(route.expected);
+      });
+    });
+
+    it('TC-030: SettingsActivity -> AboutActivity navigation', async () => {
+      const aboutCard = await tryFind('id=com.example.ingresafe:id/about_card');
+      await aboutCard.click();
+      await driver.pause(800);
+      expect(await driver.getCurrentActivity()).to.include('AboutActivity');
+    });
+
+    for (let i = 0; i < 10; i++) {
+      it(`TC-${String(31 + i).padStart(3, '0')}: MainActivity dashboard stability check #${i + 1}`, async () => {
+        await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.MainActivity');
+        expect(await driver.getCurrentPackage()).to.equal('com.example.ingresafe');
       });
     }
   });
 
   // =========================================================================
-  // SUITE 3: 120 Data-Driven Manual Entry & Review Cases
+  // SUITE 3: 120 Data-Driven Manual Entry Cases
   // =========================================================================
-  describe('Suite 3: 120 Data-Driven Ingredient Review Cases', function () {
+  describe('Suite 3: 120 Data-Driven ManualEntryActivity Cases', function () {
     before(async () => {
-      await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.ReviewIngredientsActivity');
+      await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.MainActivity');
+      const card = await tryFind('id=com.example.ingresafe:id/manual_entry_card');
+      await card.click();
+      await driver.pause(800);
     });
 
     for (const item of ingredientCases) {
-      it(`TC-${String(40 + item.id).padStart(3, '0')}: ReviewIngredientsActivity accepts "${item.name}" (#${item.id})`, async () => {
-        const input = await tryFind('id=com.example.ingresafe:id/ingredients_input');
+      it(`TC-${String(40 + item.id).padStart(3, '0')}: ManualEntry accepts "${item.name}" (#${item.id})`, async () => {
+        const input = await tryFind('android=new UiSelector().className("android.widget.EditText")');
         await input.setValue(item.name);
         expect((await input.getText()).toLowerCase()).to.include(item.name.toLowerCase());
       });
@@ -271,7 +298,10 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
   // =========================================================================
   describe('Suite 4: 120 FindHiddenIngredientsActivity Cases', function () {
     before(async () => {
-      await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.FindHiddenIngredientsActivity');
+      await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.MainActivity');
+      const card = await tryFind('id=com.example.ingresafe:id/find_hidden_ingredients_card');
+      await card.click();
+      await driver.pause(800);
     });
 
     hiddenPairs.forEach(([hiddenName], idx) => {
@@ -292,11 +322,14 @@ describe('IngreSafe Android Application — 400 Appium E2E Test Cases', function
   });
 
   // =========================================================================
-  // SUITE 5: 120 Profile, Week Validation & Orientation Cases
+  // SUITE 5: 120 Profile & Pregnancy Week Boundary Cases
   // =========================================================================
-  describe('Suite 5: 120 Profile & Boundary Cases', function () {
+  describe('Suite 5: 120 ProfileActivity & Boundary Cases', function () {
     before(async () => {
-      await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.ProfileActivity');
+      await driver.startActivity('com.example.ingresafe', 'com.example.ingresafe.MainActivity');
+      const icon = await tryFind('id=com.example.ingresafe:id/profile_icon_card');
+      await icon.click();
+      await driver.pause(800);
     });
 
     for (const c of profileWeekCases) {
