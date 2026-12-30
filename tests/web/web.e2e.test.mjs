@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { expect } from 'chai';
-import { Builder, By, until } from 'selenium-webdriver';
+import { Builder, By, Key, until } from 'selenium-webdriver';
 import chrome from 'selenium-webdriver/chrome.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -73,6 +73,12 @@ describe('IngreSafe Web Application — 400 Selenium E2E Test Cases', function (
   async function goto(route) {
     await driver.get(`${WEB_BASE_URL}${route}`);
     await driver.wait(until.elementLocated(By.css('#root')), 10000);
+  }
+
+  async function clearAndType(el, value) {
+    await el.click();
+    await el.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE);
+    await el.sendKeys(value);
   }
 
   // =========================================================================
@@ -386,8 +392,7 @@ describe('IngreSafe Web Application — 400 Selenium E2E Test Cases', function (
           await goto('/scan?tab=manual');
         }
         const textarea = await driver.findElement(By.css('#manual-ingredients'));
-        await textarea.clear();
-        await textarea.sendKeys(item.name);
+        await clearAndType(textarea, item.name);
         const val = await textarea.getAttribute('value');
         expect(val.toLowerCase()).to.equal(item.name.toLowerCase());
       });
@@ -405,8 +410,7 @@ describe('IngreSafe Web Application — 400 Selenium E2E Test Cases', function (
     hiddenPairs.forEach(([hiddenName, actualIng], idx) => {
       it(`TC-${String(161 + idx).padStart(3, '0')}: Hidden alias "${hiddenName}" resolves to "${actualIng}"`, async () => {
         const input = await driver.findElement(By.css('input[placeholder*="Enter ingredient"]'));
-        await input.clear();
-        await input.sendKeys(hiddenName);
+        await clearAndType(input, hiddenName);
         await driver.findElement(By.css('button[type="submit"]')).click();
         await driver.wait(async () => {
           const text = (await driver.findElement(By.tagName('body')).getText()).toLowerCase();
@@ -418,8 +422,7 @@ describe('IngreSafe Web Application — 400 Selenium E2E Test Cases', function (
     ingHiddenPairs.forEach(([ingredient], idx) => {
       it(`TC-${String(221 + idx).padStart(3, '0')}: Ingredient "${ingredient}" reveals hidden aliases`, async () => {
         const input = await driver.findElement(By.css('input[placeholder*="Enter ingredient"]'));
-        await input.clear();
-        await input.sendKeys(ingredient);
+        await clearAndType(input, ingredient);
         await driver.findElement(By.css('button[type="submit"]')).click();
         await driver.wait(async () => {
           const text = (await driver.findElement(By.tagName('body')).getText()).toLowerCase();
