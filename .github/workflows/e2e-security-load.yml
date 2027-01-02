@@ -186,8 +186,12 @@ jobs:
           yes | sdkmanager --licenses > /dev/null || true
           sdkmanager "platform-tools" "emulator" "system-images;android-33;google_apis;arm64-v8a"
           echo "no" | avdmanager create avd -n ingresafe_avd -k "system-images;android-33;google_apis;arm64-v8a" --force
-          nohup emulator -avd ingresafe_avd -no-window -no-snapshot -noaudio -no-boot-anim -gpu host > emulator.log 2>&1 &
-          for i in $(seq 1 90); do
+          AVD_CFG="$HOME/.android/avd/ingresafe_avd.avd/config.ini"
+          echo "hw.ramSize=2048" >> "$AVD_CFG"
+          echo "hw.cpu.ncore=4" >> "$AVD_CFG"
+          echo "disk.dataPartition.size=4096M" >> "$AVD_CFG"
+          nohup emulator -avd ingresafe_avd -no-window -no-snapshot -noaudio -no-boot-anim -gpu auto -memory 2048 > emulator.log 2>&1 &
+          for i in $(seq 1 150); do
             if adb shell getprop sys.boot_completed 2>/dev/null | grep -q "1"; then
               echo "Emulator booted!"
               break
