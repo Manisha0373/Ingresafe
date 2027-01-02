@@ -180,16 +180,31 @@ jobs:
           npm install
 
       - name: Run 400 Appium Android E2E Tests on Virtual Emulator
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: 33
-          target: google_apis
-          arch: arm64-v8a
-          disable-animations: true
-          script: |
-            nohup appium --port 4723 > appium.log 2>&1 &
-            sleep 5
-            cd tests && npm run test:android
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-$HOME/Library/Android/sdk}"
+          export PATH="$SDK_ROOT/cmdline-tools/latest/bin:$SDK_ROOT/platform-tools:$SDK_ROOT/emulator:$PATH"
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platform-tools" "emulator" "system-images;android-33;google_apis;arm64-v8a"
+          echo "no" | avdmanager create avd -n ingresafe_avd -k "system-images;android-33;google_apis;arm64-v8a" --force
+          nohup emulator -avd ingresafe_avd -no-window -no-snapshot -noaudio -no-boot-anim -gpu host > emulator.log 2>&1 &
+          for i in $(seq 1 90); do
+            if adb shell getprop sys.boot_completed 2>/dev/null | grep -q "1"; then
+              echo "Emulator booted!"
+              break
+            fi
+            sleep 2
+          done
+          if ! adb shell getprop sys.boot_completed 2>/dev/null | grep -q "1"; then
+            echo "Emulator failed to boot. Logs:"
+            cat emulator.log
+            exit 1
+          fi
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+          nohup appium --port 4723 > appium.log 2>&1 &
+          sleep 5
+          cd tests && npm run test:android
 
       - name: Upload Android Appium E2E Artifacts
         uses: actions/upload-artifact@v4
