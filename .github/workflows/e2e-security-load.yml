@@ -190,6 +190,7 @@ jobs:
           echo "hw.ramSize=2048" >> "$AVD_CFG"
           echo "hw.cpu.ncore=4" >> "$AVD_CFG"
           echo "disk.dataPartition.size=4096M" >> "$AVD_CFG"
+          export ANDROID_I_WANT_MY_TCG=yes
           nohup emulator -avd ingresafe_avd -accel off -no-window -no-snapshot -noaudio -no-boot-anim -gpu swiftshader_indirect -memory 2048 > emulator.log 2>&1 &
           for i in $(seq 1 210); do
             if adb shell getprop sys.boot_completed 2>/dev/null | grep -q "1"; then
